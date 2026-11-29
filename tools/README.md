@@ -3,13 +3,17 @@
 This repository has no build step — publishing is a push (to `main`, served at
 `https://assets.lekh.app/`) — with two exceptions:
 the generated index files of a published folder, and the derived `stencils/v5/`
-folder (below). The folder the current apps read, and the one edited, is
-**`stencils/v6/`** (below); `v5` and older are frozen.
+folder (below). The folder the current apps read is **`stencils/v6/`**, now
+published and frozen like `v5` and older. **`stencils/v7/`** is its byte copy
+that holds the MCP index regenerated with the new core rows; kashi's MCP reads
+it, the apps do not (below).
 
 ## Before every push
 
 ```sh
-node tools/check-templates.js                                    # the stencil check over stencils/v6
+node tools/check-templates.js stencils/v7                        # the stencil check over stencils/v7
+node tools/check-templates.js                                    # and over stencils/v6 (the default)
+node tools/generate-stencil-index.js --check --published stencils/v7
 node tools/generate-stencil-index.js --check --published stencils/v6
 node tools/build-v5.js --check                                   # v5 is still v4's derivation
 node tools/check-self-contained.js
@@ -17,23 +21,23 @@ node --test tools/*.test.js                                      # the tools' ow
 ```
 
 Each exits non-zero on a failure. `git diff --stat` against the last push must
-show nothing under `stencils/v2*`, `v3`, `v4` or `v5`.
+show nothing under `stencils/v2*`, `v3`, `v4`, `v5` or `v6`.
 
 ```sh
-node tools/generate-stencil-index.js --published stencils/v6          # rewrite stencils/v6/_index.json and _text_syntax.json
-node tools/generate-stencil-index.js --check --published stencils/v6  # fail if they are out of date
+node tools/generate-stencil-index.js --published stencils/v7          # rewrite stencils/v7/_index.json and _text_syntax.json
+node tools/generate-stencil-index.js --check --published stencils/v7  # fail if they are out of date
 ```
 
 `--published <dir>` names the folder to index; `--out` defaults to the same
-folder. **Always pass `--published stencils/v6`** (the folder being edited):
+folder. **Always pass `--published stencils/v7`** (the folder being edited):
 the default, `stencils/v4`, is left over from when v4 was the edited folder,
 and v4 is frozen now, so rewriting its index would change a folder installed
 apps download. The index files of every frozen folder (`v2.2.x`, `v3`, `v4`,
-`v5`) are never regenerated.
+`v5`, `v6`) are never regenerated.
 
 | File | What it is |
 |---|---|
-| `<folder>/_index.json` (today `stencils/v6`) | One row per library placement — `id`, `name`, `category`, `group`, `library`, `library_name` (the library's display name), `file`, `source`, `default_size`, `generated`, `interpret_text`, `has_params`, `text_slots`, `has_title`, and, only when set, `keywords`, `container: true`, `ports` and `connect`. `default_size` is the placement's params, else the template's params, else the template's `default`, else its `libraryview`. `has_title` is true when the template has a title: the first `texts` entry whose `external` is one of the strings `"bottom"`, `"top"`, `"left"`, `"right"`. A title is not counted in `text_slots`. The backend holds it in memory and every stencil search filters it. |
+| `<folder>/_index.json` (today `stencils/v7`) | One row per library placement — `id`, `name`, `category`, `group`, `library`, `library_name` (the library's display name), `file`, `source`, `default_size`, `generated`, `interpret_text`, `has_params`, `text_slots`, `has_title`, and, only when set, `keywords`, `container: true`, `ports` and `connect`. `default_size` is the placement's params, else the template's params, else the template's `default`, else its `libraryview`. `has_title` is true when the template has a title: the first `texts` entry whose `external` is one of the strings `"bottom"`, `"top"`, `"left"`, `"right"`. A title is not counted in `text_slots`. The backend holds it in memory and every stencil search filters it. |
 | `<folder>/_text_syntax.json` | For each template whose generator parses its own text: the separator, the markers, an authored one-line note and a worked example. |
 | `tools/text-syntax-notes.json` | **Hand-authored input.** One short line per interpreting template. |
 | `tools/stencil-keywords.json` | **Hand-authored input.** Search keywords per library and per template id, and the `containers` (libraries and ids) marked `container: true`. The generator validates it and fails, naming the problem, if its shape is wrong or an id or library it names is not in the catalogue. |
@@ -54,7 +58,7 @@ make -C svg2lekh assets         # writes aws_*.json, azure_*.json and gcp_*.json
 
 (`ASSETS_V4=<dir>` overrides the destination), then rerun the index generator
 in the same commit. Its default destination is `stencils/v4`, which is frozen:
-point `ASSETS_V4` at the folder being edited (`stencils/v6`). For an explicitly authorized provider refresh, remove only
+point `ASSETS_V4` at the folder being edited (a new `vN`: `v6` is frozen, and `v7` holds no new library in Work 01M7YWNH). For an explicitly authorized provider refresh, remove only
 the 36 listed legacy Azure/GCP service files with
 `ASSETS_V4_REFRESH=1 make -C svg2lekh assets-clean-retired`; the normal
 target refuses to copy while those stale paths remain. Do not run that cleanup
@@ -160,9 +164,9 @@ commits; assets depends on nothing else from lekhjs).
 edited and `build-v5.js` is never rerun to write. Installed apps download both,
 and a changed file would reach them with no app release. `build-v5.js --check`
 stays in the pre-push list only to prove that `v5` is still exactly its
-derivation of `v4`. A stencil change goes into `v6` (below).
+derivation of `v4`. A stencil change goes into a new folder (below).
 
-## `stencils/v6` — the folder that is edited (Work 01M4X17CA0RM6T0ZMK4J9VBA1X)
+## `stencils/v6` — made by Work 01M4X17CA0RM6T0ZMK4J9VBA1X, now frozen
 
 An existing `stencils/vN` folder is **never edited**: installed apps download
 from it, and a changed file reaches them with no app release. So a published
@@ -179,16 +183,33 @@ change goes into a new folder:
    `node tools/generate-stencil-index.js --published stencils/v6`. A row carries
    `ports` and `connect` when its template sets them (copied as written).
 
-The apps read `v6` once lekhjs `STENCIL_LIB_VERSION` is `'v6'`. `v6` is edited
-directly — no tool derives it, and `build-v5.js` does not touch it — until it
-is released. **The next published change after that makes `v7` the same way**:
-copy `v6` to `v7` in one commit, edit `v7`, regenerate `v7`'s index, and move
-`STENCIL_LIB_VERSION` (and every consumer of the folder name) to `v7`.
+The apps read `v6` (lekhjs `STENCIL_LIB_VERSION` is `'v6'`). `v6` is published
+(3.7.0 and later read it) and **frozen**: no file of it changes again.
+
+## `stencils/v7` — the MCP index folder (Work 01M7YWNHZBGHXVTT2FG41S6QPR)
+
+1. `stencils/v7/` was made as a byte copy of `v6` (`cp -a stencils/v6
+   stencils/v7`, all 130 files), committed on its own.
+2. It adds **no library**: the new whiteboard templates of that Work are bundled
+   core files, kept byte-identical in `lekhjs/stencils/core` and
+   `tools/core-stencils/core` (the workspace-root `tools/check-core-stencils.js`
+   compares them). Each new core template still gets its keywords and containers
+   in `tools/stencil-keywords.json` and, with `interprettext`, a note in
+   `tools/text-syntax-notes.json`.
+3. Only its index files change, regenerated with
+   `node tools/generate-stencil-index.js --published stencils/v7`: v6's rows plus
+   the new `source: "core"` rows read from `tools/core-stencils/core`.
+
+kashi's MCP reads `v7` (`MCP_STENCIL_DIR`, the image's `/opt/stencils/v7`); the
+apps stay on `v6`, since `v7` has nothing new for them to download. A later
+change that adds a library to `v7` also switches `STENCIL_LIB_VERSION` and every
+consumer of the folder name to `v7`. lekhjs `test/io/stencils-v7.test.ts` holds
+`v7` equal to `v6` except the two index files.
 
 ### `check-templates.js` — the stencil check
 
 ```sh
-node tools/check-templates.js [dir…]    # default: stencils/v6
+node tools/check-templates.js [dir…]    # default: stencils/v6; pass stencils/v7 too
 ```
 
 Checks every template of every library file in each folder (the `_*.json`

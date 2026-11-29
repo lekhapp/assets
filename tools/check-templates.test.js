@@ -116,6 +116,18 @@ test('stencils/v6 passes', () => {
     assert.deepEqual(r.failures, []);
 });
 
+test('stencils/v7 passes (the v6 copy that holds the regenerated MCP index, Work 01M7YWNH)', () => {
+    const r = checkDir(path.join(REPO_ROOT, 'stencils', 'v7'));
+    assert.ok(r.files > 100);
+    assert.deepEqual(r.failures, []);
+});
+
+test('the command: stencils/v7 exits 0', () => {
+    const ok = spawnSync(process.execPath, [TOOL, path.join(REPO_ROOT, 'stencils', 'v7')], { cwd: REPO_ROOT, encoding: 'utf8' });
+    assert.equal(ok.status, 0, ok.stderr);
+    assert.match(ok.stdout, /stencils\/v7/);
+});
+
 test('stencils/v5 (frozen, without the bounds) is flagged on the two templates v6 fixes', () => {
     const r = checkDir(path.join(REPO_ROOT, 'stencils', 'v5'));
     assert.deepEqual(r.failures.map((f) => path.basename(f.file) + ' ' + f.templateId + ' ' + f.code), [

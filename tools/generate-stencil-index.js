@@ -4,7 +4,8 @@
 /*
  * generate-stencil-index.js — build <published>/_index.json and
  * <published>/_text_syntax.json from BOTH catalogue sources. The published
- * folder is stencils/v4 unless --published names another.
+ * folder is stencils/v4 unless --published names another: always pass the
+ * folder being edited (today --published stencils/v7); v4, v5 and v6 are frozen.
  *
  * The catalogue is two sets, not one:
  *
