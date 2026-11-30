@@ -25,6 +25,9 @@ current core set, `tools/core-stencils/core`, for every folder, and since the
 core files `sticky.json`, `token.json` and `frame.json` were added (Work
 01M7YWNH S2-01) a frozen folder's index no longer matches a fresh run. Frozen
 index files are never regenerated; `git diff` proves them unchanged.
+`build-v5.js --check` still reproduces v4's index: without `--core` it runs a
+staged copy of the generator over the core set less the files added after v5
+was frozen (`POST_V5_CORE_FILES`), with their `lekh.*` keywords left out.
 
 Each exits non-zero on a failure. `git diff --stat` against the last push must
 show nothing under `stencils/v2*`, `v3`, `v4`, `v5` or `v6`.

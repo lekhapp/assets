@@ -38,7 +38,9 @@
  *               file; write nothing and exit 1 if anything differs (missing,
  *               extra or changed files). Run before every assets push until
  *               the TS cutover.
- *     --core, --lua   passed through to generate-stencil-index.js.
+ *     --core, --lua   passed through to generate-stencil-index.js. Without
+ *               --core, a staged generator indexes the default core set less
+ *               POST_V5_CORE_FILES (the core files added after v5 was frozen).
  *
  * assets has no build dependency on lekhjs beyond reading the scripts file.
  */
@@ -54,6 +56,49 @@ const INDEX_TOOL = path.join(__dirname, 'generate-stencil-index.js');
 const INDEX_OUTPUTS = ['_index.json', '_text_syntax.json'];
 const JS_MARKER = /^\/\*lekh-js:(\d+):([a-z0-9/_-]+)\*\//;
 const KEY_ORDER = ['script', 'text', 'interprettext', 'embedrefs'];
+
+/*
+ * The core files added to the default core set after v4 and v5 were indexed
+ * (Work 01M7YWNH: S2-01 sticky, token and frame; S5-01 mindmap and people),
+ * and the prefix of their ids and libraries. Their rows belong to stencils/v7's
+ * index only. Without --core, the derivation runs a staged copy of the index
+ * generator over the core set less these files, with their keywords left out of
+ * the staged stencil-keywords.json (the generator fails on a keyword for a
+ * library it does not see), so the frozen v4 index it is compared with, which
+ * was generated before they existed, is reproduced.
+ */
+const DEFAULT_CORE_DIR = path.join(__dirname, 'core-stencils', 'core');
+const DEFAULT_LUA_DIR = path.join(__dirname, 'core-stencils', 'lua');
+const POST_V5_CORE_FILES = ['sticky.json', 'token.json', 'frame.json', 'mindmap.json', 'people.json'];
+const POST_V5_ID_PREFIX = 'lekh.';
+const INDEX_TOOL_INPUTS = ['text-syntax-notes.json', 'wireframe-lua-sources.json'];
+
+// A staged index generator and core set as they were when v5 was frozen.
+function stageFrozenIndexer() {
+    const root = fs.mkdtempSync(path.join(os.tmpdir(), 'assets-v5-index-'));
+    process.on('exit', () => fs.rmSync(root, { recursive: true, force: true }));
+    const tools = path.join(root, 'tools');
+    const core = path.join(root, 'core');
+    fs.mkdirSync(tools);
+    fs.mkdirSync(core);
+    fs.copyFileSync(INDEX_TOOL, path.join(tools, path.basename(INDEX_TOOL)));
+    for (const f of INDEX_TOOL_INPUTS) { fs.copyFileSync(path.join(__dirname, f), path.join(tools, f)); }
+    const keywords = JSON.parse(fs.readFileSync(path.join(__dirname, 'stencil-keywords.json'), 'utf8'));
+    const keep = (k) => !k.startsWith(POST_V5_ID_PREFIX);
+    for (const section of ['libraries', 'templates']) {
+        if (keywords[section]) { keywords[section] = Object.fromEntries(Object.entries(keywords[section]).filter(([k]) => keep(k))); }
+    }
+    if (keywords.containers) {
+        for (const list of ['libraries', 'ids']) {
+            if (Array.isArray(keywords.containers[list])) { keywords.containers[list] = keywords.containers[list].filter(keep); }
+        }
+    }
+    fs.writeFileSync(path.join(tools, 'stencil-keywords.json'), JSON.stringify(keywords, null, 2) + '\n');
+    for (const name of fs.readdirSync(DEFAULT_CORE_DIR)) {
+        if (!POST_V5_CORE_FILES.includes(name)) { fs.copyFileSync(path.join(DEFAULT_CORE_DIR, name), path.join(core, name)); }
+    }
+    return { tool: path.join(tools, path.basename(INDEX_TOOL)), core };
+}
 
 function fail(message) {
     process.stderr.write('build-v5: FAILED\n  ' + message.replace(/\n/g, '\n  ') + '\n');
@@ -383,9 +428,10 @@ function build(opts, outDir, log) {
     log('copied     ' + copied + ' files byte for byte from ' + path.relative(REPO_ROOT, opts.from));
     log('rewrote    ' + (rewritten.length ? rewritten.join(', ') : 'nothing'));
 
-    const args = [INDEX_TOOL, '--published', outDir, '--quiet'];
-    if (opts.core) { args.push('--core', path.resolve(opts.core)); }
-    if (opts.lua) { args.push('--lua', path.resolve(opts.lua)); }
+    const frozen = opts.core ? null : stageFrozenIndexer();
+    const args = [frozen ? frozen.tool : INDEX_TOOL, '--published', outDir, '--quiet'];
+    args.push('--core', frozen ? frozen.core : path.resolve(opts.core));
+    args.push('--lua', opts.lua ? path.resolve(opts.lua) : (frozen ? DEFAULT_LUA_DIR : path.resolve(opts.core, '..', 'lua')));
     try {
         execFileSync(process.execPath, args, { stdio: ['ignore', 'pipe', 'pipe'] });
     } catch (e) {
