@@ -1,0 +1,552 @@
+{
+  "library": [
+    {
+      "name": "Frames",
+      "id": "lekh.frame",
+      "category": "Frames",
+      "group": "Standard",
+      "objects": [
+        {
+          "template": {
+            "id": "lekh.frame.custom",
+            "name": "Frame",
+            "data": [
+              "-w/2",
+              "-h/2",
+              "-w/2",
+              "h/2",
+              "w/2",
+              "h/2",
+              "w/2",
+              "-h/2"
+            ],
+            "draw": [
+              "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+            ],
+            "containers": [
+              "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+            ],
+            "texts": [
+              {
+                "text": "Frame",
+                "external": "top",
+                "style": {
+                  "fontsize": 16,
+                  "fontfamily": "Noto Sans",
+                  "textalignhorizontal": 2,
+                  "textfill": {
+                    "type": 2,
+                    "color": -10788240
+                  }
+                }
+              }
+            ],
+            "primitive_for_distance": true,
+            "primitive_for_inside": true,
+            "primitive_for_intersection": true,
+            "style": {
+              "fillpaint": {
+                "type": 2,
+                "color": -1
+              },
+              "strokepaint": {
+                "type": 2,
+                "color": -3617582
+              },
+              "strokewidth": 1
+            },
+            "default": {
+              "width": 800,
+              "height": 600
+            },
+            "aliases": "frame"
+          },
+          "params": {
+            "width": 800,
+            "height": 600
+          }
+        },
+        {
+          "template": {
+            "id": "lekh.frame.a4",
+            "name": "A4 frame",
+            "data": [
+              "-w/2",
+              "-h/2",
+              "-w/2",
+              "h/2",
+              "w/2",
+              "h/2",
+              "w/2",
+              "-h/2"
+            ],
+            "draw": [
+              "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+            ],
+            "containers": [
+              "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+            ],
+            "texts": [
+              {
+                "text": "Frame",
+                "external": "top",
+                "style": {
+                  "fontsize": 16,
+                  "fontfamily": "Noto Sans",
+                  "textalignhorizontal": 2,
+                  "textfill": {
+                    "type": 2,
+                    "color": -10788240
+                  }
+                }
+              }
+            ],
+            "primitive_for_distance": true,
+            "primitive_for_inside": true,
+            "primitive_for_intersection": true,
+            "style": {
+              "fillpaint": {
+                "type": 2,
+                "color": -1
+              },
+              "strokepaint": {
+                "type": 2,
+                "color": -3617582
+              },
+              "strokewidth": 1
+            },
+            "default": {
+              "width": 595,
+              "height": 842
+            },
+            "aliases": "frame"
+          },
+          "params": {
+            "width": 595,
+            "height": 842
+          }
+        },
+        {
+          "template": {
+            "id": "lekh.frame.a4l",
+            "name": "A4 landscape frame",
+            "data": [
+              "-w/2",
+              "-h/2",
+              "-w/2",
+              "h/2",
+              "w/2",
+              "h/2",
+              "w/2",
+              "-h/2"
+            ],
+            "draw": [
+              "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+            ],
+            "containers": [
+              "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+            ],
+            "texts": [
+              {
+                "text": "Frame",
+                "external": "top",
+                "style": {
+                  "fontsize": 16,
+                  "fontfamily": "Noto Sans",
+                  "textalignhorizontal": 2,
+                  "textfill": {
+                    "type": 2,
+                    "color": -10788240
+                  }
+                }
+              }
+            ],
+            "primitive_for_distance": true,
+            "primitive_for_inside": true,
+            "primitive_for_intersection": true,
+            "style": {
+              "fillpaint": {
+                "type": 2,
+                "color": -1
+              },
+              "strokepaint": {
+                "type": 2,
+                "color": -3617582
+              },
+              "strokewidth": 1
+            },
+            "default": {
+              "width": 842,
+              "height": 595
+            },
+            "aliases": "frame"
+          },
+          "params": {
+            "width": 842,
+            "height": 595
+          }
+        },
+        {
+          "template": {
+            "id": "lekh.frame.letter",
+            "name": "Letter frame",
+            "data": [
+              "-w/2",
+              "-h/2",
+              "-w/2",
+              "h/2",
+              "w/2",
+              "h/2",
+              "w/2",
+              "-h/2"
+            ],
+            "draw": [
+              "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+            ],
+            "containers": [
+              "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+            ],
+            "texts": [
+              {
+                "text": "Frame",
+                "external": "top",
+                "style": {
+                  "fontsize": 16,
+                  "fontfamily": "Noto Sans",
+                  "textalignhorizontal": 2,
+                  "textfill": {
+                    "type": 2,
+                    "color": -10788240
+                  }
+                }
+              }
+            ],
+            "primitive_for_distance": true,
+            "primitive_for_inside": true,
+            "primitive_for_intersection": true,
+            "style": {
+              "fillpaint": {
+                "type": 2,
+                "color": -1
+              },
+              "strokepaint": {
+                "type": 2,
+                "color": -3617582
+              },
+              "strokewidth": 1
+            },
+            "default": {
+              "width": 612,
+              "height": 792
+            },
+            "aliases": "frame"
+          },
+          "params": {
+            "width": 612,
+            "height": 792
+          }
+        },
+        {
+          "template": {
+            "id": "lekh.frame.letterl",
+            "name": "Letter landscape frame",
+            "data": [
+              "-w/2",
+              "-h/2",
+              "-w/2",
+              "h/2",
+              "w/2",
+              "h/2",
+              "w/2",
+              "-h/2"
+            ],
+            "draw": [
+              "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+            ],
+            "containers": [
+              "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+            ],
+            "texts": [
+              {
+                "text": "Frame",
+                "external": "top",
+                "style": {
+                  "fontsize": 16,
+                  "fontfamily": "Noto Sans",
+                  "textalignhorizontal": 2,
+                  "textfill": {
+                    "type": 2,
+                    "color": -10788240
+                  }
+                }
+              }
+            ],
+            "primitive_for_distance": true,
+            "primitive_for_inside": true,
+            "primitive_for_intersection": true,
+            "style": {
+              "fillpaint": {
+                "type": 2,
+                "color": -1
+              },
+              "strokepaint": {
+                "type": 2,
+                "color": -3617582
+              },
+              "strokewidth": 1
+            },
+            "default": {
+              "width": 792,
+              "height": 612
+            },
+            "aliases": "frame"
+          },
+          "params": {
+            "width": 792,
+            "height": 612
+          }
+        },
+        {
+          "template": {
+            "id": "lekh.frame.16x9",
+            "name": "16:9 frame",
+            "data": [
+              "-w/2",
+              "-h/2",
+              "-w/2",
+              "h/2",
+              "w/2",
+              "h/2",
+              "w/2",
+              "-h/2"
+            ],
+            "draw": [
+              "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+            ],
+            "containers": [
+              "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+            ],
+            "texts": [
+              {
+                "text": "Frame",
+                "external": "top",
+                "style": {
+                  "fontsize": 16,
+                  "fontfamily": "Noto Sans",
+                  "textalignhorizontal": 2,
+                  "textfill": {
+                    "type": 2,
+                    "color": -10788240
+                  }
+                }
+              }
+            ],
+            "primitive_for_distance": true,
+            "primitive_for_inside": true,
+            "primitive_for_intersection": true,
+            "style": {
+              "fillpaint": {
+                "type": 2,
+                "color": -1
+              },
+              "strokepaint": {
+                "type": 2,
+                "color": -3617582
+              },
+              "strokewidth": 1
+            },
+            "default": {
+              "width": 1280,
+              "height": 720
+            },
+            "aliases": "frame"
+          },
+          "params": {
+            "width": 1280,
+            "height": 720
+          }
+        },
+        {
+          "template": {
+            "id": "lekh.frame.4x3",
+            "name": "4:3 frame",
+            "data": [
+              "-w/2",
+              "-h/2",
+              "-w/2",
+              "h/2",
+              "w/2",
+              "h/2",
+              "w/2",
+              "-h/2"
+            ],
+            "draw": [
+              "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+            ],
+            "containers": [
+              "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+            ],
+            "texts": [
+              {
+                "text": "Frame",
+                "external": "top",
+                "style": {
+                  "fontsize": 16,
+                  "fontfamily": "Noto Sans",
+                  "textalignhorizontal": 2,
+                  "textfill": {
+                    "type": 2,
+                    "color": -10788240
+                  }
+                }
+              }
+            ],
+            "primitive_for_distance": true,
+            "primitive_for_inside": true,
+            "primitive_for_intersection": true,
+            "style": {
+              "fillpaint": {
+                "type": 2,
+                "color": -1
+              },
+              "strokepaint": {
+                "type": 2,
+                "color": -3617582
+              },
+              "strokewidth": 1
+            },
+            "default": {
+              "width": 1024,
+              "height": 768
+            },
+            "aliases": "frame"
+          },
+          "params": {
+            "width": 1024,
+            "height": 768
+          }
+        },
+        {
+          "template": {
+            "id": "lekh.frame.phone",
+            "name": "Phone frame",
+            "data": [
+              "-w/2",
+              "-h/2",
+              "-w/2",
+              "h/2",
+              "w/2",
+              "h/2",
+              "w/2",
+              "-h/2"
+            ],
+            "draw": [
+              "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+            ],
+            "containers": [
+              "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+            ],
+            "texts": [
+              {
+                "text": "Frame",
+                "external": "top",
+                "style": {
+                  "fontsize": 16,
+                  "fontfamily": "Noto Sans",
+                  "textalignhorizontal": 2,
+                  "textfill": {
+                    "type": 2,
+                    "color": -10788240
+                  }
+                }
+              }
+            ],
+            "primitive_for_distance": true,
+            "primitive_for_inside": true,
+            "primitive_for_intersection": true,
+            "style": {
+              "fillpaint": {
+                "type": 2,
+                "color": -1
+              },
+              "strokepaint": {
+                "type": 2,
+                "color": -3617582
+              },
+              "strokewidth": 1
+            },
+            "default": {
+              "width": 390,
+              "height": 844
+            },
+            "aliases": "frame"
+          },
+          "params": {
+            "width": 390,
+            "height": 844
+          }
+        },
+        {
+          "template": {
+            "id": "lekh.frame.square",
+            "name": "Square frame",
+            "data": [
+              "-w/2",
+              "-h/2",
+              "-w/2",
+              "h/2",
+              "w/2",
+              "h/2",
+              "w/2",
+              "-h/2"
+            ],
+            "draw": [
+              "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+            ],
+            "containers": [
+              "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+            ],
+            "texts": [
+              {
+                "text": "Frame",
+                "external": "top",
+                "style": {
+                  "fontsize": 16,
+                  "fontfamily": "Noto Sans",
+                  "textalignhorizontal": 2,
+                  "textfill": {
+                    "type": 2,
+                    "color": -10788240
+                  }
+                }
+              }
+            ],
+            "primitive_for_distance": true,
+            "primitive_for_inside": true,
+            "primitive_for_intersection": true,
+            "style": {
+              "fillpaint": {
+                "type": 2,
+                "color": -1
+              },
+              "strokepaint": {
+                "type": 2,
+                "color": -3617582
+              },
+              "strokewidth": 1
+            },
+            "default": {
+              "width": 800,
+              "height": 800
+            },
+            "aliases": "frame"
+          },
+          "params": {
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  ]
+}

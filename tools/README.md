@@ -14,11 +14,17 @@ it, the apps do not (below).
 node tools/check-templates.js stencils/v7                        # the stencil check over stencils/v7
 node tools/check-templates.js                                    # and over stencils/v6 (the default)
 node tools/generate-stencil-index.js --check --published stencils/v7
-node tools/generate-stencil-index.js --check --published stencils/v6
 node tools/build-v5.js --check                                   # v5 is still v4's derivation
 node tools/check-self-contained.js
 node --test tools/*.test.js                                      # the tools' own tests
+(cd .. && node tools/check-core-stencils.js)                     # workspace root: the new core files match lekhjs
 ```
+
+`--check` is not run on `v6` (or `v4`, `v5`) any more: the generator reads the
+current core set, `tools/core-stencils/core`, for every folder, and since the
+core files `sticky.json`, `token.json` and `frame.json` were added (Work
+01M7YWNH S2-01) a frozen folder's index no longer matches a fresh run. Frozen
+index files are never regenerated; `git diff` proves them unchanged.
 
 Each exits non-zero on a failure. `git diff --stat` against the last push must
 show nothing under `stencils/v2*`, `v3`, `v4`, `v5` or `v6`.
@@ -198,7 +204,11 @@ The apps read `v6` (lekhjs `STENCIL_LIB_VERSION` is `'v6'`). `v6` is published
    `tools/text-syntax-notes.json`.
 3. Only its index files change, regenerated with
    `node tools/generate-stencil-index.js --published stencils/v7`: v6's rows plus
-   the new `source: "core"` rows read from `tools/core-stencils/core`.
+   the new `source: "core"` rows read from `tools/core-stencils/core`. Since
+   S2-01 these are the two sticky notes (`lekh.sticky.square`, `lekh.sticky.rect`,
+   category "Sticky notes", `connect: "outline"`), the token
+   (`lekh.token.pill`, "Tokens") and the nine frames (`lekh.frame.*`, "Frames",
+   containers); `mindmap.json` and `people.json` follow.
 
 kashi's MCP reads `v7` (`MCP_STENCIL_DIR`, the image's `/opt/stencils/v7`); the
 apps stay on `v6`, since `v7` has nothing new for them to download. A later

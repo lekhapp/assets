@@ -1,0 +1,114 @@
+{
+  "library": [
+    {
+      "name": "Sticky notes",
+      "id": "lekh.sticky",
+      "category": "Sticky notes",
+      "group": "Standard",
+      "objects": [
+        {
+          "template": {
+            "id": "lekh.sticky.square",
+            "name": "Sticky note",
+            "data": [],
+            "draw": [],
+            "generator": {
+              "type": "native",
+              "shape": "sticky-v1"
+            },
+            "params": {
+              "color": {
+                "value": "yellow",
+                "order": 0,
+                "editor": {
+                  "type": 255
+                }
+              }
+            },
+            "texts": [
+              {
+                "location": "0 1 2 3 4",
+                "text": "",
+                "fit": "shrink"
+              }
+            ],
+            "connect": "outline",
+            "style": {
+              "fontsize": 28,
+              "fontfamily": "Noto Sans",
+              "textalignhorizontal": 1,
+              "textalignvertical": 1,
+              "strokepaint": {
+                "type": 1
+              }
+            },
+            "default": {
+              "width": 200,
+              "height": 200
+            },
+            "libraryview": {
+              "scale": true,
+              "width": 100,
+              "height": 100
+            }
+          },
+          "params": {
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "template": {
+            "id": "lekh.sticky.rect",
+            "name": "Sticky note (wide)",
+            "data": [],
+            "draw": [],
+            "generator": {
+              "type": "native",
+              "shape": "sticky-v1"
+            },
+            "params": {
+              "color": {
+                "value": "yellow",
+                "order": 0,
+                "editor": {
+                  "type": 255
+                }
+              }
+            },
+            "texts": [
+              {
+                "location": "0 1 2 3 4",
+                "text": "",
+                "fit": "shrink"
+              }
+            ],
+            "connect": "outline",
+            "style": {
+              "fontsize": 28,
+              "fontfamily": "Noto Sans",
+              "textalignhorizontal": 1,
+              "textalignvertical": 1,
+              "strokepaint": {
+                "type": 1
+              }
+            },
+            "default": {
+              "width": 300,
+              "height": 200
+            },
+            "libraryview": {
+              "scale": true,
+              "width": 100,
+              "height": 100
+            }
+          },
+          "params": {
+            "width": 300,
+            "height": 200
+          }
+        }
+      ]
+    }
+  ]
+}

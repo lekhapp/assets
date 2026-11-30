@@ -18,7 +18,10 @@
     "avabodh.archimate.business": ["archimate"],
     "avabodh.archimate.application": ["archimate"],
     "avabodh.archimate.technology": ["archimate"],
-    "avabodh.archimate.implementation": ["archimate"]
+    "avabodh.archimate.implementation": ["archimate"],
+    "lekh.sticky": ["sticky", "sticky note", "post-it", "note", "brainstorm", "whiteboard"],
+    "lekh.token": ["token", "estimate", "estimation", "story points", "t-shirt size", "planning poker", "vote"],
+    "lekh.frame": ["frame", "artboard", "section", "slide", "page", "whiteboard"]
   },
 
   "templates": {
@@ -39,11 +42,20 @@
     "avabodh.bpmn.hpool": ["swimlane", "pool", "lane"],
     "avabodh.bpmn.vpool": ["swimlane", "pool", "lane"],
     "avabodh.bpmn.hlanes": ["swimlane", "pool", "lane"],
-    "avabodh.bpmn.vlanes": ["swimlane", "pool", "lane"]
+    "avabodh.bpmn.vlanes": ["swimlane", "pool", "lane"],
+    "lekh.sticky.rect": ["wide", "rectangle"],
+    "lekh.frame.a4": ["a4", "portrait", "print"],
+    "lekh.frame.a4l": ["a4", "landscape", "print"],
+    "lekh.frame.letter": ["letter", "portrait", "print"],
+    "lekh.frame.letterl": ["letter", "landscape", "print"],
+    "lekh.frame.16x9": ["16:9", "widescreen", "presentation"],
+    "lekh.frame.4x3": ["4:3", "presentation"],
+    "lekh.frame.phone": ["phone", "mobile", "screen"],
+    "lekh.frame.square": ["square"]
   },
 
   "containers": {
-    "libraries": ["avabodh.container", "aws.groups", "azure.groups", "gcp.groups"],
+    "libraries": ["avabodh.container", "aws.groups", "azure.groups", "gcp.groups", "lekh.frame"],
     "ids": ["avabodh.bpmn.hpool", "avabodh.bpmn.vpool", "avabodh.bpmn.hlanes", "avabodh.bpmn.vlanes", "avabodh.uml.frame"]
   }
 }
