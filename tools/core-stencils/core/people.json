@@ -1,0 +1,256 @@
+{
+  "library": [
+    {
+      "name": "People",
+      "id": "lekh.people",
+      "category": "People",
+      "group": "Standard",
+      "objects": [
+        {
+          "template": {
+            "id": "lekh.usercard",
+            "name": "User card",
+            "data": [],
+            "draw": [],
+            "generator": {
+              "type": "native",
+              "shape": "usercard-v1"
+            },
+            "params": {
+              "hiring": {
+                "value": false,
+                "order": 0,
+                "display": "Hiring",
+                "editor": {
+                  "type": 0
+                }
+              },
+              "color": {
+                "value": "blue",
+                "order": 1,
+                "editor": {
+                  "type": 255
+                }
+              }
+            },
+            "texts": [
+              {
+                "location": "0 1 2 3 4",
+                "text": "Name",
+                "fit": "shrink",
+                "style": {
+                  "fontsize": 18,
+                  "fontweight": 2,
+                  "textalignhorizontal": 2,
+                  "textalignvertical": 1,
+                  "textfill": {
+                    "type": 2,
+                    "color": -14737633
+                  }
+                }
+              },
+              {
+                "location": "0 1 2 3 4",
+                "text": "Role",
+                "fit": "shrink",
+                "style": {
+                  "fontsize": 14,
+                  "textalignhorizontal": 2,
+                  "textalignvertical": 1,
+                  "textfill": {
+                    "type": 2,
+                    "color": -12828605
+                  }
+                }
+              },
+              {
+                "location": "0 1 2 3 4",
+                "text": "Department",
+                "fit": "shrink",
+                "style": {
+                  "fontsize": 12,
+                  "textalignhorizontal": 2,
+                  "textalignvertical": 1,
+                  "textfill": {
+                    "type": 2,
+                    "color": -10788240
+                  }
+                }
+              },
+              {
+                "location": "0 1 2 3 4",
+                "text": "",
+                "fit": "shrink",
+                "style": {
+                  "fontsize": 12,
+                  "textalignhorizontal": 2,
+                  "textalignvertical": 2,
+                  "textfill": {
+                    "type": 2,
+                    "color": -12828605
+                  }
+                }
+              },
+              {
+                "location": "0 1 2 3 4",
+                "text": "Hiring",
+                "style": {
+                  "fontsize": 11,
+                  "fontweight": 2,
+                  "textalignhorizontal": 1,
+                  "textalignvertical": 1,
+                  "textfill": {
+                    "type": 2,
+                    "color": -7714048
+                  }
+                }
+              }
+            ],
+            "connect": "outline",
+            "style": {
+              "fontfamily": "Noto Sans",
+              "strokepaint": {
+                "type": 1
+              }
+            },
+            "default": {
+              "width": 240,
+              "height": 120
+            },
+            "libraryview": {
+              "scale": true,
+              "width": 120,
+              "height": 60
+            }
+          },
+          "params": {
+            "width": 240,
+            "height": 120
+          }
+        },
+        {
+          "template": {
+            "id": "lekh.usercard.small",
+            "name": "User card (compact)",
+            "data": [],
+            "draw": [],
+            "generator": {
+              "type": "native",
+              "shape": "usercard-v1"
+            },
+            "params": {
+              "hiring": {
+                "value": false,
+                "order": 0,
+                "display": "Hiring",
+                "editor": {
+                  "type": 0
+                }
+              },
+              "color": {
+                "value": "blue",
+                "order": 1,
+                "editor": {
+                  "type": 255
+                }
+              }
+            },
+            "texts": [
+              {
+                "location": "0 1 2 3 4",
+                "text": "Name",
+                "fit": "shrink",
+                "style": {
+                  "fontsize": 18,
+                  "fontweight": 2,
+                  "textalignhorizontal": 2,
+                  "textalignvertical": 1,
+                  "textfill": {
+                    "type": 2,
+                    "color": -14737633
+                  }
+                }
+              },
+              {
+                "location": "0 1 2 3 4",
+                "text": "Role",
+                "fit": "shrink",
+                "style": {
+                  "fontsize": 14,
+                  "textalignhorizontal": 2,
+                  "textalignvertical": 1,
+                  "textfill": {
+                    "type": 2,
+                    "color": -12828605
+                  }
+                }
+              },
+              {
+                "location": "0 1 2 3 4",
+                "text": "Department",
+                "fit": "shrink",
+                "style": {
+                  "fontsize": 12,
+                  "textalignhorizontal": 2,
+                  "textalignvertical": 1,
+                  "textfill": {
+                    "type": 2,
+                    "color": -10788240
+                  }
+                }
+              },
+              {
+                "location": "0 1 2 3 4",
+                "text": "",
+                "fit": "shrink",
+                "style": {
+                  "fontsize": 12,
+                  "textalignhorizontal": 2,
+                  "textalignvertical": 2,
+                  "textfill": {
+                    "type": 2,
+                    "color": -12828605
+                  }
+                }
+              },
+              {
+                "location": "0 1 2 3 4",
+                "text": "Hiring",
+                "style": {
+                  "fontsize": 11,
+                  "fontweight": 2,
+                  "textalignhorizontal": 1,
+                  "textalignvertical": 1,
+                  "textfill": {
+                    "type": 2,
+                    "color": -7714048
+                  }
+                }
+              }
+            ],
+            "connect": "outline",
+            "style": {
+              "fontfamily": "Noto Sans",
+              "strokepaint": {
+                "type": 1
+              }
+            },
+            "default": {
+              "width": 200,
+              "height": 72
+            },
+            "libraryview": {
+              "scale": true,
+              "width": 100,
+              "height": 36
+            }
+          },
+          "params": {
+            "width": 200,
+            "height": 72
+          }
+        }
+      ]
+    }
+  ]
+}

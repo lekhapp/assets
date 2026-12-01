@@ -1,0 +1,131 @@
+{
+  "library": [
+    {
+      "name": "Mind map",
+      "id": "lekh.mindmap",
+      "category": "Mind map",
+      "group": "Standard",
+      "objects": [
+        {
+          "template": {
+            "id": "lekh.mindmap.root",
+            "name": "Central topic",
+            "data": [
+              "0",
+              "0",
+              "w",
+              "h",
+              "16",
+              "0",
+              "w-24",
+              "h-24"
+            ],
+            "draw": [
+              "R 0 1 2 3 4 4 5"
+            ],
+            "texts": [
+              {
+                "location": "0 1 6 7 5",
+                "text": "Central topic",
+                "fit": "shrink"
+              }
+            ],
+            "connect": "outline",
+            "style": {
+              "fillpaint": {
+                "type": 2,
+                "color": -1838339
+              },
+              "strokepaint": {
+                "type": 2,
+                "color": -14787928
+              },
+              "strokewidth": 2,
+              "fontsize": 22,
+              "fontweight": 2,
+              "fontfamily": "Noto Sans",
+              "textalignhorizontal": 1,
+              "textalignvertical": 1,
+              "textfill": {
+                "type": 2,
+                "color": -14737633
+              }
+            },
+            "default": {
+              "width": 240,
+              "height": 80
+            },
+            "libraryview": {
+              "scale": true,
+              "width": 120,
+              "height": 40
+            }
+          },
+          "params": {
+            "width": 240,
+            "height": 80
+          }
+        },
+        {
+          "template": {
+            "id": "lekh.mindmap.topic",
+            "name": "Topic",
+            "data": [
+              "0",
+              "0",
+              "w",
+              "h",
+              "12",
+              "0",
+              "w-20",
+              "h-20"
+            ],
+            "draw": [
+              "R 0 1 2 3 4 4 5"
+            ],
+            "texts": [
+              {
+                "location": "0 1 6 7 5",
+                "text": "",
+                "fit": "shrink"
+              }
+            ],
+            "connect": "outline",
+            "style": {
+              "fillpaint": {
+                "type": 2,
+                "color": -1
+              },
+              "strokepaint": {
+                "type": 2,
+                "color": -7297874
+              },
+              "strokewidth": 1,
+              "fontsize": 16,
+              "fontfamily": "Noto Sans",
+              "textalignhorizontal": 1,
+              "textalignvertical": 1,
+              "textfill": {
+                "type": 2,
+                "color": -14737633
+              }
+            },
+            "default": {
+              "width": 200,
+              "height": 60
+            },
+            "libraryview": {
+              "scale": true,
+              "width": 100,
+              "height": 30
+            }
+          },
+          "params": {
+            "width": 200,
+            "height": 60
+          }
+        }
+      ]
+    }
+  ]
+}
