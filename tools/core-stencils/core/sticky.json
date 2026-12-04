@@ -34,7 +34,7 @@
             ],
             "connect": "outline",
             "style": {
-              "fontsize": 28,
+              "fontsize": 50,
               "fontfamily": "Noto Sans",
               "textalignhorizontal": 1,
               "textalignvertical": 1,
@@ -85,7 +85,7 @@
             ],
             "connect": "outline",
             "style": {
-              "fontsize": 28,
+              "fontsize": 50,
               "fontfamily": "Noto Sans",
               "textalignhorizontal": 1,
               "textalignvertical": 1,
