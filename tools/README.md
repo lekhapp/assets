@@ -3,10 +3,10 @@
 This repository has no build step — publishing is a push (to `main`, served at
 `https://assets.lekh.app/`) — with two exceptions:
 the generated index files of a published folder, and the derived `stencils/v5/`
-folder (below). The folder the current apps read is **`stencils/v6/`**, now
-published and frozen like `v5` and older. **`stencils/v7/`** is its byte copy
-that holds the MCP index regenerated with the new core rows; kashi's MCP reads
-it, the apps do not (below).
+folder (below). The folder the current apps read is **`stencils/v7/`**: a byte copy of
+`stencils/v6/` (published and frozen like `v5` and older) that holds the MCP
+index regenerated with the new core rows. kashi's MCP and, from the whiteboard
+release on, the apps read it (below). Once published, `v7` is frozen too.
 
 ## Before every push
 
@@ -67,7 +67,7 @@ make -C svg2lekh assets         # writes aws_*.json, azure_*.json and gcp_*.json
 
 (`ASSETS_V4=<dir>` overrides the destination), then rerun the index generator
 in the same commit. Its default destination is `stencils/v4`, which is frozen:
-point `ASSETS_V4` at the folder being edited (a new `vN`: `v6` is frozen, and `v7` holds no new library in Work 01M7YWNH). For an explicitly authorized provider refresh, remove only
+point `ASSETS_V4` at the folder being edited (a new `vN`: `v6` is frozen, and `v7`, which holds no new library, is frozen once published). For an explicitly authorized provider refresh, remove only
 the 36 listed legacy Azure/GCP service files with
 `ASSETS_V4_REFRESH=1 make -C svg2lekh assets-clean-retired`; the normal
 target refuses to copy while those stale paths remain. Do not run that cleanup
@@ -192,8 +192,9 @@ change goes into a new folder:
    `node tools/generate-stencil-index.js --published stencils/v6`. A row carries
    `ports` and `connect` when its template sets them (copied as written).
 
-The apps read `v6` (lekhjs `STENCIL_LIB_VERSION` is `'v6'`). `v6` is published
-(3.7.0 and later read it) and **frozen**: no file of it changes again.
+The 3.7.x apps read `v6` (lekhjs `STENCIL_LIB_VERSION` was `'v6'` until Work
+01M7YWNH moved it to `'v7'`). `v6` is published and **frozen**: no file of it
+changes again.
 
 ## `stencils/v7` — the MCP index folder (Work 01M7YWNHZBGHXVTT2FG41S6QPR)
 
@@ -213,11 +214,14 @@ The apps read `v6` (lekhjs `STENCIL_LIB_VERSION` is `'v6'`). `v6` is published
    (`lekh.token.pill`, "Tokens") and the nine frames (`lekh.frame.*`, "Frames",
    containers); `mindmap.json` and `people.json` follow.
 
-kashi's MCP reads `v7` (`MCP_STENCIL_DIR`, the image's `/opt/stencils/v7`); the
-apps stay on `v6`, since `v7` has nothing new for them to download. A later
-change that adds a library to `v7` also switches `STENCIL_LIB_VERSION` and every
-consumer of the folder name to `v7`. lekhjs `test/io/stencils-v7.test.ts` holds
-`v7` equal to `v6` except the two index files.
+kashi's MCP reads `v7` (`MCP_STENCIL_DIR`, the image's `/opt/stencils/v7`), and
+the apps of the whiteboard release read it too (lekhjs `STENCIL_LIB_VERSION` is
+`'v7'`, owner's decision of 2026-12-06): their stencil URL is
+`https://assets.lekh.app/stencils/v7/<file>` and their native cache directory
+`stencils/v7` (an old `stencils/v6` cache is left on the device and not read).
+So `v7` must be published before that release, and once published it is
+**frozen** like `v6`: a later stencil change makes `v8`. lekhjs
+`test/io/stencils-v7.test.ts` holds `v7` equal to `v6` except the two index files.
 
 ### `check-templates.js` — the stencil check
 
