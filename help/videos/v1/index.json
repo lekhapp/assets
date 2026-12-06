@@ -19,6 +19,23 @@
       }
     },
     {
+      "name": "widget_bank",
+      "title": "Using banks and tokens",
+      "duration": 57.37,
+      "width": 500,
+      "height": 282,
+      "mp4": {
+        "file": "widget_bank.mp4",
+        "size": 314550,
+        "sha256": "eea6508a88a62b500bcc1806f1276ec7bd3e7c2ff2d121cd95de4707aaacd187"
+      },
+      "captions": {
+        "file": "widget_bank.json",
+        "size": 853,
+        "sha256": "2326f1ea2f5e9bcda795d25c5192604005a49467ecf3c3a8f0287d8a0f86f9b6"
+      }
+    },
+    {
       "name": "widget_kanban",
       "title": "Using the kanban",
       "duration": 59.9,

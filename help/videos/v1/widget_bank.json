@@ -1,0 +1,41 @@
+{
+  "name": "widget_bank",
+  "title": "Using banks and tokens",
+  "captions": [
+    {
+      "start": 0.85,
+      "end": 7.32,
+      "msg": "Drag a color off the bank to add a sticky"
+    },
+    {
+      "start": 7.82,
+      "end": 13.36,
+      "msg": "Drop a token on a sticky to attach it"
+    },
+    {
+      "start": 13.86,
+      "end": 19.14,
+      "msg": "Attached tokens move with their sticky"
+    },
+    {
+      "start": 19.64,
+      "end": 25.66,
+      "msg": "Click the bank to select and move it"
+    },
+    {
+      "start": 26.16,
+      "end": 41.55,
+      "msg": "Use Configure to edit the title and items"
+    },
+    {
+      "start": 42.05,
+      "end": 49.59,
+      "msg": "Reset to preset switches to T-shirt sizes"
+    },
+    {
+      "start": 50.09,
+      "end": 56.16,
+      "msg": "Deleting a bank keeps what it handed out"
+    }
+  ]
+}
