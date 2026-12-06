@@ -1,0 +1,36 @@
+{
+  "name": "widget_vote",
+  "title": "Using dot voting",
+  "captions": [
+    {
+      "start": 0.84,
+      "end": 14.45,
+      "msg": "Use Settings to set votes and what to vote on"
+    },
+    {
+      "start": 14.95,
+      "end": 18.16,
+      "msg": "Start opens voting on the page"
+    },
+    {
+      "start": 18.66,
+      "end": 25.62,
+      "msg": "Click a sticky’s chip to vote"
+    },
+    {
+      "start": 26.12,
+      "end": 29.29,
+      "msg": "Alt + Click removes a vote"
+    },
+    {
+      "start": 29.79,
+      "end": 35.65,
+      "msg": "End voting shows totals and the top three"
+    },
+    {
+      "start": 36.15,
+      "end": 40.44,
+      "msg": "Select top 3 selects the winners"
+    }
+  ]
+}

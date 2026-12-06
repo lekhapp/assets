@@ -36,6 +36,23 @@
       }
     },
     {
+      "name": "widget_taskcard",
+      "title": "Using task cards",
+      "duration": 49.7,
+      "width": 500,
+      "height": 282,
+      "mp4": {
+        "file": "widget_taskcard.mp4",
+        "size": 262842,
+        "sha256": "122689cd91c435dd9de7627cca82037da19fde9ca6c1a6245bde54b44b45c4bf"
+      },
+      "captions": {
+        "file": "widget_taskcard.json",
+        "size": 718,
+        "sha256": "2fd1d217e5d91fb2ee947ea012d0436474e1912fd96a5b95f9460f34c3e7f6f9"
+      }
+    },
+    {
       "name": "widget_timer",
       "title": "Using the timer",
       "duration": 39.72,
@@ -67,6 +84,23 @@
         "file": "widget_poll.json",
         "size": 801,
         "sha256": "579be884aa818f708d26ba5c7d771f0e0585afc995fe7e43c660204f08bc6671"
+      }
+    },
+    {
+      "name": "widget_vote",
+      "title": "Using dot voting",
+      "duration": 41.65,
+      "width": 500,
+      "height": 282,
+      "mp4": {
+        "file": "widget_vote.mp4",
+        "size": 211138,
+        "sha256": "68e5fbf06b4cb13828ba2265b95cd565efbed7672556106c13d9e2bd7a5eafa4"
+      },
+      "captions": {
+        "file": "widget_vote.json",
+        "size": 709,
+        "sha256": "09908d41e1c55cfb445dbc3f39bd3ff0b8f88bd2d848ad37ae3c2959287ea1bc"
       }
     },
     {

@@ -1,0 +1,36 @@
+{
+  "name": "widget_taskcard",
+  "title": "Using task cards",
+  "captions": [
+    {
+      "start": 0.84,
+      "end": 6.48,
+      "msg": "Double click the title to edit it"
+    },
+    {
+      "start": 6.98,
+      "end": 14.6,
+      "msg": "Use Properties to assign people"
+    },
+    {
+      "start": 15.1,
+      "end": 25.95,
+      "msg": "Set priority, due date and tags"
+    },
+    {
+      "start": 26.45,
+      "end": 35.57,
+      "msg": "Pick a card color for its stripe"
+    },
+    {
+      "start": 36.07,
+      "end": 41.41,
+      "msg": "Drop a story point token to set the estimate"
+    },
+    {
+      "start": 41.91,
+      "end": 48.5,
+      "msg": "Drag the card onto a kanban column to add it"
+    }
+  ]
+}
