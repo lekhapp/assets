@@ -1,0 +1,36 @@
+{
+  "name": "widget_timer",
+  "title": "Using the timer",
+  "captions": [
+    {
+      "start": 0.86,
+      "end": 5.88,
+      "msg": "Click the digits to pick a length"
+    },
+    {
+      "start": 6.38,
+      "end": 11.2,
+      "msg": "Start runs the timer for everyone"
+    },
+    {
+      "start": 11.7,
+      "end": 17.16,
+      "msg": "Pause and Resume as needed"
+    },
+    {
+      "start": 17.66,
+      "end": 21.11,
+      "msg": "+1 min adds a minute"
+    },
+    {
+      "start": 21.61,
+      "end": 31.99,
+      "msg": "Use the ⋯ button for the label and chime"
+    },
+    {
+      "start": 32.49,
+      "end": 38.51,
+      "msg": "A locked timer can still be run"
+    }
+  ]
+}

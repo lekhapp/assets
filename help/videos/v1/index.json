@@ -34,6 +34,74 @@
         "size": 1046,
         "sha256": "99411f6b198a9f8241f30479ddd129c63e8e98382604badedc2e123a1ffe9651"
       }
+    },
+    {
+      "name": "widget_timer",
+      "title": "Using the timer",
+      "duration": 39.72,
+      "width": 500,
+      "height": 282,
+      "mp4": {
+        "file": "widget_timer.mp4",
+        "size": 199636,
+        "sha256": "cb0fde271908341db68dc55cedf64ee32040943e52283acde5a74ab552917daf"
+      },
+      "captions": {
+        "file": "widget_timer.json",
+        "size": 685,
+        "sha256": "4f115789ea4c7746990149b03d501b697c65d663f897bc550e803969389b4184"
+      }
+    },
+    {
+      "name": "widget_poll",
+      "title": "Using polls",
+      "duration": 49.45,
+      "width": 500,
+      "height": 282,
+      "mp4": {
+        "file": "widget_poll.mp4",
+        "size": 232220,
+        "sha256": "a1014a1487ad4a2e72e3922d8a25ad0e25f9ffd11826d7c33d85ce37a104c40f"
+      },
+      "captions": {
+        "file": "widget_poll.json",
+        "size": 801,
+        "sha256": "579be884aa818f708d26ba5c7d771f0e0585afc995fe7e43c660204f08bc6671"
+      }
+    },
+    {
+      "name": "widget_code",
+      "title": "Using code blocks",
+      "duration": 41.87,
+      "width": 500,
+      "height": 282,
+      "mp4": {
+        "file": "widget_code.mp4",
+        "size": 233349,
+        "sha256": "32b51f117a664bafd35072c1dd49fc6bfab4ca623e2c29f474a28cafe8b17268"
+      },
+      "captions": {
+        "file": "widget_code.json",
+        "size": 697,
+        "sha256": "372137b30d8ab02ec02a6d2d78eb2f35d5d55d2424f2f510821b6275bc73594b"
+      }
+    },
+    {
+      "name": "widget_markdown",
+      "title": "Using markdown blocks",
+      "duration": 40.52,
+      "width": 500,
+      "height": 282,
+      "mp4": {
+        "file": "widget_markdown.mp4",
+        "size": 189327,
+        "sha256": "e289c367d50ab7d89197082bc8be24a4b2110443d373151595f2dd49cf7644f2"
+      },
+      "captions": {
+        "file": "widget_markdown.json",
+        "size": 688,
+        "sha256": "4ce480e5ab300f761b4f39f1eb09a98214d990e1eb457983334bf38b344dffd8"
+      }
     }
   ]
 }

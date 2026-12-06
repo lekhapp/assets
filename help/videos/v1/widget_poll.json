@@ -1,0 +1,41 @@
+{
+  "name": "widget_poll",
+  "title": "Using polls",
+  "captions": [
+    {
+      "start": 0.84,
+      "end": 7.69,
+      "msg": "Double click the question to edit it"
+    },
+    {
+      "start": 8.19,
+      "end": 15.38,
+      "msg": "Click + Add option to add a choice"
+    },
+    {
+      "start": 15.88,
+      "end": 20.6,
+      "msg": "Use an option’s ⋯ to move or delete it"
+    },
+    {
+      "start": 21.1,
+      "end": 24.67,
+      "msg": "Click an option to answer"
+    },
+    {
+      "start": 25.17,
+      "end": 36.62,
+      "msg": "Settings sets multiple choice and names"
+    },
+    {
+      "start": 37.12,
+      "end": 40.51,
+      "msg": "Reveal shows the results"
+    },
+    {
+      "start": 41.01,
+      "end": 48.24,
+      "msg": "Close stops answers, Reopen resumes"
+    }
+  ]
+}

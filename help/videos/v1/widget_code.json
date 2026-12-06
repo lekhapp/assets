@@ -1,0 +1,36 @@
+{
+  "name": "widget_code",
+  "title": "Using code blocks",
+  "captions": [
+    {
+      "start": 0.83,
+      "end": 9.46,
+      "msg": "Double click to edit the code"
+    },
+    {
+      "start": 9.96,
+      "end": 17.79,
+      "msg": "Use Language to pick a language"
+    },
+    {
+      "start": 18.29,
+      "end": 23.55,
+      "msg": "Use Theme for light or dark"
+    },
+    {
+      "start": 24.05,
+      "end": 29.45,
+      "msg": "Turn Line Numbers and Wrap on or off"
+    },
+    {
+      "start": 29.95,
+      "end": 34.63,
+      "msg": "Font Size changes the code size"
+    },
+    {
+      "start": 35.13,
+      "end": 40.65,
+      "msg": "Drag a corner handle to change the width"
+    }
+  ]
+}
