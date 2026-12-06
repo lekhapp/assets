@@ -16,6 +16,7 @@ node tools/check-templates.js                                    # and over sten
 node tools/generate-stencil-index.js --check --published stencils/v7
 node tools/build-v5.js --check                                   # v5 is still v4's derivation
 node tools/check-self-contained.js
+node tools/check-help-videos.js                                 # help/videos/vN: index sizes and sha256, H.264 500x282 fast start, captions; no released folder changed since origin/main
 node --test tools/*.test.js                                      # the tools' own tests
 (cd .. && node tools/check-core-stencils.js)                     # workspace root: the new core files match lekhjs
 ```
@@ -28,6 +29,10 @@ index files are never regenerated; `git diff` proves them unchanged.
 `build-v5.js --check` still reproduces v4's index: without `--core` it runs a
 staged copy of the generator over the core set less the files added after v5
 was frozen (`POST_V5_CORE_FILES`), with their `lekh.*` keywords left out.
+
+`check-help-videos.js` needs `ffprobe` and a fetched
+`origin/main` (`--ref` names another ref); it checks every `help/videos/vN/` folder
+against its `index.json` and refuses any change to a folder already on that ref.
 
 Each exits non-zero on a failure. `git diff --stat` against the last push must
 show nothing under `stencils/v2*`, `v3`, `v4`, `v5` or `v6`.
