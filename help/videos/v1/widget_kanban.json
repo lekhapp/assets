@@ -1,0 +1,51 @@
+{
+  "name": "widget_kanban",
+  "title": "Using the kanban",
+  "captions": [
+    {
+      "start": 0.54,
+      "end": 3.59,
+      "msg": "Columns light up under the mouse"
+    },
+    {
+      "start": 4.09,
+      "end": 10.35,
+      "msg": "Click + Add card, then type a title"
+    },
+    {
+      "start": 10.85,
+      "end": 15.43,
+      "msg": "Drag a card to another column"
+    },
+    {
+      "start": 15.93,
+      "end": 23.49,
+      "msg": "Click a column title to set a WIP limit"
+    },
+    {
+      "start": 23.99,
+      "end": 32.4,
+      "msg": "Click + to add a column"
+    },
+    {
+      "start": 32.9,
+      "end": 37.27,
+      "msg": "Drop a sticky on a column to make a card"
+    },
+    {
+      "start": 37.77,
+      "end": 42.25,
+      "msg": "Drag a card out to keep it as a free card"
+    },
+    {
+      "start": 42.75,
+      "end": 53.56,
+      "msg": "Kanban Properties set its title and card color"
+    },
+    {
+      "start": 54.06,
+      "end": 59.9,
+      "msg": "Lock the kanban to freeze its columns and cards"
+    }
+  ]
+}

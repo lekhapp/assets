@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "videos": [
+    {
+      "name": "widget_sticky",
+      "title": "Using sticky notes",
+      "duration": 50.95,
+      "width": 500,
+      "height": 282,
+      "mp4": {
+        "file": "widget_sticky.mp4",
+        "size": 263334,
+        "sha256": "d5d7d00538ac02c559b552c416ca1358792d839a9666c71ab6a8f94e945ede69"
+      },
+      "captions": {
+        "file": "widget_sticky.json",
+        "size": 834,
+        "sha256": "6014642291dd58653fd46485ddfb083cfc1c758e69af37f71cc1bbd1638da363"
+      }
+    },
+    {
+      "name": "widget_kanban",
+      "title": "Using the kanban",
+      "duration": 59.9,
+      "width": 500,
+      "height": 282,
+      "mp4": {
+        "file": "widget_kanban.mp4",
+        "size": 338953,
+        "sha256": "2b8a321df9a56b59d3fd1b9a3d251c82029ece38471f4fd09a08e4d064c58718"
+      },
+      "captions": {
+        "file": "widget_kanban.json",
+        "size": 1046,
+        "sha256": "99411f6b198a9f8241f30479ddd129c63e8e98382604badedc2e123a1ffe9651"
+      }
+    }
+  ]
+}

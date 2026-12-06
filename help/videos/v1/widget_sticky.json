@@ -1,0 +1,41 @@
+{
+  "name": "widget_sticky",
+  "title": "Using sticky notes",
+  "captions": [
+    {
+      "start": 0.84,
+      "end": 5.08,
+      "msg": "Click Sticky, then a color, to add a note"
+    },
+    {
+      "start": 5.58,
+      "end": 13.01,
+      "msg": "Type: the text shrinks to fit the note"
+    },
+    {
+      "start": 13.51,
+      "end": 20.47,
+      "msg": "Ctrl + Enter adds the next sticky"
+    },
+    {
+      "start": 20.97,
+      "end": 26.93,
+      "msg": "Drag the Sticky button to drop a note"
+    },
+    {
+      "start": 27.43,
+      "end": 34.5,
+      "msg": "Use Sticky Color to change the color"
+    },
+    {
+      "start": 35,
+      "end": 41.21,
+      "msg": "Drag a side handle to connect stickies"
+    },
+    {
+      "start": 41.71,
+      "end": 49.74,
+      "msg": "Start typing to edit a selected sticky"
+    }
+  ]
+}
