@@ -1,0 +1,46 @@
+{
+  "name": "widget_mindmap",
+  "title": "Using mind maps",
+  "captions": [
+    {
+      "start": 0.86,
+      "end": 7.35,
+      "msg": "Click + to add a child or a sibling"
+    },
+    {
+      "start": 7.85,
+      "end": 12.85,
+      "msg": "Tab adds a child, Enter adds a sibling"
+    },
+    {
+      "start": 13.35,
+      "end": 21.47,
+      "msg": "Click a chip to fold or unfold one side"
+    },
+    {
+      "start": 21.97,
+      "end": 27.43,
+      "msg": "Drag a node onto another to move it there"
+    },
+    {
+      "start": 27.93,
+      "end": 32.76,
+      "msg": "Alt + drag to duplicate a branch"
+    },
+    {
+      "start": 33.26,
+      "end": 45.85,
+      "msg": "Use Properties to change direction and lines"
+    },
+    {
+      "start": 46.35,
+      "end": 52.33,
+      "msg": "Drop a sticky on a node to add it to the map"
+    },
+    {
+      "start": 52.83,
+      "end": 58.37,
+      "msg": "Select whole map is in Properties"
+    }
+  ]
+}

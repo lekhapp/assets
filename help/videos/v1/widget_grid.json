@@ -1,0 +1,46 @@
+{
+  "name": "widget_grid",
+  "title": "Using grids",
+  "captions": [
+    {
+      "start": 0.83,
+      "end": 6.63,
+      "msg": "Select the grid to show row and column grips"
+    },
+    {
+      "start": 7.13,
+      "end": 11.67,
+      "msg": "Click + between columns to insert one"
+    },
+    {
+      "start": 12.17,
+      "end": 17.49,
+      "msg": "Click a grip, then use the menu to insert"
+    },
+    {
+      "start": 17.99,
+      "end": 22.86,
+      "msg": "Drag a grip to reorder"
+    },
+    {
+      "start": 23.36,
+      "end": 27.89,
+      "msg": "Drag a line to resize a row or column"
+    },
+    {
+      "start": 28.39,
+      "end": 33.28,
+      "msg": "Delete Column removes the selected column"
+    },
+    {
+      "start": 33.78,
+      "end": 46.03,
+      "msg": "Grid Properties sets headers, banding and borders"
+    },
+    {
+      "start": 46.53,
+      "end": 55.9,
+      "msg": "A Container grid holds shapes in its cells"
+    }
+  ]
+}

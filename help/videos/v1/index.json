@@ -53,6 +53,57 @@
       }
     },
     {
+      "name": "widget_grid",
+      "title": "Using grids",
+      "duration": 56.53,
+      "width": 500,
+      "height": 282,
+      "mp4": {
+        "file": "widget_grid.mp4",
+        "size": 296373,
+        "sha256": "47747b708b90f44870d0ebc6e873fead8d631a6343e7e1fe8eaf6bbbebe2b9d3"
+      },
+      "captions": {
+        "file": "widget_grid.json",
+        "size": 951,
+        "sha256": "d6880369bc8256fa8c887ef7835ee3151f5ca1a63525b30a922dc03a00bdbb2c"
+      }
+    },
+    {
+      "name": "widget_mindmap",
+      "title": "Using mind maps",
+      "duration": 58.97,
+      "width": 500,
+      "height": 282,
+      "mp4": {
+        "file": "widget_mindmap.mp4",
+        "size": 367454,
+        "sha256": "5ec0ca7192b76212438f814154a27e576ad8917031291a1ec85afb1b3d16aaf4"
+      },
+      "captions": {
+        "file": "widget_mindmap.json",
+        "size": 952,
+        "sha256": "f10c26d930c6bcbca10d3131327dc2209e1ba097a09952392b65450910efe8c0"
+      }
+    },
+    {
+      "name": "widget_orgchart",
+      "title": "Using org charts",
+      "duration": 58.93,
+      "width": 500,
+      "height": 282,
+      "mp4": {
+        "file": "widget_orgchart.mp4",
+        "size": 324169,
+        "sha256": "4296752a133f6e4996e0f8e3db49d062b5c0f8af2b508737458b9b7c6f5d2979"
+      },
+      "captions": {
+        "file": "widget_orgchart.json",
+        "size": 828,
+        "sha256": "8febf0f549ba7e16e5af6412abadb16fcd2f56e0dff66e5a180ae1a6e5dff2ea"
+      }
+    },
+    {
       "name": "widget_kanban",
       "title": "Using the kanban",
       "duration": 59.9,

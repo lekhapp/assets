@@ -1,0 +1,41 @@
+{
+  "name": "widget_orgchart",
+  "title": "Using org charts",
+  "captions": [
+    {
+      "start": 0.84,
+      "end": 7.62,
+      "msg": "Click + below to add a report"
+    },
+    {
+      "start": 8.12,
+      "end": 12.74,
+      "msg": "Click + beside a card to add a peer"
+    },
+    {
+      "start": 13.24,
+      "end": 18.62,
+      "msg": "Double click a field to edit it"
+    },
+    {
+      "start": 19.12,
+      "end": 32.31,
+      "msg": "Use Properties to edit the card"
+    },
+    {
+      "start": 32.81,
+      "end": 43.02,
+      "msg": "The Chart section changes the whole chart"
+    },
+    {
+      "start": 43.52,
+      "end": 48.75,
+      "msg": "Drag a card onto another to change the manager"
+    },
+    {
+      "start": 49.25,
+      "end": 58.33,
+      "msg": "Click the chip to hide or show reports"
+    }
+  ]
+}
