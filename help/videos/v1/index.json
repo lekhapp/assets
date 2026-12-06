@@ -36,6 +36,23 @@
       }
     },
     {
+      "name": "widget_frame",
+      "title": "Using frames",
+      "duration": 54.95,
+      "width": 500,
+      "height": 282,
+      "mp4": {
+        "file": "widget_frame.mp4",
+        "size": 224150,
+        "sha256": "d17d7d75cf81da9c818df299da878583e0c0f4156a6a6cc80afaccef740f099c"
+      },
+      "captions": {
+        "file": "widget_frame.json",
+        "size": 727,
+        "sha256": "541453b69ca5a26d35774945cd3fe4c97eea0a62d49ac85b044d892bc60f9646"
+      }
+    },
+    {
       "name": "widget_kanban",
       "title": "Using the kanban",
       "duration": 59.9,

@@ -1,0 +1,36 @@
+{
+  "name": "widget_frame",
+  "title": "Using frames",
+  "captions": [
+    {
+      "start": 0.87,
+      "end": 12.69,
+      "msg": "Add a frame from Tools, Frames"
+    },
+    {
+      "start": 13.19,
+      "end": 18.4,
+      "msg": "Double click the title to rename it"
+    },
+    {
+      "start": 18.9,
+      "end": 25.59,
+      "msg": "Use Frame Size to pick a preset"
+    },
+    {
+      "start": 26.09,
+      "end": 34.42,
+      "msg": "Drag the edge or title to move it with its contents"
+    },
+    {
+      "start": 34.92,
+      "end": 43.46,
+      "msg": "Place In Frame wraps the selection"
+    },
+    {
+      "start": 43.96,
+      "end": 53.75,
+      "msg": "Board options, Frames lists and zooms to frames"
+    }
+  ]
+}
