@@ -545,6 +545,75 @@
             "width": 800,
             "height": 800
           }
+        },
+        {
+          "template": {
+            "id": "lekh.frame.drawing",
+            "name": "Scale drawing",
+            "data": [
+              "-w/2",
+              "-h/2",
+              "-w/2",
+              "h/2",
+              "w/2",
+              "h/2",
+              "w/2",
+              "-h/2"
+            ],
+            "draw": [
+              "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+            ],
+            "containers": [
+              "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+            ],
+            "params": {
+              "drawing": {
+                "value": "{\"version\":1,\"units\":\"mm\",\"ratio\":50,\"precision\":0,\"photo\":null}",
+                "order": 999,
+                "editor": {
+                  "type": 255
+                }
+              }
+            },
+            "texts": [
+              {
+                "text": "Drawing",
+                "external": "top",
+                "style": {
+                  "fontsize": 16,
+                  "fontfamily": "Noto Sans",
+                  "textalignhorizontal": 2,
+                  "textfill": {
+                    "type": 2,
+                    "color": -13873284
+                  }
+                }
+              }
+            ],
+            "primitive_for_distance": true,
+            "primitive_for_inside": true,
+            "primitive_for_intersection": true,
+            "style": {
+              "fillpaint": {
+                "type": 2,
+                "color": -1
+              },
+              "strokepaint": {
+                "type": 2,
+                "color": -6645088
+              },
+              "strokewidth": 1.5
+            },
+            "default": {
+              "width": 800,
+              "height": 600
+            },
+            "aliases": "frame, scale drawing, plan, floor plan, to scale"
+          },
+          "params": {
+            "width": 800,
+            "height": 600
+          }
         }
       ]
     }
