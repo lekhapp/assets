@@ -67,15 +67,18 @@ function gap(d, turn) {
 }
 /*
  * The number (text 0) in its circle, outside the wall and upright however the wall runs. `mark` shows the
- * circle: the engine works out sizes again when a parameter changes, and not when a text does.
+ * circle: the engine works out sizes again when a parameter changes, and not when a text does. `done`
+ * makes it green: every size of the opening is measured (video 2.19).
  */
 function number(d, beyond = '') {
     const cy = '-(' + d.wall + '/2+17.5' + beyond + ')*' + S;
     d.params.mark = side('Show the number', 3);
     // A circle of size 0 is still a dot: it goes to a jamb, below the line there.
+    d.params.done = side('Measured', 4);
     d.circle('-w*0.5*(1-mark)', cy + '*mark', '25*mark', { fill: '#ffffff', stroke: '#6b6b70', width: 1.4 });
-    d.draw.unshift(d.draw.pop());
-    d.noFill = d.noFill.map((i) => i + 1);
+    d.circle('-w*0.5*(1-mark*done)', cy + '*mark*done', '25*mark*done', { fill: '#e3f6e8', stroke: '#2f9e55', width: 1.4 });
+    d.draw.unshift(...d.draw.splice(-2));
+    d.noFill = d.noFill.map((i) => i + 2);
     d.text('', ['0', cy, '40', '25', '-a'], { fontsize: 11.5, fontweight: 2, textfill: { type: 2, color: 0xff1c1c1e | 0 } });
     return d;
 }
