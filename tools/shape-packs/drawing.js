@@ -27,6 +27,10 @@ class Drawing {
         this.noFill = [];
         this.texts = [];
         this.params = {};
+        this.sample = ''; // what the picker shows in place of the first text
+        this.view = null; // the size in which the picker draws the shape, when not its own
+        this.bound = '';
+        this.wall = '';
     }
 
     /*
@@ -111,6 +115,7 @@ class Drawing {
     }
     title(text, side = 'bottom') {
         this.texts.push({ text, external: side, style: { fontsize: 14 } });
+        if (text !== '') { this.sample = '\n'; } // the picker has its own label
         return this;
     }
 }

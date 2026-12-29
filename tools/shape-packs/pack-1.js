@@ -24,10 +24,19 @@ const LIGHT = '#e9edf2';
 const WATER = '#eaf4fb';
 const WOOD = '#4b2f18';
 
+/*
+ * `view`: the size in which the shape picker draws a shape, for one that is drawn outside its box. The
+ * picker makes the longer side as large as its cell.
+ */
+
 /* ---- doors and windows ------------------------------------------------------------------------ */
 
-/* The drawn thickness of the wall; the bound keeps the picture in the shape picker in proportion. */
-const T = 'min(h,w*0.6)';
+/*
+ * The drawn thickness of the wall (`d.wall`): the height of the box, and at most a part of the width,
+ * so that a door is in proportion in the shape picker, which draws it in a tall box.
+ */
+const WALL = 'min(h,w*0.6)';
+const WALL_OF_WIDE = 'min(h,w*0.3)'; // for an opening of 1.6 m and more
 const S = '(1-2*flip)'; // 1: the leaf is below the wall, the number above it
 const E = '(1-2*hinge)'; // 1: the hinge is at the left end
 const HALF = 'w*0.5';
@@ -41,23 +50,32 @@ function turns(d, hinge = true) {
     if (hinge) { d.params.hinge = side('Hinge at the other end', 2); }
     return d;
 }
+/*
+ * The four corners of an opening `thick` through, first the two on the side away from the leaf. They
+ * turn with `flip` (and with `hinge`, for a leaf at one end), so that what is pressed can use them.
+ */
+function corners(thick, turn) {
+    const x = (sign) => sign + HALF + (turn ? '*' + turn : '');
+    const y = (sign) => sign + thick + '/2*' + S;
+    return [[x('-'), y('-')], [x(''), y('-')], [x(''), y('')], [x('-'), y('')]];
+}
 /* The gap in the wall: white, with a line at each jamb. */
-function gap(d) {
-    d.poly([['-' + HALF, '-' + T + '/2'], [HALF, '-' + T + '/2'], [HALF, T + '/2'], ['-' + HALF, T + '/2']], { stroke: false });
-    d.lines([
-        [['-' + HALF, '-' + T + '/2'], ['-' + HALF, T + '/2']],
-        [[HALF, '-' + T + '/2'], [HALF, T + '/2']],
-    ], { width: 1.4 });
-    return d;
+function gap(d, turn) {
+    const [a, b, c, e] = corners(d.wall, turn);
+    d.poly([a, b, c, e], { stroke: false });
+    return d.lines([[a, e], [b, c]], { width: 1.4 });
 }
 /*
  * The number (text 0) in its circle, outside the wall and upright however the wall runs. `mark` shows the
  * circle: the engine works out sizes again when a parameter changes, and not when a text does.
  */
 function number(d, beyond = '') {
-    const cy = '-(' + T + '/2+17.5' + beyond + ')*' + S;
+    const cy = '-(' + d.wall + '/2+17.5' + beyond + ')*' + S;
     d.params.mark = side('Show the number', 3);
-    d.circle('0', cy, '25*mark', { fill: '#ffffff', stroke: '#6b6b70', width: 1.5 });
+    // A circle of size 0 is still a dot: it goes to a jamb, below the line there.
+    d.circle('-w*0.5*(1-mark)', cy + '*mark', '25*mark', { fill: '#ffffff', stroke: '#6b6b70', width: 1.4 });
+    d.draw.unshift(d.draw.pop());
+    d.noFill = d.noFill.map((i) => i + 1);
     d.text('', ['0', cy, '40', '25', '-a'], { fontsize: 11.5, fontweight: 2, textfill: { type: 2, color: 0xff1c1c1e | 0 } });
     return d;
 }
@@ -80,9 +98,10 @@ function leaf(d, hx, len, turn, o = {}) {
     d.add('M ' + p(0, 0) + ' L ' + p(0, 1), { fill: false, width: o.width || 1.8, ...(o.stroke ? { stroke: o.stroke } : {}) });
     return [p(0, 1), p(c, c), p(1, 0)];
 }
-/* What is pressed: the gap and the swing of the leaves. */
-function pressed(d, ...parts) {
-    d.bound = 'M ' + parts.join(' L ') + ' Z';
+/* What is pressed: the gap and the swing of the leaves. Every point is one that is drawn. */
+function pressed(d, thick, turn, swing) {
+    const [a, b] = corners(thick, turn);
+    d.bound = 'M ' + [d.pt(...a), d.pt(...b), ...swing].join(' L ') + ' Z';
     return d;
 }
 
@@ -91,81 +110,92 @@ const openings = {
     keywords: ['door', 'window', 'floor plan', 'opening', 'wall', 'room'],
     shapes: [
         ['window', 'Window', 1200, 240, { kind: 'window', height: 1200, online: 'open', words: 'glazing casement pane' }, (d) => {
+            d.wall = WALL;
             gap(d);
-            const y = [['-' + T + '/2'], ['0'], [T + '/2']];
+            const y = [['-' + d.wall + '/2'], ['0'], [d.wall + '/2']];
             d.lines(y.map(([v]) => [['-' + HALF, v], [HALF, v]]), { width: 1.2 });
             number(turnsFlip(d));
         }],
         ['windowtwo', 'Two-part window', 1800, 240, { kind: 'window', height: 1200, online: 'open', words: 'glazing double casement mullion' }, (d) => {
+            d.wall = WALL_OF_WIDE;
             gap(d);
-            d.lines(['-' + T + '/2', '0', T + '/2'].map((v) => [['-' + HALF, v], [HALF, v]]), { width: 1.2 });
-            d.lines([[['0', '-' + T + '/2'], ['0', T + '/2']]], { width: 3 });
+            d.lines(['-' + d.wall + '/2', '0', d.wall + '/2'].map((v) => [['-' + HALF, v], [HALF, v]]), { width: 1.2 });
+            d.lines([[['0', '-' + d.wall + '/2'], ['0', d.wall + '/2']]], { width: 3 });
             number(turnsFlip(d));
         }],
         ['windowbay', 'Bay window', 2400, 240, { kind: 'window', height: 1400, online: 'open', words: 'bow projecting' }, (d) => {
+            d.wall = WALL_OF_WIDE;
             gap(turnsFlip(d));
-            const out = (f) => '-(' + T + '/2+w*' + f + ')*' + S;
-            const face = '-' + T + '/2*' + S;
+            const out = (f) => '-(' + d.wall + '/2+w*' + f + ')*' + S;
+            const face = '-' + d.wall + '/2*' + S;
             d.poly([['-' + HALF, face], ['-w*0.3', out(0.25)], ['w*0.3', out(0.25)], [HALF, face]], { width: 1.4 });
             d.lines([[['-w*0.44', face], ['-w*0.275', out(0.2)], ['w*0.275', out(0.2)], ['w*0.44', face]]], { width: 1.2 });
             number(d, '+w*0.25');
+            d.view = [90, 90];
         }],
         ['door', 'Door', 900, 240, { kind: 'door', height: 2100, online: 'open', words: 'single swing hinged leaf' }, (d) => {
-            gap(turns(d));
+            d.wall = WALL;
+            gap(turns(d), E);
             const [tip, mid, end] = leaf(d, -0.5, 1, E);
             number(d);
-            pressed(d, hingeCorner(d), endCorner(d), end, mid, tip);
+            pressed(d, d.wall, E, [end, mid, tip]);
+            d.view = [50, 100];
         }],
         ['doordouble', 'Double door', 1600, 240, { kind: 'door', height: 2100, online: 'open', words: 'french doors pair two leaves' }, (d) => {
+            d.wall = WALL_OF_WIDE;
             gap(turnsFlip(d));
             const a = leaf(d, -0.5, 0.5, '');
             const b = leaf(d, 0.5, 0.5, '');
             number(d);
-            pressed(d, corner(d, '-'), corner(d, ''), b[0], b[1], b[2], a[1], a[0]);
+            pressed(d, d.wall, '', [b[0], b[1], b[2], a[1], a[0]]);
+            d.view = [90, 90];
         }],
         ['doorsliding', 'Sliding door', 1800, 240, { kind: 'door', height: 2100, online: 'open', words: 'patio glass panels' }, (d) => {
+            d.wall = WALL_OF_WIDE;
             gap(turnsFlip(d));
             for (const [x, s] of [['-w*0.225', '-'], ['w*0.225', '']]) {
-                d.box(x, s + T + '*0.14', 'w*0.55', T + '*0.2', { width: 1.4 });
+                d.box(x, s + d.wall + '*0.14', 'w*0.55', d.wall + '*0.2', { width: 1.4 });
             }
             number(d);
         }],
         ['doorfolding', 'Folding door', 2400, 240, { kind: 'door', height: 2100, online: 'open', words: 'bifold concertina accordion' }, (d) => {
+            d.wall = WALL_OF_WIDE;
             gap(turns(d));
             const x = (f) => '-w*' + f + '*' + E;
             const y = 'w*0.18*' + S;
             d.lines([[[x(0.5), '0'], [x(0.42), y], [x(0.34), '0'], [x(0.26), y], [x(0.18), '0']]], { width: 1.8 });
             d.lines([[[x(0.18), '0'], ['w*0.5*' + E, '0']]], { width: 1, dash: true });
             number(d);
+            d.view = [90, 45];
         }],
         ['doorpocket', 'Pocket door', 900, 240, { kind: 'door', height: 2100, online: 'open', words: 'sliding cavity hidden' }, (d) => {
+            d.wall = WALL;
             gap(turns(d));
             // From `a` to `b`, parts of the width from the end where the pocket begins.
             const panel = (a, b) => [[a, '-'], [b, '-'], [b, ''], [a, '']].map(([f, up]) => [
-                (f < 0 ? '-' : '') + 'w*' + Math.abs(f) + '*' + E, up + T + '*0.12']);
+                (f < 0 ? '-' : '') + 'w*' + Math.abs(f) + '*' + E, up + d.wall + '*0.12']);
             d.poly(panel(0.5, 1.4), { fill: '#ffffff', width: 1, dash: true });
             d.poly(panel(-0.35, 0.65), { width: 1.4 });
             number(d);
+            d.view = [50, 90];
         }],
         ['doorgarage', 'Garage door', 2400, 240, { kind: 'door', height: 2100, online: 'open', words: 'up and over roller overhead' }, (d) => {
+            d.wall = WALL_OF_WIDE;
             gap(turnsFlip(d));
             d.lines([[['-' + HALF, '0'], [HALF, '0']]], { width: 1.8 });
             const y = 'w*0.45*' + S;
             d.lines([[['-w*0.48', '0'], ['-w*0.48', y], ['w*0.48', y], ['w*0.48', '0']]], { width: 1, dash: true });
             number(d);
+            d.view = [90, 90];
         }],
         ['gap', 'Opening', 1000, 240, { kind: 'opening', height: 2100, online: 'open', words: 'archway doorway without door hole pass-through' }, (d) => {
+            d.wall = WALL;
             gap(d);
-            d.lines([[['-' + HALF, '-' + T + '/2'], [HALF, '-' + T + '/2']], [['-' + HALF, T + '/2'], [HALF, T + '/2']]], { width: 1, dash: true });
+            d.lines([[['-' + HALF, '-' + d.wall + '/2'], [HALF, '-' + d.wall + '/2']], [['-' + HALF, d.wall + '/2'], [HALF, d.wall + '/2']]], { width: 1, dash: true });
         }],
     ],
 };
 function turnsFlip(d) { return turns(d, false); }
-/* Corners of the gap, on the side away from the leaf. */
-function corner(d, sign) { return d.pt(sign + HALF, '-' + T + '/2*' + S); }
-function hingeCorner(d) { return d.pt('-' + HALF + '*' + E, '-' + T + '/2*' + S); }
-function endCorner(d) { return d.pt(HALF + '*' + E, '-' + T + '/2*' + S); }
-
 /* ---- stairs ------------------------------------------------------------------------------------ */
 
 const arrow = (d, list, size = 90) => {
@@ -415,11 +445,14 @@ function gatePosts(d) {
     }
 }
 /* Nothing of the fence between the posts. */
-function gateGap(d) {
-    d.poly([['-' + HALF, '-h/2'], [HALF, '-h/2'], [HALF, 'h/2'], ['-' + HALF, 'h/2']], { stroke: false });
+function gateGap(d, turn) {
+    d.poly(corners('h', turn), { stroke: false });
 }
 /* Its name, on the side away from the leaf and upright. */
-function gateName(d) { d.text('Gate', ['0', '-18*' + S, 'w', '24', '-a'], { fontsize: 14 }); }
+function gateName(d) {
+    d.text('Gate', ['0', '-18*' + S, 'w', '24', '-a'], { fontsize: 14 });
+    d.sample = '\n';
+}
 const LEAF = { width: 3 };
 
 const fittings = {
@@ -430,7 +463,7 @@ const fittings = {
             const v = [['0', '-h/2'], ['0', 'h/2']];
             d.lines([v], { stroke: '#ffffff', width: 11 });
             d.lines([v], { width: 7 });
-            for (const y of ['-h/2', 'h/2']) { d.circle('0', y, '13', { fill: '#0a9d8f', stroke: '#ffffff', width: 2 }); }
+            for (const y of ['-h/2', 'h/2']) { d.circle('0', y, '13', { fill: '#ffffff', width: 2.5 }); }
             d.title('', 'right');
             d.view = [30, 100];
         }],
@@ -449,12 +482,11 @@ const fittings = {
             d.title('');
         }],
         ['gate', 'Gate', 1200, 100, { kind: 'gate', height: 1200, online: 'open', stroke: WOOD, words: 'garden fence entrance single' }, (d) => {
-            gateGap(turns(d));
+            gateGap(turns(d), E);
             const [tip, mid, end] = leaf(d, -0.5, 1, E, LEAF);
             gatePosts(d);
             gateName(d);
-            const back = (s) => d.pt(s + HALF + '*' + E, '-h/2');
-            d.bound = 'M ' + [back('-'), back(''), end, mid, tip].join(' L ') + ' Z';
+            pressed(d, 'h', E, [end, mid, tip]);
             d.view = [60, 120];
         }],
         ['gatedouble', 'Double gate', 3000, 100, { kind: 'gate', height: 1800, online: 'open', stroke: WOOD, words: 'drive entrance two leaves' }, (d) => {
@@ -463,7 +495,7 @@ const fittings = {
             const b = leaf(d, 0.5, 0.5, '', LEAF);
             gatePosts(d);
             gateName(d);
-            d.bound = 'M ' + [d.pt('-' + HALF, '-h/2'), d.pt(HALF, '-h/2'), b[0], b[1], b[2], a[1], a[0]].join(' L ') + ' Z';
+            pressed(d, 'h', '', [b[0], b[1], b[2], a[1], a[0]]);
             d.view = [100, 100];
         }],
         ['gatesliding', 'Sliding gate', 3000, 100, { kind: 'gate', height: 1800, online: 'open', stroke: WOOD, words: 'drive entrance rolling' }, (d) => {
@@ -473,7 +505,7 @@ const fittings = {
             d.lines([[['w*0.62*' + E, y], ['w*1.5*' + E, y]]], { width: 1, dash: true });
             gatePosts(d);
             gateName(d);
-            d.view = [100, 100];
+            d.view = [50, 150];
         }],
         ['post', 'Fence post', 100, 100, { kind: 'post', online: 'on', stroke: WOOD, words: 'stake corner end square' }, (d) => {
             d.rect(0, 0, 100, 100, { fill: WOOD, stroke: false });
@@ -539,7 +571,9 @@ const site = {
     shapes: [
         ['stall', 'Stall', 3000, 3000, { kind: 'stall', online: 'pack', stroke: '#3b6ea8', fill: '#e8f1fd', words: 'market pitch booth stand' }, (d) => {
             d.rect(0, 0, 3000, 3000, { width: 1.5 });
-            d.text('', ['0', '0', 'w', 'h'], { fontsize: 20, fontweight: 2, textfill: { type: 2, color: 0xff1f3f66 | 0 } });
+            d.text('', ['0', '0', 'w', 'h'], { fontsize: 28, fontweight: 2, textfill: { type: 2, color: 0xff1f3f66 | 0 } });
+            d.texts[0].fit = 'shrink';
+            d.sample = 'S1';
         }],
         ['tent', 'Tent', 3000, 3000, { kind: 'tent', online: 'pack', stroke: '#3b6ea8', fill: '#e8f1fd', words: 'gazebo canopy marquee stall' }, (d) => {
             d.rect(0, 0, 3000, 3000, { width: 1.5 });

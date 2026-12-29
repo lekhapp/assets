@@ -40,7 +40,14 @@ function realOf(W, H, ratio, o) {
 function objectOf(lib, [id, name, W, H, o, draw]) {
     const d = new Drawing(W, H);
     draw(d);
+    // The engine moves only the points of a `bound` that something drawn uses.
+    const drawn = new Set(d.draw.flatMap((e) => (typeof e === 'string' ? e : e.path).match(/\d+/g)));
+    for (const i of (d.bound || '').match(/\d+/g) || []) {
+        if (!drawn.has(i)) { throw new Error(lib.id + '.' + id + ': bound uses a point that is not drawn: ' + i); }
+    }
     const size = (mm) => round((mm * POINTS_PER_MM) / lib.ratio, 2);
+    // What the picker shows as the first text.
+    const sample = d.sample;
     const template = {
         id: lib.id + '.' + id,
         name,
@@ -51,7 +58,7 @@ function objectOf(lib, [id, name, W, H, o, draw]) {
         ...(d.texts.length > 0 ? { texts: d.texts } : {}),
         style: { fillpaint: paint(o.fill || '#ffffff'), strokepaint: paint(o.stroke || INK), strokewidth: 1.5 },
         default: { width: size(W), height: size(H) },
-        ...(d.view ? { libraryview: { scale: true, width: d.view[0], height: d.view[1] } } : {}),
+        ...(d.view || sample ? { libraryview: { ...(d.view ? { scale: true, width: d.view[0], height: d.view[1] } : {}), ...(sample ? { text: sample } : {}) } } : {}),
         ...(o.online ? { online: o.online } : {}),
         params: { ...d.params, real: { value: JSON.stringify(realOf(W, H, lib.ratio, o)), order: 999, editor: { type: 255 } } },
         aliases: o.words,

@@ -38,13 +38,14 @@
         "location": "8 9 10 11 12",
         "text": "",
         "style": {
-         "fontsize": 20,
+         "fontsize": 28,
          "fontweight": 2,
          "textfill": {
           "type": 2,
           "color": -14729370
          }
-        }
+        },
+        "fit": "shrink"
        }
       ],
       "style": {
@@ -61,6 +62,9 @@
       "default": {
        "width": 85.04,
        "height": 85.04
+      },
+      "libraryview": {
+       "text": "S1"
       },
       "online": "pack",
       "params": {
