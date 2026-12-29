@@ -1,229 +1,154 @@
 {
- "library": [
-  {
-   "name": "Check",
-   "id": "test.check",
-   "category": "Check",
-   "group": "Test",
-   "objects": [
+  "library": [
     {
-     "note": "a door",
-     "template": {
-      "id": "test.check.pass.door",
-      "data": [
-       "-w/2",
-       "-h/2",
-       "w/2",
-       "-h/2",
-       "w/2",
-       "h/2",
-       "-w/2",
-       "h/2",
-       "-w/2",
-       "0",
-       "w/2",
-       "0"
-      ],
-      "draw": [
-       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
-      ],
-      "params": {
-       "real": {
-        "value": "{\"version\": 1, \"width\": 900, \"height\": 2100, \"length\": 0, \"kind\": \"door\", \"label\": \"\", \"number\": \"\", \"material\": \"\", \"measured\": {\"width\": [\"\", \"\", \"\"], \"height\": [\"\", \"\", \"\"], \"diagonal\": [\"\", \"\"]}, \"drawing\": \"\", \"scale\": {\"units\": \"mm\", \"ratio\": 50, \"mmperpoint\": 0, \"estimated\": false}}",
-        "order": 999,
-        "editor": {
-         "type": 255
+      "name": "Check",
+      "id": "test.check",
+      "category": "Check",
+      "group": "Test",
+      "objects": [
+        {
+          "note": "a door",
+          "template": {
+            "id": "test.check.pass.door",
+            "data": ["-w/2", "-h/2", "w/2", "-h/2", "w/2", "h/2", "-w/2", "h/2", "-w/2", "0", "w/2", "0"],
+            "draw": ["M 0 1 L 2 3 L 4 5 L 6 7 Z"],
+            "params": {
+              "real": {
+                "value": "{\"version\": 1, \"width\": 900, \"height\": 2100, \"length\": 0, \"kind\": \"door\", \"label\": \"\", \"number\": \"\", \"material\": \"\", \"measured\": {\"width\": [\"\", \"\", \"\"], \"height\": [\"\", \"\", \"\"], \"diagonal\": [\"\", \"\"]}, \"drawing\": \"\", \"scale\": {\"units\": \"mm\", \"ratio\": 50, \"mmperpoint\": 0, \"estimated\": false}}",
+                "order": 999,
+                "editor": {
+                  "type": 255
+                }
+              }
+            },
+            "online": "open"
+          }
+        },
+        {
+          "note": "a component with a box",
+          "template": {
+            "id": "test.check.pass.controller",
+            "data": ["-w/2", "-h/2", "w/2", "-h/2", "w/2", "h/2", "-w/2", "h/2", "-w/2", "0", "w/2", "0"],
+            "draw": ["M 0 1 L 2 3 L 4 5 L 6 7 Z"],
+            "ports": [
+              {
+                "id": "p1",
+                "x": 8,
+                "y": 9,
+                "dir": "left"
+              },
+              {
+                "id": "p2",
+                "x": 10,
+                "y": 11,
+                "dir": "right"
+              }
+            ],
+            "params": {
+              "equipment": {
+                "value": "{\"version\": 1, \"type\": \"controller\", \"letter\": \"A\", \"number\": \"\", \"name\": \"Door controller\", \"properties\": {\"rating\": \"16 A\", \"maker\": \"\", \"partnumber\": \"\"}, \"ports\": {\"p1\": {\"name\": \"+12 V\", \"kind\": \"power\", \"side\": \"left\"}, \"p2\": {\"name\": \"OUT\", \"kind\": \"output\", \"side\": \"right\"}}, \"real\": {\"width\": 160, \"height\": 120}, \"picture\": \"box\", \"partof\": \"\"}",
+                "order": 999,
+                "editor": {
+                  "type": 255
+                }
+              }
+            }
+          }
+        },
+        {
+          "note": "the longest name",
+          "template": {
+            "id": "test.check.pass.longest",
+            "data": ["-w/2", "-h/2", "w/2", "-h/2", "w/2", "h/2", "-w/2", "h/2", "-w/2", "0", "w/2", "0"],
+            "draw": ["M 0 1 L 2 3 L 4 5 L 6 7 Z"],
+            "ports": [
+              {
+                "id": "p1",
+                "x": 8,
+                "y": 9,
+                "dir": "left"
+              },
+              {
+                "id": "p2",
+                "x": 10,
+                "y": 11,
+                "dir": "right"
+              }
+            ],
+            "params": {
+              "equipment": {
+                "value": "{\"version\": 1, \"type\": \"controller\", \"letter\": \"A\", \"number\": \"\", \"name\": \"Door controller\", \"properties\": {\"rating\": \"16 A\", \"maker\": \"\", \"partnumber\": \"\"}, \"ports\": {\"p1\": {\"name\": \"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn\", \"kind\": \"power\", \"side\": \"left\"}, \"p2\": {\"name\": \"OUT\", \"kind\": \"output\", \"side\": \"right\"}}, \"real\": {\"width\": 160, \"height\": 120}, \"picture\": \"box\", \"partof\": \"\"}",
+                "order": 999,
+                "editor": {
+                  "type": 255
+                }
+              }
+            }
+          }
+        },
+        {
+          "note": "IEC",
+          "template": {
+            "id": "test.check.pass.iec",
+            "data": ["-w/2", "-h/2", "w/2", "-h/2", "w/2", "h/2", "-w/2", "h/2", "-w/2", "0", "w/2", "0"],
+            "draw": ["M 0 1 L 2 3 L 4 5 L 6 7 Z"],
+            "ports": [
+              {
+                "id": "p1",
+                "x": 8,
+                "y": 9,
+                "dir": "left"
+              },
+              {
+                "id": "p2",
+                "x": 10,
+                "y": 11,
+                "dir": "right"
+              }
+            ],
+            "params": {
+              "equipment": {
+                "value": "{\"version\": 1, \"type\": \"switch\", \"letter\": \"A\", \"number\": \"\", \"name\": \"Door controller\", \"properties\": {\"rating\": \"16 A\", \"maker\": \"\", \"partnumber\": \"\"}, \"ports\": {\"p1\": {\"name\": \"+12 V\", \"kind\": \"power\", \"side\": \"left\"}, \"p2\": {\"name\": \"OUT\", \"kind\": \"output\", \"side\": \"right\"}}, \"picture\": \"symbol\", \"partof\": \"\"}",
+                "order": 999,
+                "editor": {
+                  "type": 255
+                }
+              }
+            }
+          }
+        },
+        {
+          "note": "ANSI",
+          "template": {
+            "id": "test.check.pass.ansi",
+            "data": ["-w/2", "-h/2", "w/2", "-h/2", "w/2", "h/2", "-w/2", "h/2", "-w/2", "0", "w/2", "0"],
+            "draw": ["M 0 1 L 2 3 L 4 5 L 6 7 Z"],
+            "ports": [
+              {
+                "id": "p1",
+                "x": 8,
+                "y": 9,
+                "dir": "left"
+              },
+              {
+                "id": "p2",
+                "x": 10,
+                "y": 11,
+                "dir": "right"
+              }
+            ],
+            "params": {
+              "equipment": {
+                "value": "{\"version\": 1, \"type\": \"switch\", \"letter\": \"A\", \"number\": \"\", \"name\": \"Door controller\", \"properties\": {\"rating\": \"16 A\", \"maker\": \"\", \"partnumber\": \"\"}, \"ports\": {\"p1\": {\"name\": \"+12 V\", \"kind\": \"power\", \"side\": \"left\"}, \"p2\": {\"name\": \"OUT\", \"kind\": \"output\", \"side\": \"right\"}}, \"real\": {\"width\": 160, \"height\": 120}, \"picture\": \"symbol\", \"partof\": \"\"}",
+                "order": 999,
+                "editor": {
+                  "type": 255
+                }
+              }
+            }
+          }
         }
-       }
-      },
-      "online": "open"
-     }
-    },
-    {
-     "note": "a component with a box",
-     "template": {
-      "id": "test.check.pass.controller",
-      "data": [
-       "-w/2",
-       "-h/2",
-       "w/2",
-       "-h/2",
-       "w/2",
-       "h/2",
-       "-w/2",
-       "h/2",
-       "-w/2",
-       "0",
-       "w/2",
-       "0"
-      ],
-      "draw": [
-       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
-      ],
-      "ports": [
-       {
-        "id": "p1",
-        "x": 8,
-        "y": 9,
-        "dir": "left"
-       },
-       {
-        "id": "p2",
-        "x": 10,
-        "y": 11,
-        "dir": "right"
-       }
-      ],
-      "params": {
-       "equipment": {
-        "value": "{\"version\": 1, \"type\": \"controller\", \"letter\": \"A\", \"number\": \"\", \"name\": \"Door controller\", \"properties\": {\"rating\": \"16 A\", \"maker\": \"\", \"partnumber\": \"\"}, \"ports\": {\"p1\": {\"name\": \"+12 V\", \"kind\": \"power\", \"side\": \"left\"}, \"p2\": {\"name\": \"OUT\", \"kind\": \"output\", \"side\": \"right\"}}, \"real\": {\"width\": 160, \"height\": 120}, \"picture\": \"box\", \"partof\": \"\"}",
-        "order": 999,
-        "editor": {
-         "type": 255
-        }
-       }
-      }
-     }
-    },
-    {
-     "note": "the longest name",
-     "template": {
-      "id": "test.check.pass.longest",
-      "data": [
-       "-w/2",
-       "-h/2",
-       "w/2",
-       "-h/2",
-       "w/2",
-       "h/2",
-       "-w/2",
-       "h/2",
-       "-w/2",
-       "0",
-       "w/2",
-       "0"
-      ],
-      "draw": [
-       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
-      ],
-      "ports": [
-       {
-        "id": "p1",
-        "x": 8,
-        "y": 9,
-        "dir": "left"
-       },
-       {
-        "id": "p2",
-        "x": 10,
-        "y": 11,
-        "dir": "right"
-       }
-      ],
-      "params": {
-       "equipment": {
-        "value": "{\"version\": 1, \"type\": \"controller\", \"letter\": \"A\", \"number\": \"\", \"name\": \"Door controller\", \"properties\": {\"rating\": \"16 A\", \"maker\": \"\", \"partnumber\": \"\"}, \"ports\": {\"p1\": {\"name\": \"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn\", \"kind\": \"power\", \"side\": \"left\"}, \"p2\": {\"name\": \"OUT\", \"kind\": \"output\", \"side\": \"right\"}}, \"real\": {\"width\": 160, \"height\": 120}, \"picture\": \"box\", \"partof\": \"\"}",
-        "order": 999,
-        "editor": {
-         "type": 255
-        }
-       }
-      }
-     }
-    },
-    {
-     "note": "IEC",
-     "template": {
-      "id": "test.check.pass.iec",
-      "data": [
-       "-w/2",
-       "-h/2",
-       "w/2",
-       "-h/2",
-       "w/2",
-       "h/2",
-       "-w/2",
-       "h/2",
-       "-w/2",
-       "0",
-       "w/2",
-       "0"
-      ],
-      "draw": [
-       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
-      ],
-      "ports": [
-       {
-        "id": "p1",
-        "x": 8,
-        "y": 9,
-        "dir": "left"
-       },
-       {
-        "id": "p2",
-        "x": 10,
-        "y": 11,
-        "dir": "right"
-       }
-      ],
-      "params": {
-       "equipment": {
-        "value": "{\"version\": 1, \"type\": \"switch\", \"letter\": \"A\", \"number\": \"\", \"name\": \"Door controller\", \"properties\": {\"rating\": \"16 A\", \"maker\": \"\", \"partnumber\": \"\"}, \"ports\": {\"p1\": {\"name\": \"+12 V\", \"kind\": \"power\", \"side\": \"left\"}, \"p2\": {\"name\": \"OUT\", \"kind\": \"output\", \"side\": \"right\"}}, \"picture\": \"symbol\", \"partof\": \"\"}",
-        "order": 999,
-        "editor": {
-         "type": 255
-        }
-       }
-      }
-     }
-    },
-    {
-     "note": "ANSI",
-     "template": {
-      "id": "test.check.pass.ansi",
-      "data": [
-       "-w/2",
-       "-h/2",
-       "w/2",
-       "-h/2",
-       "w/2",
-       "h/2",
-       "-w/2",
-       "h/2",
-       "-w/2",
-       "0",
-       "w/2",
-       "0"
-      ],
-      "draw": [
-       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
-      ],
-      "ports": [
-       {
-        "id": "p1",
-        "x": 8,
-        "y": 9,
-        "dir": "left"
-       },
-       {
-        "id": "p2",
-        "x": 10,
-        "y": 11,
-        "dir": "right"
-       }
-      ],
-      "params": {
-       "equipment": {
-        "value": "{\"version\": 1, \"type\": \"switch\", \"letter\": \"A\", \"number\": \"\", \"name\": \"Door controller\", \"properties\": {\"rating\": \"16 A\", \"maker\": \"\", \"partnumber\": \"\"}, \"ports\": {\"p1\": {\"name\": \"+12 V\", \"kind\": \"power\", \"side\": \"left\"}, \"p2\": {\"name\": \"OUT\", \"kind\": \"output\", \"side\": \"right\"}}, \"real\": {\"width\": 160, \"height\": 120}, \"picture\": \"symbol\", \"partof\": \"\"}",
-        "order": 999,
-        "editor": {
-         "type": 255
-        }
-       }
-      }
-     }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }

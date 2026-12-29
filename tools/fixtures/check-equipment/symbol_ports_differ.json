@@ -1,102 +1,72 @@
 {
- "library": [
-  {
-   "name": "Check",
-   "id": "test.check",
-   "category": "Check",
-   "group": "Test",
-   "objects": [
+  "library": [
     {
-     "note": "IEC",
-     "template": {
-      "id": "test.check.relay.iec",
-      "data": [
-       "-w/2",
-       "-h/2",
-       "w/2",
-       "-h/2",
-       "w/2",
-       "h/2",
-       "-w/2",
-       "h/2",
-       "-w/2",
-       "0",
-       "w/2",
-       "0"
-      ],
-      "draw": [
-       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
-      ],
-      "ports": [
-       {
-        "id": "p1",
-        "x": 8,
-        "y": 9,
-        "dir": "left"
-       },
-       {
-        "id": "p2",
-        "x": 10,
-        "y": 11,
-        "dir": "right"
-       }
-      ],
-      "params": {
-       "equipment": {
-        "value": "{\"version\": 1, \"type\": \"relay\", \"letter\": \"A\", \"number\": \"\", \"name\": \"Door controller\", \"properties\": {\"rating\": \"16 A\", \"maker\": \"\", \"partnumber\": \"\"}, \"ports\": {\"p1\": {\"name\": \"+12 V\", \"kind\": \"power\", \"side\": \"left\"}, \"p2\": {\"name\": \"OUT\", \"kind\": \"output\", \"side\": \"right\"}}, \"real\": {\"width\": 160, \"height\": 120}, \"picture\": \"symbol\", \"partof\": \"\"}",
-        "order": 999,
-        "editor": {
-         "type": 255
+      "name": "Check",
+      "id": "test.check",
+      "category": "Check",
+      "group": "Test",
+      "objects": [
+        {
+          "note": "IEC",
+          "template": {
+            "id": "test.check.relay.iec",
+            "data": ["-w/2", "-h/2", "w/2", "-h/2", "w/2", "h/2", "-w/2", "h/2", "-w/2", "0", "w/2", "0"],
+            "draw": ["M 0 1 L 2 3 L 4 5 L 6 7 Z"],
+            "ports": [
+              {
+                "id": "p1",
+                "x": 8,
+                "y": 9,
+                "dir": "left"
+              },
+              {
+                "id": "p2",
+                "x": 10,
+                "y": 11,
+                "dir": "right"
+              }
+            ],
+            "params": {
+              "equipment": {
+                "value": "{\"version\": 1, \"type\": \"relay\", \"letter\": \"A\", \"number\": \"\", \"name\": \"Door controller\", \"properties\": {\"rating\": \"16 A\", \"maker\": \"\", \"partnumber\": \"\"}, \"ports\": {\"p1\": {\"name\": \"+12 V\", \"kind\": \"power\", \"side\": \"left\"}, \"p2\": {\"name\": \"OUT\", \"kind\": \"output\", \"side\": \"right\"}}, \"real\": {\"width\": 160, \"height\": 120}, \"picture\": \"symbol\", \"partof\": \"\"}",
+                "order": 999,
+                "editor": {
+                  "type": 255
+                }
+              }
+            }
+          }
+        },
+        {
+          "note": "ANSI with other ids",
+          "template": {
+            "id": "test.check.symbol_ports_differ",
+            "data": ["-w/2", "-h/2", "w/2", "-h/2", "w/2", "h/2", "-w/2", "h/2", "-w/2", "0", "w/2", "0"],
+            "draw": ["M 0 1 L 2 3 L 4 5 L 6 7 Z"],
+            "ports": [
+              {
+                "id": "a1",
+                "x": 8,
+                "y": 9
+              },
+              {
+                "id": "a2",
+                "x": 10,
+                "y": 11
+              }
+            ],
+            "params": {
+              "equipment": {
+                "value": "{\"version\": 1, \"type\": \"relay\", \"letter\": \"A\", \"number\": \"\", \"name\": \"Door controller\", \"properties\": {\"rating\": \"16 A\", \"maker\": \"\", \"partnumber\": \"\"}, \"ports\": {\"a1\": {\"name\": \"+12 V\", \"kind\": \"power\", \"side\": \"left\"}, \"a2\": {\"name\": \"OUT\", \"kind\": \"output\", \"side\": \"right\"}}, \"real\": {\"width\": 160, \"height\": 120}, \"picture\": \"symbol\", \"partof\": \"\"}",
+                "order": 999,
+                "editor": {
+                  "type": 255
+                }
+              }
+            }
+          }
         }
-       }
-      }
-     }
-    },
-    {
-     "note": "ANSI with other ids",
-     "template": {
-      "id": "test.check.symbol_ports_differ",
-      "data": [
-       "-w/2",
-       "-h/2",
-       "w/2",
-       "-h/2",
-       "w/2",
-       "h/2",
-       "-w/2",
-       "h/2",
-       "-w/2",
-       "0",
-       "w/2",
-       "0"
-      ],
-      "draw": [
-       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
-      ],
-      "ports": [
-       {
-        "id": "a1",
-        "x": 8,
-        "y": 9
-       },
-       {
-        "id": "a2",
-        "x": 10,
-        "y": 11
-       }
-      ],
-      "params": {
-       "equipment": {
-        "value": "{\"version\": 1, \"type\": \"relay\", \"letter\": \"A\", \"number\": \"\", \"name\": \"Door controller\", \"properties\": {\"rating\": \"16 A\", \"maker\": \"\", \"partnumber\": \"\"}, \"ports\": {\"a1\": {\"name\": \"+12 V\", \"kind\": \"power\", \"side\": \"left\"}, \"a2\": {\"name\": \"OUT\", \"kind\": \"output\", \"side\": \"right\"}}, \"real\": {\"width\": 160, \"height\": 120}, \"picture\": \"symbol\", \"partof\": \"\"}",
-        "order": 999,
-        "editor": {
-         "type": 255
-        }
-       }
-      }
-     }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }
