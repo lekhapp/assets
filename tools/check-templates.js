@@ -27,11 +27,26 @@
  *                                curve with no `connect` and no port, or
  *                                `connect: "none"`)
  *
+ * and for real sizes, lines and components (Work 01MARJF5WER6WFCXFQAKNYRS76
+ * spec 02 §4, 03 §4 and 07 §1; fixtures in tools/fixtures/check-equipment/):
+ *
+ *   real_invalid                 the hidden parameter `real` is malformed
+ *   online_unknown               `online` is not open, inline, on or pack
+ *   online_without_real          `online` without the size a line needs
+ *   equipment_invalid            the hidden parameter `equipment` is malformed
+ *   equipment_ports_mismatch     the keys of its `ports` are not exactly the ids
+ *                                of the template's connection points
+ *   symbol_ports_differ          two symbols of one component type (IEC and
+ *                                ANSI) have other port ids
+ *   port_ids_changed             a port id of the same template id in an earlier
+ *                                folder (vN) is gone: wires store it
+ *
  * Usage:
  *   node tools/check-templates.js [dir…]   (default: stencils/v6)
  *
  * Every *.json file of each folder is checked, except the generated `_*.json`
- * outputs. Exit 0 when nothing fails; else exit 1, one line per failure naming
+ * outputs. A folder named vN is also compared with every older vN beside it.
+ * Exit 0 when nothing fails; else exit 1, one line per failure naming
  * the file, the template id and the code.
  */
 
@@ -176,6 +191,126 @@ function isDrawPathClosed(pathStr, data) {
     return drawn.length > 0 && drawn.every((s) => s.closed);
 }
 
+const ONLINE_WAYS = ['open', 'inline', 'on', 'pack'];
+const REAL_UNITS = ['mm', 'cm', 'm', 'ftin', 'in'];
+const PORT_KINDS = ['power', 'ground', 'input', 'output', 'data', 'relay', 'network', 'other'];
+const PORT_SIDES = ['left', 'right', 'top', 'bottom'];
+const PICTURES = ['symbol', 'box', 'panel', 'plan'];
+const HIDDEN_VALUE_MAX_BYTES = 32 * 1024;
+const MAX_PORTS = 200;
+const MAX_PORT_NAME = 60;
+const MAX_PROPERTIES = 20;
+
+const isText = (v) => typeof v === 'string';
+const isSize = (v) => typeof v === 'number' && Number.isFinite(v) && v > 0;
+const others = (o, known) => Object.keys(o).filter((k) => !known.includes(k)).map((k) => 'unknown member ' + k);
+const hasParam = (t, name) => isObj(t.params) && Object.prototype.hasOwnProperty.call(t.params, name);
+
+/* A hidden parameter: its object, and what is wrong with it before that object is looked at. */
+function hiddenParam(t, name) {
+    const p = t.params[name];
+    if (!isObj(p) || !isObj(p.editor) || p.editor.type !== 255) { return { value: null, problems: ['not a hidden parameter'] }; }
+    if (!isText(p.value)) { return { value: null, problems: ['value is not text'] }; }
+    if (new TextEncoder().encode(p.value).length > HIDDEN_VALUE_MAX_BYTES) { return { value: null, problems: ['over 32 KB'] }; }
+    let v;
+    try { v = JSON.parse(p.value); } catch { return { value: null, problems: ['value is not JSON'] }; }
+    if (!isObj(v)) { return { value: null, problems: ['value is not an object'] }; }
+    return { value: v, problems: v.version === 1 ? [] : ['version is not 1'] };
+}
+
+function realProblems(v) {
+    const out = others(v, ['version', 'width', 'height', 'length', 'kind', 'label', 'number', 'material', 'measured', 'drawing', 'scale']);
+    for (const k of ['width', 'height']) { if (!isSize(v[k])) { out.push(k); } }
+    if (v.length !== 0 && !isSize(v.length)) { out.push('length'); }
+    if (!isText(v.kind) || v.kind === '') { out.push('kind'); }
+    for (const k of ['label', 'number', 'material']) { if (!isText(v[k])) { out.push(k); } }
+    // A stencil belongs to no drawing and nobody has measured it.
+    if (v.drawing !== '') { out.push('drawing'); }
+    for (const [k, n] of [['width', 3], ['height', 3], ['diagonal', 2]]) {
+        const m = isObj(v.measured) ? v.measured[k] : undefined;
+        if (!Array.isArray(m) || m.length !== n || m.some((x) => x !== '')) { out.push('measured.' + k); }
+    }
+    const s = v.scale;
+    if (!isObj(s) || !REAL_UNITS.includes(s.units) || !isSize(s.ratio) || s.mmperpoint !== 0 || s.estimated !== false) { out.push('scale'); }
+    return out;
+}
+
+function equipmentProblems(v) {
+    const out = others(v, ['version', 'type', 'letter', 'number', 'name', 'properties', 'ports', 'real', 'picture', 'partof']);
+    if (!isText(v.type) || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(v.type)) { out.push('type'); }
+    if (!isText(v.name) || v.name === '') { out.push('name'); }
+    for (const k of ['letter', 'number', 'partof']) { if (!isText(v[k])) { out.push(k); } }
+    if (!PICTURES.includes(v.picture)) { out.push('picture'); }
+    if (!isObj(v.properties) || Object.values(v.properties).some((x) => !isText(x))) { out.push('properties'); }
+    else if (Object.keys(v.properties).length > MAX_PROPERTIES) { out.push('over ' + MAX_PROPERTIES + ' properties'); }
+    if (v.real !== undefined && !(isObj(v.real) && isSize(v.real.width) && isSize(v.real.height))) { out.push('real'); }
+    if (!isObj(v.ports)) { return [...out, 'ports']; }
+    if (Object.keys(v.ports).length > MAX_PORTS) { out.push('over ' + MAX_PORTS + ' ports'); }
+    for (const [id, p] of Object.entries(v.ports)) {
+        const bad = !isObj(p) ? 'not an object'
+            : !isText(p.name) || [...p.name].length > MAX_PORT_NAME ? 'name'
+            : !PORT_KINDS.includes(p.kind) ? 'kind'
+            : !PORT_SIDES.includes(p.side) ? 'side'
+            : others(p, ['name', 'kind', 'side'])[0];
+        if (bad !== undefined) { out.push('port ' + id + ': ' + bad); }
+    }
+    return out;
+}
+
+/* The ids of the connection points of a template, sorted. */
+function portIds(t) {
+    const ports = isObj(t) && Array.isArray(t.ports) ? t.ports : [];
+    return ports.map((p) => (isObj(p) ? p.id : undefined)).filter((id) => isText(id) && id !== '').sort();
+}
+
+/* The rules of `real`, `online` and `equipment`, as [code, detail]. */
+function checkRealThings(t) {
+    const out = [];
+    if (hasParam(t, 'real')) {
+        const { value, problems } = hiddenParam(t, 'real');
+        for (const d of [...problems, ...(value ? realProblems(value) : [])]) { out.push(['real_invalid', d]); }
+    }
+    if (t.online !== undefined) {
+        if (!ONLINE_WAYS.includes(t.online)) { out.push(['online_unknown', isText(t.online) ? t.online : typeof t.online]); }
+        if (!hasParam(t, 'real')) { out.push(['online_without_real', '']); }
+    }
+    if (hasParam(t, 'equipment')) {
+        const { value, problems } = hiddenParam(t, 'equipment');
+        for (const d of [...problems, ...(value ? equipmentProblems(value) : [])]) { out.push(['equipment_invalid', d]); }
+        if (value && isObj(value.ports)) {
+            const has = portIds(t);
+            const says = Object.keys(value.ports);
+            for (const id of says) { if (!has.includes(id)) { out.push(['equipment_ports_mismatch', id + ' is no connection point']); } }
+            for (const id of new Set(has)) { if (!says.includes(id)) { out.push(['equipment_ports_mismatch', id + ' is not in ports']); } }
+        }
+    }
+    return out;
+}
+
+/* The port ids that `before`, an earlier version of the same template, has and `now` has no more. */
+function lostPortIds(before, now) {
+    const has = portIds(now);
+    return portIds(before).filter((id) => !has.includes(id));
+}
+
+/* Symbols of one component type with other port ids than the first symbol of that type. */
+function checkSymbolPorts(templates) {
+    const first = new Map();
+    const out = [];
+    for (const t of templates) {
+        if (!isObj(t) || !hasParam(t, 'equipment')) { continue; }
+        const { value } = hiddenParam(t, 'equipment');
+        if (!value || value.picture !== 'symbol' || !isText(value.type)) { continue; }
+        const ids = portIds(t).join(' ');
+        const seen = first.get(value.type);
+        if (seen === undefined) { first.set(value.type, { id: t.id, ids }); }
+        else if (seen.ids !== ids) {
+            out.push({ templateId: isText(t.id) ? t.id : '', code: 'symbol_ports_differ', detail: value.type + ', as ' + seen.id });
+        }
+    }
+    return out;
+}
+
 /* The failures of one template body, as { templateId, code, detail }; a by-reference body has none. */
 function checkTemplate(template) {
     if (!isObj(template)) { return []; }
@@ -231,21 +366,49 @@ function checkTemplate(template) {
         const closed = first === null || isClosedPolygon(template) || isDrawPathClosed(first, data || []);
         if (!closed) { fail('boundary_not_closed', 'first draw path'); }
     }
+    for (const [code, detail] of checkRealThings(template)) { fail(code, detail); }
     return out;
 }
 
 /* Every template of a library file (`templates`, `arrows`, each `library[].objects[].template`), in file order. */
-function checkLibraryFile(file) {
+function templatesOf(file) {
     if (!isObj(file)) { return []; }
-    const out = [];
-    const each = (list, pick) => {
-        if (Array.isArray(list)) { for (const e of list) { out.push(...checkTemplate(pick(e))); } }
+    const list = (v) => (Array.isArray(v) ? v : []);
+    return [...list(file.templates), ...list(file.arrows),
+        ...list(file.library).filter(isObj).flatMap((cat) => list(cat.objects)).map((o) => (isObj(o) ? o.template : undefined))];
+}
+
+function checkLibraryFile(file) {
+    return templatesOf(file).flatMap(checkTemplate);
+}
+
+const libraryFiles = (dir) => fs.readdirSync(dir).filter((f) => f.endsWith('.json') && !f.startsWith('_')).sort();
+
+/* The folders vM beside `dir` (vN) with M below N, oldest first. */
+function earlierFolders(dir) {
+    const parts = (name) => (/^v\d+(\.\d+)*$/.test(name) ? name.slice(1).split('.').map(Number) : null);
+    const below = (a, b) => {
+        for (let i = 0; i < Math.max(a.length, b.length); i++) {
+            if ((a[i] || 0) !== (b[i] || 0)) { return (a[i] || 0) - (b[i] || 0); }
+        }
+        return 0;
     };
-    each(file.templates, (t) => t);
-    each(file.arrows, (t) => t);
-    if (Array.isArray(file.library)) {
-        for (const cat of file.library) {
-            if (isObj(cat)) { each(cat.objects, (o) => (isObj(o) ? o.template : undefined)); }
+    const own = parts(path.basename(dir));
+    if (own === null) { return []; }
+    return fs.readdirSync(path.dirname(dir)).filter((n) => parts(n) !== null && below(parts(n), own) < 0)
+        .sort((a, b) => below(parts(a), parts(b))).map((n) => path.join(path.dirname(dir), n));
+}
+
+/* Template id to its bodies with connection points, in these folders. */
+function earlierPorts(dirs) {
+    const out = new Map();
+    for (const dir of dirs) {
+        for (const f of libraryFiles(dir)) {
+            const text = fs.readFileSync(path.join(dir, f), 'utf8');
+            if (!text.includes('"ports"')) { continue; } // most files: not worth parsing
+            for (const t of templatesOf(JSON.parse(text))) {
+                if (portIds(t).length > 0) { out.set(t.id, [...(out.get(t.id) || []), { dir, template: t }]); }
+            }
         }
     }
     return out;
@@ -257,7 +420,9 @@ function checkDir(dir) {
         throw new Error('not a folder: ' + dir);
     }
     const out = [];
-    const files = fs.readdirSync(dir).filter((f) => f.endsWith('.json') && !f.startsWith('_')).sort();
+    const files = libraryFiles(dir);
+    const before = earlierPorts(earlierFolders(path.resolve(dir)));
+    const seen = []; // { file, template }
     for (const f of files) {
         const file = path.join(dir, f);
         let json;
@@ -268,6 +433,17 @@ function checkDir(dir) {
             continue;
         }
         for (const x of checkLibraryFile(json)) { out.push(Object.assign({ file }, x)); }
+        for (const t of templatesOf(json)) {
+            if (!isObj(t)) { continue; }
+            // A body that only names its template has no connection points of its own.
+            if (Object.keys(t).length === 1 && 'id' in t) { continue; }
+            seen.push({ file, template: t });
+            const lost = new Set((before.get(t.id) || []).flatMap((e) => lostPortIds(e.template, t)));
+            for (const id of lost) { out.push({ file, templateId: t.id, code: 'port_ids_changed', detail: id + ' is gone' }); }
+        }
+    }
+    for (const x of checkSymbolPorts(seen.map((e) => e.template))) {
+        out.push(Object.assign({ file: seen.find((e) => e.template.id === x.templateId).file }, x));
     }
     return { files: files.length, failures: out };
 }
@@ -298,7 +474,7 @@ function main(argv) {
     return 0;
 }
 
-module.exports = { checkTemplate, checkLibraryFile, checkDir, isDrawPathClosed };
+module.exports = { checkTemplate, checkLibraryFile, checkDir, checkSymbolPorts, lostPortIds, isDrawPathClosed };
 
 if (require.main === module) {
     process.exitCode = main(process.argv.slice(2));

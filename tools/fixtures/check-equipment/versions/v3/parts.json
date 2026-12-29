@@ -1,0 +1,60 @@
+{
+ "library": [
+  {
+   "name": "Check",
+   "id": "test.check",
+   "category": "Check",
+   "group": "Test",
+   "objects": [
+    {
+     "template": {
+      "id": "test.check.port_ids_changed",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "ports": [
+       {
+        "id": "p1",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "q2",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p3",
+        "x": 8,
+        "y": 9
+       }
+      ],
+      "params": {
+       "equipment": {
+        "value": "{\"version\": 1, \"type\": \"controller\", \"letter\": \"A\", \"number\": \"\", \"name\": \"Door controller\", \"properties\": {\"rating\": \"16 A\", \"maker\": \"\", \"partnumber\": \"\"}, \"ports\": {\"p1\": {\"name\": \"p1\", \"kind\": \"other\", \"side\": \"left\"}, \"q2\": {\"name\": \"q2\", \"kind\": \"other\", \"side\": \"left\"}, \"p3\": {\"name\": \"p3\", \"kind\": \"other\", \"side\": \"left\"}}, \"real\": {\"width\": 160, \"height\": 120}, \"picture\": \"box\", \"partof\": \"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

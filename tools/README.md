@@ -3,17 +3,19 @@
 This repository has no build step — publishing is a push (to `main`, served at
 `https://assets.lekh.app/`) — with two exceptions:
 the generated index files of a published folder, and the derived `stencils/v5/`
-folder (below). The folder the current apps read is **`stencils/v7/`**: a byte copy of
-`stencils/v6/` (published and frozen like `v5` and older) that holds the MCP
-index regenerated with the new core rows. kashi's MCP and, from the whiteboard
-release on, the apps read it (below). Once published, `v7` is frozen too.
+folder (below). The folder being edited is **`stencils/v8/`**: a byte copy of `stencils/v7/` plus
+the shape packs (below). It is not published yet; the apps of the tradespeople
+release read it. The released apps and kashi's MCP read `stencils/v7/`, which is
+published and frozen like `v6` and older.
 
 ## Before every push
 
 ```sh
-node tools/check-templates.js stencils/v7                        # the stencil check over stencils/v7
+node tools/check-templates.js stencils/v8                        # the stencil check over stencils/v8
+node tools/check-templates.js stencils/v7                        # and over stencils/v7
 node tools/check-templates.js                                    # and over stencils/v6 (the default)
-node tools/generate-stencil-index.js --check --published stencils/v7
+node tools/build-shape-packs.js --check                          # the shape packs are what their drawings give
+node tools/generate-stencil-index.js --check --published stencils/v8
 node tools/build-v5.js --check                                   # v5 is still v4's derivation
 node tools/check-self-contained.js
 node tools/check-help-videos.js                                 # help/videos/vN: index sizes and sha256, H.264 500x282 fast start, captions; no released folder changed since origin/main
@@ -21,7 +23,7 @@ node --test tools/*.test.js                                      # the tools' ow
 (cd .. && node tools/check-core-stencils.js)                     # workspace root: the new core files match lekhjs
 ```
 
-`--check` is not run on `v6` (or `v4`, `v5`) any more: the generator reads the
+`--check` is not run on `v7` (or `v4`, `v5`, `v6`) any more: the generator reads the
 current core set, `tools/core-stencils/core`, for every folder, and since the
 core files `sticky.json`, `token.json` and `frame.json` were added (Work
 01M7YWNH S2-01) a frozen folder's index no longer matches a fresh run. Frozen
@@ -35,23 +37,23 @@ was frozen (`POST_V5_CORE_FILES`), with their `lekh.*` keywords left out.
 against its `index.json` and refuses any change to a folder already on that ref.
 
 Each exits non-zero on a failure. `git diff --stat` against the last push must
-show nothing under `stencils/v2*`, `v3`, `v4`, `v5` or `v6`.
+show nothing under `stencils/v2*`, `v3`, `v4`, `v5`, `v6` or `v7`.
 
 ```sh
-node tools/generate-stencil-index.js --published stencils/v7          # rewrite stencils/v7/_index.json and _text_syntax.json
-node tools/generate-stencil-index.js --check --published stencils/v7  # fail if they are out of date
+node tools/generate-stencil-index.js --published stencils/v8          # rewrite stencils/v8/_index.json and _text_syntax.json
+node tools/generate-stencil-index.js --check --published stencils/v8  # fail if they are out of date
 ```
 
 `--published <dir>` names the folder to index; `--out` defaults to the same
-folder. **Always pass `--published stencils/v7`** (the folder being edited):
+folder. **Always pass `--published stencils/v8`** (the folder being edited):
 the default, `stencils/v4`, is left over from when v4 was the edited folder,
 and v4 is frozen now, so rewriting its index would change a folder installed
 apps download. The index files of every frozen folder (`v2.2.x`, `v3`, `v4`,
-`v5`, `v6`) are never regenerated.
+`v5`, `v6`, `v7`) are never regenerated.
 
 | File | What it is |
 |---|---|
-| `<folder>/_index.json` (today `stencils/v7`) | One row per library placement — `id`, `name`, `category`, `group`, `library`, `library_name` (the library's display name), `file`, `source`, `default_size`, `generated`, `interpret_text`, `has_params`, `text_slots`, `has_title`, and, only when set, `keywords`, `container: true`, `ports` and `connect`. `default_size` is the placement's params, else the template's params, else the template's `default`, else its `libraryview`. `has_title` is true when the template has a title: the first `texts` entry whose `external` is one of the strings `"bottom"`, `"top"`, `"left"`, `"right"`. A title is not counted in `text_slots`. The backend holds it in memory and every stencil search filters it. |
+| `<folder>/_index.json` (today `stencils/v8`) | One row per library placement — `id`, `name`, `category`, `group`, `library`, `library_name` (the library's display name), `file`, `source`, `default_size`, `generated`, `interpret_text`, `has_params`, `text_slots`, `has_title`, and, only when set, `keywords`, `container: true`, `ports` and `connect`. `default_size` is the placement's params, else the template's params, else the template's `default`, else its `libraryview`. `has_title` is true when the template has a title: the first `texts` entry whose `external` is one of the strings `"bottom"`, `"top"`, `"left"`, `"right"`. A title is not counted in `text_slots`. The backend holds it in memory and every stencil search filters it. |
 | `<folder>/_text_syntax.json` | For each template whose generator parses its own text: the separator, the markers, an authored one-line note and a worked example. |
 | `tools/text-syntax-notes.json` | **Hand-authored input.** One short line per interpreting template. |
 | `tools/stencil-keywords.json` | **Hand-authored input.** Search keywords per library and per template id, and the `containers` (libraries and ids) marked `container: true`. The generator validates it and fails, naming the problem, if its shape is wrong or an id or library it names is not in the catalogue. |
@@ -247,3 +249,27 @@ assets' copy, and both suites share the fixtures in
 `tools/fixtures/check-templates/` by content. Its tests:
 `node --test tools/*.test.js` (Node 22 and later take test globs, not a bare
 folder).
+
+## `stencils/v8` — the shape packs (Work 01MARJF5WER6WFCXFQAKNYRS76)
+
+1. `stencils/v8/` was made as a byte copy of `v7`, committed on its own. All three shape packs
+   of that Work go into this one folder, and it is published once.
+2. The library files of a pack are **generated from our own drawings**: edit
+   `tools/shape-packs/pack-N.js`, never the JSON, then run
+
+   ```sh
+   node tools/build-shape-packs.js                               # writes the pack files into stencils/v8
+   node tools/generate-stencil-index.js --published stencils/v8  # and the index, in the same commit
+   ```
+
+   Pack 1 is `doors_windows`, `stairs`, `fixed_furniture`, `kitchen`, `bathroom`, `gutter_fence`,
+   `duct_parts` and `site_plan` (66 shapes, group "Trades"). A new shape also gets its words in
+   `tools/stencil-keywords.json` (`build-shape-packs.js --keywords` prints them) and its name in
+   `libnames.json` (byte-identical here and in `lekhjs/stencils/builtin`).
+3. Two members are new. The hidden parameter `real` holds the real size in millimetres. `online`,
+   which only the library reads and a placed shape does not keep, says how the shape sits on a line:
+   `open`, `inline`, `on` or `pack`. The head of `tools/shape-packs/pack-1.js` says which point of
+   the box goes on the line.
+4. `check-templates.js` refuses a malformed `real`, `online` or `equipment` (the component rules),
+   port ids that do not match the connection points, and a port id that an older `vN` folder has
+   and this one has no more. **A port id is never renamed or used again:** wires on boards store it.

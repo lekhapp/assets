@@ -1,0 +1,2063 @@
+{
+ "library": [
+  {
+   "name": "Check",
+   "id": "test.check",
+   "category": "Check",
+   "group": "Test",
+   "objects": [
+    {
+     "note": "not JSON",
+     "template": {
+      "id": "test.check.equipment_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "ports": [
+       {
+        "id": "p1",
+        "x": 8,
+        "y": 9,
+        "dir": "left"
+       },
+       {
+        "id": "p2",
+        "x": 10,
+        "y": 11,
+        "dir": "right"
+       }
+      ],
+      "params": {
+       "equipment": {
+        "value": "controller",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      }
+     }
+    },
+    {
+     "note": "not hidden",
+     "template": {
+      "id": "test.check.equipment_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "ports": [
+       {
+        "id": "p1",
+        "x": 8,
+        "y": 9,
+        "dir": "left"
+       },
+       {
+        "id": "p2",
+        "x": 10,
+        "y": 11,
+        "dir": "right"
+       }
+      ],
+      "params": {
+       "equipment": {
+        "value": "{\"version\": 1, \"type\": \"controller\", \"letter\": \"A\", \"number\": \"\", \"name\": \"Door controller\", \"properties\": {\"rating\": \"16 A\", \"maker\": \"\", \"partnumber\": \"\"}, \"ports\": {\"p1\": {\"name\": \"+12 V\", \"kind\": \"power\", \"side\": \"left\"}, \"p2\": {\"name\": \"OUT\", \"kind\": \"output\", \"side\": \"right\"}}, \"real\": {\"width\": 160, \"height\": 120}, \"picture\": \"box\", \"partof\": \"\"}",
+        "order": 999,
+        "editor": {
+         "type": 0
+        }
+       }
+      }
+     }
+    },
+    {
+     "note": "no version",
+     "template": {
+      "id": "test.check.equipment_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "ports": [
+       {
+        "id": "p1",
+        "x": 8,
+        "y": 9,
+        "dir": "left"
+       },
+       {
+        "id": "p2",
+        "x": 10,
+        "y": 11,
+        "dir": "right"
+       }
+      ],
+      "params": {
+       "equipment": {
+        "value": "{\"type\": \"controller\", \"letter\": \"A\", \"number\": \"\", \"name\": \"Door controller\", \"properties\": {\"rating\": \"16 A\", \"maker\": \"\", \"partnumber\": \"\"}, \"ports\": {\"p1\": {\"name\": \"+12 V\", \"kind\": \"power\", \"side\": \"left\"}, \"p2\": {\"name\": \"OUT\", \"kind\": \"output\", \"side\": \"right\"}}, \"real\": {\"width\": 160, \"height\": 120}, \"picture\": \"box\", \"partof\": \"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      }
+     }
+    },
+    {
+     "note": "another version",
+     "template": {
+      "id": "test.check.equipment_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "ports": [
+       {
+        "id": "p1",
+        "x": 8,
+        "y": 9,
+        "dir": "left"
+       },
+       {
+        "id": "p2",
+        "x": 10,
+        "y": 11,
+        "dir": "right"
+       }
+      ],
+      "params": {
+       "equipment": {
+        "value": "{\"version\": 2, \"type\": \"controller\", \"letter\": \"A\", \"number\": \"\", \"name\": \"Door controller\", \"properties\": {\"rating\": \"16 A\", \"maker\": \"\", \"partnumber\": \"\"}, \"ports\": {\"p1\": {\"name\": \"+12 V\", \"kind\": \"power\", \"side\": \"left\"}, \"p2\": {\"name\": \"OUT\", \"kind\": \"output\", \"side\": \"right\"}}, \"real\": {\"width\": 160, \"height\": 120}, \"picture\": \"box\", \"partof\": \"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      }
+     }
+    },
+    {
+     "note": "type with a capital",
+     "template": {
+      "id": "test.check.equipment_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "ports": [
+       {
+        "id": "p1",
+        "x": 8,
+        "y": 9,
+        "dir": "left"
+       },
+       {
+        "id": "p2",
+        "x": 10,
+        "y": 11,
+        "dir": "right"
+       }
+      ],
+      "params": {
+       "equipment": {
+        "value": "{\"version\": 1, \"type\": \"Controller\", \"letter\": \"A\", \"number\": \"\", \"name\": \"Door controller\", \"properties\": {\"rating\": \"16 A\", \"maker\": \"\", \"partnumber\": \"\"}, \"ports\": {\"p1\": {\"name\": \"+12 V\", \"kind\": \"power\", \"side\": \"left\"}, \"p2\": {\"name\": \"OUT\", \"kind\": \"output\", \"side\": \"right\"}}, \"real\": {\"width\": 160, \"height\": 120}, \"picture\": \"box\", \"partof\": \"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      }
+     }
+    },
+    {
+     "note": "type with a space",
+     "template": {
+      "id": "test.check.equipment_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "ports": [
+       {
+        "id": "p1",
+        "x": 8,
+        "y": 9,
+        "dir": "left"
+       },
+       {
+        "id": "p2",
+        "x": 10,
+        "y": 11,
+        "dir": "right"
+       }
+      ],
+      "params": {
+       "equipment": {
+        "value": "{\"version\": 1, \"type\": \"door controller\", \"letter\": \"A\", \"number\": \"\", \"name\": \"Door controller\", \"properties\": {\"rating\": \"16 A\", \"maker\": \"\", \"partnumber\": \"\"}, \"ports\": {\"p1\": {\"name\": \"+12 V\", \"kind\": \"power\", \"side\": \"left\"}, \"p2\": {\"name\": \"OUT\", \"kind\": \"output\", \"side\": \"right\"}}, \"real\": {\"width\": 160, \"height\": 120}, \"picture\": \"box\", \"partof\": \"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      }
+     }
+    },
+    {
+     "note": "no name",
+     "template": {
+      "id": "test.check.equipment_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "ports": [
+       {
+        "id": "p1",
+        "x": 8,
+        "y": 9,
+        "dir": "left"
+       },
+       {
+        "id": "p2",
+        "x": 10,
+        "y": 11,
+        "dir": "right"
+       }
+      ],
+      "params": {
+       "equipment": {
+        "value": "{\"version\": 1, \"type\": \"controller\", \"letter\": \"A\", \"number\": \"\", \"name\": \"\", \"properties\": {\"rating\": \"16 A\", \"maker\": \"\", \"partnumber\": \"\"}, \"ports\": {\"p1\": {\"name\": \"+12 V\", \"kind\": \"power\", \"side\": \"left\"}, \"p2\": {\"name\": \"OUT\", \"kind\": \"output\", \"side\": \"right\"}}, \"real\": {\"width\": 160, \"height\": 120}, \"picture\": \"box\", \"partof\": \"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      }
+     }
+    },
+    {
+     "note": "letter is a number",
+     "template": {
+      "id": "test.check.equipment_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "ports": [
+       {
+        "id": "p1",
+        "x": 8,
+        "y": 9,
+        "dir": "left"
+       },
+       {
+        "id": "p2",
+        "x": 10,
+        "y": 11,
+        "dir": "right"
+       }
+      ],
+      "params": {
+       "equipment": {
+        "value": "{\"version\": 1, \"type\": \"controller\", \"letter\": 1, \"number\": \"\", \"name\": \"Door controller\", \"properties\": {\"rating\": \"16 A\", \"maker\": \"\", \"partnumber\": \"\"}, \"ports\": {\"p1\": {\"name\": \"+12 V\", \"kind\": \"power\", \"side\": \"left\"}, \"p2\": {\"name\": \"OUT\", \"kind\": \"output\", \"side\": \"right\"}}, \"real\": {\"width\": 160, \"height\": 120}, \"picture\": \"box\", \"partof\": \"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      }
+     }
+    },
+    {
+     "note": "no number",
+     "template": {
+      "id": "test.check.equipment_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "ports": [
+       {
+        "id": "p1",
+        "x": 8,
+        "y": 9,
+        "dir": "left"
+       },
+       {
+        "id": "p2",
+        "x": 10,
+        "y": 11,
+        "dir": "right"
+       }
+      ],
+      "params": {
+       "equipment": {
+        "value": "{\"version\": 1, \"type\": \"controller\", \"letter\": \"A\", \"name\": \"Door controller\", \"properties\": {\"rating\": \"16 A\", \"maker\": \"\", \"partnumber\": \"\"}, \"ports\": {\"p1\": {\"name\": \"+12 V\", \"kind\": \"power\", \"side\": \"left\"}, \"p2\": {\"name\": \"OUT\", \"kind\": \"output\", \"side\": \"right\"}}, \"real\": {\"width\": 160, \"height\": 120}, \"picture\": \"box\", \"partof\": \"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      }
+     }
+    },
+    {
+     "note": "unknown picture",
+     "template": {
+      "id": "test.check.equipment_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "ports": [
+       {
+        "id": "p1",
+        "x": 8,
+        "y": 9,
+        "dir": "left"
+       },
+       {
+        "id": "p2",
+        "x": 10,
+        "y": 11,
+        "dir": "right"
+       }
+      ],
+      "params": {
+       "equipment": {
+        "value": "{\"version\": 1, \"type\": \"controller\", \"letter\": \"A\", \"number\": \"\", \"name\": \"Door controller\", \"properties\": {\"rating\": \"16 A\", \"maker\": \"\", \"partnumber\": \"\"}, \"ports\": {\"p1\": {\"name\": \"+12 V\", \"kind\": \"power\", \"side\": \"left\"}, \"p2\": {\"name\": \"OUT\", \"kind\": \"output\", \"side\": \"right\"}}, \"real\": {\"width\": 160, \"height\": 120}, \"picture\": \"photo\", \"partof\": \"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      }
+     }
+    },
+    {
+     "note": "part of nothing",
+     "template": {
+      "id": "test.check.equipment_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "ports": [
+       {
+        "id": "p1",
+        "x": 8,
+        "y": 9,
+        "dir": "left"
+       },
+       {
+        "id": "p2",
+        "x": 10,
+        "y": 11,
+        "dir": "right"
+       }
+      ],
+      "params": {
+       "equipment": {
+        "value": "{\"version\": 1, \"type\": \"controller\", \"letter\": \"A\", \"number\": \"\", \"name\": \"Door controller\", \"properties\": {\"rating\": \"16 A\", \"maker\": \"\", \"partnumber\": \"\"}, \"ports\": {\"p1\": {\"name\": \"+12 V\", \"kind\": \"power\", \"side\": \"left\"}, \"p2\": {\"name\": \"OUT\", \"kind\": \"output\", \"side\": \"right\"}}, \"real\": {\"width\": 160, \"height\": 120}, \"picture\": \"box\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      }
+     }
+    },
+    {
+     "note": "property is a number",
+     "template": {
+      "id": "test.check.equipment_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "ports": [
+       {
+        "id": "p1",
+        "x": 8,
+        "y": 9,
+        "dir": "left"
+       },
+       {
+        "id": "p2",
+        "x": 10,
+        "y": 11,
+        "dir": "right"
+       }
+      ],
+      "params": {
+       "equipment": {
+        "value": "{\"version\": 1, \"type\": \"controller\", \"letter\": \"A\", \"number\": \"\", \"name\": \"Door controller\", \"properties\": {\"rating\": 16}, \"ports\": {\"p1\": {\"name\": \"+12 V\", \"kind\": \"power\", \"side\": \"left\"}, \"p2\": {\"name\": \"OUT\", \"kind\": \"output\", \"side\": \"right\"}}, \"real\": {\"width\": 160, \"height\": 120}, \"picture\": \"box\", \"partof\": \"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      }
+     }
+    },
+    {
+     "note": "21 properties",
+     "template": {
+      "id": "test.check.equipment_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "ports": [
+       {
+        "id": "p1",
+        "x": 8,
+        "y": 9,
+        "dir": "left"
+       },
+       {
+        "id": "p2",
+        "x": 10,
+        "y": 11,
+        "dir": "right"
+       }
+      ],
+      "params": {
+       "equipment": {
+        "value": "{\"version\": 1, \"type\": \"controller\", \"letter\": \"A\", \"number\": \"\", \"name\": \"Door controller\", \"properties\": {\"q0\": \"\", \"q1\": \"\", \"q2\": \"\", \"q3\": \"\", \"q4\": \"\", \"q5\": \"\", \"q6\": \"\", \"q7\": \"\", \"q8\": \"\", \"q9\": \"\", \"q10\": \"\", \"q11\": \"\", \"q12\": \"\", \"q13\": \"\", \"q14\": \"\", \"q15\": \"\", \"q16\": \"\", \"q17\": \"\", \"q18\": \"\", \"q19\": \"\", \"q20\": \"\"}, \"ports\": {\"p1\": {\"name\": \"+12 V\", \"kind\": \"power\", \"side\": \"left\"}, \"p2\": {\"name\": \"OUT\", \"kind\": \"output\", \"side\": \"right\"}}, \"real\": {\"width\": 160, \"height\": 120}, \"picture\": \"box\", \"partof\": \"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      }
+     }
+    },
+    {
+     "note": "real without a height",
+     "template": {
+      "id": "test.check.equipment_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "ports": [
+       {
+        "id": "p1",
+        "x": 8,
+        "y": 9,
+        "dir": "left"
+       },
+       {
+        "id": "p2",
+        "x": 10,
+        "y": 11,
+        "dir": "right"
+       }
+      ],
+      "params": {
+       "equipment": {
+        "value": "{\"version\": 1, \"type\": \"controller\", \"letter\": \"A\", \"number\": \"\", \"name\": \"Door controller\", \"properties\": {\"rating\": \"16 A\", \"maker\": \"\", \"partnumber\": \"\"}, \"ports\": {\"p1\": {\"name\": \"+12 V\", \"kind\": \"power\", \"side\": \"left\"}, \"p2\": {\"name\": \"OUT\", \"kind\": \"output\", \"side\": \"right\"}}, \"real\": {\"width\": 1}, \"picture\": \"box\", \"partof\": \"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      }
+     }
+    },
+    {
+     "note": "no ports",
+     "template": {
+      "id": "test.check.equipment_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "ports": [
+       {
+        "id": "p1",
+        "x": 8,
+        "y": 9,
+        "dir": "left"
+       },
+       {
+        "id": "p2",
+        "x": 10,
+        "y": 11,
+        "dir": "right"
+       }
+      ],
+      "params": {
+       "equipment": {
+        "value": "{\"version\": 1, \"type\": \"controller\", \"letter\": \"A\", \"number\": \"\", \"name\": \"Door controller\", \"properties\": {\"rating\": \"16 A\", \"maker\": \"\", \"partnumber\": \"\"}, \"real\": {\"width\": 160, \"height\": 120}, \"picture\": \"box\", \"partof\": \"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      }
+     }
+    },
+    {
+     "note": "ports is a list",
+     "template": {
+      "id": "test.check.equipment_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "ports": [
+       {
+        "id": "p1",
+        "x": 8,
+        "y": 9,
+        "dir": "left"
+       },
+       {
+        "id": "p2",
+        "x": 10,
+        "y": 11,
+        "dir": "right"
+       }
+      ],
+      "params": {
+       "equipment": {
+        "value": "{\"version\": 1, \"type\": \"controller\", \"letter\": \"A\", \"number\": \"\", \"name\": \"Door controller\", \"properties\": {\"rating\": \"16 A\", \"maker\": \"\", \"partnumber\": \"\"}, \"ports\": [], \"real\": {\"width\": 160, \"height\": 120}, \"picture\": \"box\", \"partof\": \"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      }
+     }
+    },
+    {
+     "note": "201 connections",
+     "template": {
+      "id": "test.check.equipment_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "ports": [
+       {
+        "id": "p0",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p1",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p2",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p3",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p4",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p5",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p6",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p7",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p8",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p9",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p10",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p11",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p12",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p13",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p14",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p15",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p16",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p17",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p18",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p19",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p20",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p21",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p22",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p23",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p24",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p25",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p26",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p27",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p28",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p29",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p30",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p31",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p32",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p33",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p34",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p35",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p36",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p37",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p38",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p39",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p40",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p41",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p42",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p43",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p44",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p45",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p46",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p47",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p48",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p49",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p50",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p51",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p52",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p53",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p54",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p55",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p56",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p57",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p58",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p59",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p60",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p61",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p62",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p63",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p64",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p65",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p66",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p67",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p68",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p69",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p70",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p71",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p72",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p73",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p74",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p75",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p76",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p77",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p78",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p79",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p80",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p81",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p82",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p83",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p84",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p85",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p86",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p87",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p88",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p89",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p90",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p91",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p92",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p93",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p94",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p95",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p96",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p97",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p98",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p99",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p100",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p101",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p102",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p103",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p104",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p105",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p106",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p107",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p108",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p109",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p110",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p111",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p112",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p113",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p114",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p115",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p116",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p117",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p118",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p119",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p120",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p121",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p122",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p123",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p124",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p125",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p126",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p127",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p128",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p129",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p130",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p131",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p132",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p133",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p134",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p135",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p136",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p137",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p138",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p139",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p140",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p141",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p142",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p143",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p144",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p145",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p146",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p147",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p148",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p149",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p150",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p151",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p152",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p153",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p154",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p155",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p156",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p157",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p158",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p159",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p160",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p161",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p162",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p163",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p164",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p165",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p166",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p167",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p168",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p169",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p170",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p171",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p172",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p173",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p174",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p175",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p176",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p177",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p178",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p179",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p180",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p181",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p182",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p183",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p184",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p185",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p186",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p187",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p188",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p189",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p190",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p191",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p192",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p193",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p194",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p195",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p196",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p197",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p198",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p199",
+        "x": 8,
+        "y": 9
+       },
+       {
+        "id": "p200",
+        "x": 8,
+        "y": 9
+       }
+      ],
+      "params": {
+       "equipment": {
+        "value": "{\"version\": 1, \"type\": \"controller\", \"letter\": \"A\", \"number\": \"\", \"name\": \"Door controller\", \"properties\": {\"rating\": \"16 A\", \"maker\": \"\", \"partnumber\": \"\"}, \"ports\": {\"p0\": {\"name\": \"0\", \"kind\": \"other\", \"side\": \"left\"}, \"p1\": {\"name\": \"1\", \"kind\": \"other\", \"side\": \"left\"}, \"p2\": {\"name\": \"2\", \"kind\": \"other\", \"side\": \"left\"}, \"p3\": {\"name\": \"3\", \"kind\": \"other\", \"side\": \"left\"}, \"p4\": {\"name\": \"4\", \"kind\": \"other\", \"side\": \"left\"}, \"p5\": {\"name\": \"5\", \"kind\": \"other\", \"side\": \"left\"}, \"p6\": {\"name\": \"6\", \"kind\": \"other\", \"side\": \"left\"}, \"p7\": {\"name\": \"7\", \"kind\": \"other\", \"side\": \"left\"}, \"p8\": {\"name\": \"8\", \"kind\": \"other\", \"side\": \"left\"}, \"p9\": {\"name\": \"9\", \"kind\": \"other\", \"side\": \"left\"}, \"p10\": {\"name\": \"10\", \"kind\": \"other\", \"side\": \"left\"}, \"p11\": {\"name\": \"11\", \"kind\": \"other\", \"side\": \"left\"}, \"p12\": {\"name\": \"12\", \"kind\": \"other\", \"side\": \"left\"}, \"p13\": {\"name\": \"13\", \"kind\": \"other\", \"side\": \"left\"}, \"p14\": {\"name\": \"14\", \"kind\": \"other\", \"side\": \"left\"}, \"p15\": {\"name\": \"15\", \"kind\": \"other\", \"side\": \"left\"}, \"p16\": {\"name\": \"16\", \"kind\": \"other\", \"side\": \"left\"}, \"p17\": {\"name\": \"17\", \"kind\": \"other\", \"side\": \"left\"}, \"p18\": {\"name\": \"18\", \"kind\": \"other\", \"side\": \"left\"}, \"p19\": {\"name\": \"19\", \"kind\": \"other\", \"side\": \"left\"}, \"p20\": {\"name\": \"20\", \"kind\": \"other\", \"side\": \"left\"}, \"p21\": {\"name\": \"21\", \"kind\": \"other\", \"side\": \"left\"}, \"p22\": {\"name\": \"22\", \"kind\": \"other\", \"side\": \"left\"}, \"p23\": {\"name\": \"23\", \"kind\": \"other\", \"side\": \"left\"}, \"p24\": {\"name\": \"24\", \"kind\": \"other\", \"side\": \"left\"}, \"p25\": {\"name\": \"25\", \"kind\": \"other\", \"side\": \"left\"}, \"p26\": {\"name\": \"26\", \"kind\": \"other\", \"side\": \"left\"}, \"p27\": {\"name\": \"27\", \"kind\": \"other\", \"side\": \"left\"}, \"p28\": {\"name\": \"28\", \"kind\": \"other\", \"side\": \"left\"}, \"p29\": {\"name\": \"29\", \"kind\": \"other\", \"side\": \"left\"}, \"p30\": {\"name\": \"30\", \"kind\": \"other\", \"side\": \"left\"}, \"p31\": {\"name\": \"31\", \"kind\": \"other\", \"side\": \"left\"}, \"p32\": {\"name\": \"32\", \"kind\": \"other\", \"side\": \"left\"}, \"p33\": {\"name\": \"33\", \"kind\": \"other\", \"side\": \"left\"}, \"p34\": {\"name\": \"34\", \"kind\": \"other\", \"side\": \"left\"}, \"p35\": {\"name\": \"35\", \"kind\": \"other\", \"side\": \"left\"}, \"p36\": {\"name\": \"36\", \"kind\": \"other\", \"side\": \"left\"}, \"p37\": {\"name\": \"37\", \"kind\": \"other\", \"side\": \"left\"}, \"p38\": {\"name\": \"38\", \"kind\": \"other\", \"side\": \"left\"}, \"p39\": {\"name\": \"39\", \"kind\": \"other\", \"side\": \"left\"}, \"p40\": {\"name\": \"40\", \"kind\": \"other\", \"side\": \"left\"}, \"p41\": {\"name\": \"41\", \"kind\": \"other\", \"side\": \"left\"}, \"p42\": {\"name\": \"42\", \"kind\": \"other\", \"side\": \"left\"}, \"p43\": {\"name\": \"43\", \"kind\": \"other\", \"side\": \"left\"}, \"p44\": {\"name\": \"44\", \"kind\": \"other\", \"side\": \"left\"}, \"p45\": {\"name\": \"45\", \"kind\": \"other\", \"side\": \"left\"}, \"p46\": {\"name\": \"46\", \"kind\": \"other\", \"side\": \"left\"}, \"p47\": {\"name\": \"47\", \"kind\": \"other\", \"side\": \"left\"}, \"p48\": {\"name\": \"48\", \"kind\": \"other\", \"side\": \"left\"}, \"p49\": {\"name\": \"49\", \"kind\": \"other\", \"side\": \"left\"}, \"p50\": {\"name\": \"50\", \"kind\": \"other\", \"side\": \"left\"}, \"p51\": {\"name\": \"51\", \"kind\": \"other\", \"side\": \"left\"}, \"p52\": {\"name\": \"52\", \"kind\": \"other\", \"side\": \"left\"}, \"p53\": {\"name\": \"53\", \"kind\": \"other\", \"side\": \"left\"}, \"p54\": {\"name\": \"54\", \"kind\": \"other\", \"side\": \"left\"}, \"p55\": {\"name\": \"55\", \"kind\": \"other\", \"side\": \"left\"}, \"p56\": {\"name\": \"56\", \"kind\": \"other\", \"side\": \"left\"}, \"p57\": {\"name\": \"57\", \"kind\": \"other\", \"side\": \"left\"}, \"p58\": {\"name\": \"58\", \"kind\": \"other\", \"side\": \"left\"}, \"p59\": {\"name\": \"59\", \"kind\": \"other\", \"side\": \"left\"}, \"p60\": {\"name\": \"60\", \"kind\": \"other\", \"side\": \"left\"}, \"p61\": {\"name\": \"61\", \"kind\": \"other\", \"side\": \"left\"}, \"p62\": {\"name\": \"62\", \"kind\": \"other\", \"side\": \"left\"}, \"p63\": {\"name\": \"63\", \"kind\": \"other\", \"side\": \"left\"}, \"p64\": {\"name\": \"64\", \"kind\": \"other\", \"side\": \"left\"}, \"p65\": {\"name\": \"65\", \"kind\": \"other\", \"side\": \"left\"}, \"p66\": {\"name\": \"66\", \"kind\": \"other\", \"side\": \"left\"}, \"p67\": {\"name\": \"67\", \"kind\": \"other\", \"side\": \"left\"}, \"p68\": {\"name\": \"68\", \"kind\": \"other\", \"side\": \"left\"}, \"p69\": {\"name\": \"69\", \"kind\": \"other\", \"side\": \"left\"}, \"p70\": {\"name\": \"70\", \"kind\": \"other\", \"side\": \"left\"}, \"p71\": {\"name\": \"71\", \"kind\": \"other\", \"side\": \"left\"}, \"p72\": {\"name\": \"72\", \"kind\": \"other\", \"side\": \"left\"}, \"p73\": {\"name\": \"73\", \"kind\": \"other\", \"side\": \"left\"}, \"p74\": {\"name\": \"74\", \"kind\": \"other\", \"side\": \"left\"}, \"p75\": {\"name\": \"75\", \"kind\": \"other\", \"side\": \"left\"}, \"p76\": {\"name\": \"76\", \"kind\": \"other\", \"side\": \"left\"}, \"p77\": {\"name\": \"77\", \"kind\": \"other\", \"side\": \"left\"}, \"p78\": {\"name\": \"78\", \"kind\": \"other\", \"side\": \"left\"}, \"p79\": {\"name\": \"79\", \"kind\": \"other\", \"side\": \"left\"}, \"p80\": {\"name\": \"80\", \"kind\": \"other\", \"side\": \"left\"}, \"p81\": {\"name\": \"81\", \"kind\": \"other\", \"side\": \"left\"}, \"p82\": {\"name\": \"82\", \"kind\": \"other\", \"side\": \"left\"}, \"p83\": {\"name\": \"83\", \"kind\": \"other\", \"side\": \"left\"}, \"p84\": {\"name\": \"84\", \"kind\": \"other\", \"side\": \"left\"}, \"p85\": {\"name\": \"85\", \"kind\": \"other\", \"side\": \"left\"}, \"p86\": {\"name\": \"86\", \"kind\": \"other\", \"side\": \"left\"}, \"p87\": {\"name\": \"87\", \"kind\": \"other\", \"side\": \"left\"}, \"p88\": {\"name\": \"88\", \"kind\": \"other\", \"side\": \"left\"}, \"p89\": {\"name\": \"89\", \"kind\": \"other\", \"side\": \"left\"}, \"p90\": {\"name\": \"90\", \"kind\": \"other\", \"side\": \"left\"}, \"p91\": {\"name\": \"91\", \"kind\": \"other\", \"side\": \"left\"}, \"p92\": {\"name\": \"92\", \"kind\": \"other\", \"side\": \"left\"}, \"p93\": {\"name\": \"93\", \"kind\": \"other\", \"side\": \"left\"}, \"p94\": {\"name\": \"94\", \"kind\": \"other\", \"side\": \"left\"}, \"p95\": {\"name\": \"95\", \"kind\": \"other\", \"side\": \"left\"}, \"p96\": {\"name\": \"96\", \"kind\": \"other\", \"side\": \"left\"}, \"p97\": {\"name\": \"97\", \"kind\": \"other\", \"side\": \"left\"}, \"p98\": {\"name\": \"98\", \"kind\": \"other\", \"side\": \"left\"}, \"p99\": {\"name\": \"99\", \"kind\": \"other\", \"side\": \"left\"}, \"p100\": {\"name\": \"100\", \"kind\": \"other\", \"side\": \"left\"}, \"p101\": {\"name\": \"101\", \"kind\": \"other\", \"side\": \"left\"}, \"p102\": {\"name\": \"102\", \"kind\": \"other\", \"side\": \"left\"}, \"p103\": {\"name\": \"103\", \"kind\": \"other\", \"side\": \"left\"}, \"p104\": {\"name\": \"104\", \"kind\": \"other\", \"side\": \"left\"}, \"p105\": {\"name\": \"105\", \"kind\": \"other\", \"side\": \"left\"}, \"p106\": {\"name\": \"106\", \"kind\": \"other\", \"side\": \"left\"}, \"p107\": {\"name\": \"107\", \"kind\": \"other\", \"side\": \"left\"}, \"p108\": {\"name\": \"108\", \"kind\": \"other\", \"side\": \"left\"}, \"p109\": {\"name\": \"109\", \"kind\": \"other\", \"side\": \"left\"}, \"p110\": {\"name\": \"110\", \"kind\": \"other\", \"side\": \"left\"}, \"p111\": {\"name\": \"111\", \"kind\": \"other\", \"side\": \"left\"}, \"p112\": {\"name\": \"112\", \"kind\": \"other\", \"side\": \"left\"}, \"p113\": {\"name\": \"113\", \"kind\": \"other\", \"side\": \"left\"}, \"p114\": {\"name\": \"114\", \"kind\": \"other\", \"side\": \"left\"}, \"p115\": {\"name\": \"115\", \"kind\": \"other\", \"side\": \"left\"}, \"p116\": {\"name\": \"116\", \"kind\": \"other\", \"side\": \"left\"}, \"p117\": {\"name\": \"117\", \"kind\": \"other\", \"side\": \"left\"}, \"p118\": {\"name\": \"118\", \"kind\": \"other\", \"side\": \"left\"}, \"p119\": {\"name\": \"119\", \"kind\": \"other\", \"side\": \"left\"}, \"p120\": {\"name\": \"120\", \"kind\": \"other\", \"side\": \"left\"}, \"p121\": {\"name\": \"121\", \"kind\": \"other\", \"side\": \"left\"}, \"p122\": {\"name\": \"122\", \"kind\": \"other\", \"side\": \"left\"}, \"p123\": {\"name\": \"123\", \"kind\": \"other\", \"side\": \"left\"}, \"p124\": {\"name\": \"124\", \"kind\": \"other\", \"side\": \"left\"}, \"p125\": {\"name\": \"125\", \"kind\": \"other\", \"side\": \"left\"}, \"p126\": {\"name\": \"126\", \"kind\": \"other\", \"side\": \"left\"}, \"p127\": {\"name\": \"127\", \"kind\": \"other\", \"side\": \"left\"}, \"p128\": {\"name\": \"128\", \"kind\": \"other\", \"side\": \"left\"}, \"p129\": {\"name\": \"129\", \"kind\": \"other\", \"side\": \"left\"}, \"p130\": {\"name\": \"130\", \"kind\": \"other\", \"side\": \"left\"}, \"p131\": {\"name\": \"131\", \"kind\": \"other\", \"side\": \"left\"}, \"p132\": {\"name\": \"132\", \"kind\": \"other\", \"side\": \"left\"}, \"p133\": {\"name\": \"133\", \"kind\": \"other\", \"side\": \"left\"}, \"p134\": {\"name\": \"134\", \"kind\": \"other\", \"side\": \"left\"}, \"p135\": {\"name\": \"135\", \"kind\": \"other\", \"side\": \"left\"}, \"p136\": {\"name\": \"136\", \"kind\": \"other\", \"side\": \"left\"}, \"p137\": {\"name\": \"137\", \"kind\": \"other\", \"side\": \"left\"}, \"p138\": {\"name\": \"138\", \"kind\": \"other\", \"side\": \"left\"}, \"p139\": {\"name\": \"139\", \"kind\": \"other\", \"side\": \"left\"}, \"p140\": {\"name\": \"140\", \"kind\": \"other\", \"side\": \"left\"}, \"p141\": {\"name\": \"141\", \"kind\": \"other\", \"side\": \"left\"}, \"p142\": {\"name\": \"142\", \"kind\": \"other\", \"side\": \"left\"}, \"p143\": {\"name\": \"143\", \"kind\": \"other\", \"side\": \"left\"}, \"p144\": {\"name\": \"144\", \"kind\": \"other\", \"side\": \"left\"}, \"p145\": {\"name\": \"145\", \"kind\": \"other\", \"side\": \"left\"}, \"p146\": {\"name\": \"146\", \"kind\": \"other\", \"side\": \"left\"}, \"p147\": {\"name\": \"147\", \"kind\": \"other\", \"side\": \"left\"}, \"p148\": {\"name\": \"148\", \"kind\": \"other\", \"side\": \"left\"}, \"p149\": {\"name\": \"149\", \"kind\": \"other\", \"side\": \"left\"}, \"p150\": {\"name\": \"150\", \"kind\": \"other\", \"side\": \"left\"}, \"p151\": {\"name\": \"151\", \"kind\": \"other\", \"side\": \"left\"}, \"p152\": {\"name\": \"152\", \"kind\": \"other\", \"side\": \"left\"}, \"p153\": {\"name\": \"153\", \"kind\": \"other\", \"side\": \"left\"}, \"p154\": {\"name\": \"154\", \"kind\": \"other\", \"side\": \"left\"}, \"p155\": {\"name\": \"155\", \"kind\": \"other\", \"side\": \"left\"}, \"p156\": {\"name\": \"156\", \"kind\": \"other\", \"side\": \"left\"}, \"p157\": {\"name\": \"157\", \"kind\": \"other\", \"side\": \"left\"}, \"p158\": {\"name\": \"158\", \"kind\": \"other\", \"side\": \"left\"}, \"p159\": {\"name\": \"159\", \"kind\": \"other\", \"side\": \"left\"}, \"p160\": {\"name\": \"160\", \"kind\": \"other\", \"side\": \"left\"}, \"p161\": {\"name\": \"161\", \"kind\": \"other\", \"side\": \"left\"}, \"p162\": {\"name\": \"162\", \"kind\": \"other\", \"side\": \"left\"}, \"p163\": {\"name\": \"163\", \"kind\": \"other\", \"side\": \"left\"}, \"p164\": {\"name\": \"164\", \"kind\": \"other\", \"side\": \"left\"}, \"p165\": {\"name\": \"165\", \"kind\": \"other\", \"side\": \"left\"}, \"p166\": {\"name\": \"166\", \"kind\": \"other\", \"side\": \"left\"}, \"p167\": {\"name\": \"167\", \"kind\": \"other\", \"side\": \"left\"}, \"p168\": {\"name\": \"168\", \"kind\": \"other\", \"side\": \"left\"}, \"p169\": {\"name\": \"169\", \"kind\": \"other\", \"side\": \"left\"}, \"p170\": {\"name\": \"170\", \"kind\": \"other\", \"side\": \"left\"}, \"p171\": {\"name\": \"171\", \"kind\": \"other\", \"side\": \"left\"}, \"p172\": {\"name\": \"172\", \"kind\": \"other\", \"side\": \"left\"}, \"p173\": {\"name\": \"173\", \"kind\": \"other\", \"side\": \"left\"}, \"p174\": {\"name\": \"174\", \"kind\": \"other\", \"side\": \"left\"}, \"p175\": {\"name\": \"175\", \"kind\": \"other\", \"side\": \"left\"}, \"p176\": {\"name\": \"176\", \"kind\": \"other\", \"side\": \"left\"}, \"p177\": {\"name\": \"177\", \"kind\": \"other\", \"side\": \"left\"}, \"p178\": {\"name\": \"178\", \"kind\": \"other\", \"side\": \"left\"}, \"p179\": {\"name\": \"179\", \"kind\": \"other\", \"side\": \"left\"}, \"p180\": {\"name\": \"180\", \"kind\": \"other\", \"side\": \"left\"}, \"p181\": {\"name\": \"181\", \"kind\": \"other\", \"side\": \"left\"}, \"p182\": {\"name\": \"182\", \"kind\": \"other\", \"side\": \"left\"}, \"p183\": {\"name\": \"183\", \"kind\": \"other\", \"side\": \"left\"}, \"p184\": {\"name\": \"184\", \"kind\": \"other\", \"side\": \"left\"}, \"p185\": {\"name\": \"185\", \"kind\": \"other\", \"side\": \"left\"}, \"p186\": {\"name\": \"186\", \"kind\": \"other\", \"side\": \"left\"}, \"p187\": {\"name\": \"187\", \"kind\": \"other\", \"side\": \"left\"}, \"p188\": {\"name\": \"188\", \"kind\": \"other\", \"side\": \"left\"}, \"p189\": {\"name\": \"189\", \"kind\": \"other\", \"side\": \"left\"}, \"p190\": {\"name\": \"190\", \"kind\": \"other\", \"side\": \"left\"}, \"p191\": {\"name\": \"191\", \"kind\": \"other\", \"side\": \"left\"}, \"p192\": {\"name\": \"192\", \"kind\": \"other\", \"side\": \"left\"}, \"p193\": {\"name\": \"193\", \"kind\": \"other\", \"side\": \"left\"}, \"p194\": {\"name\": \"194\", \"kind\": \"other\", \"side\": \"left\"}, \"p195\": {\"name\": \"195\", \"kind\": \"other\", \"side\": \"left\"}, \"p196\": {\"name\": \"196\", \"kind\": \"other\", \"side\": \"left\"}, \"p197\": {\"name\": \"197\", \"kind\": \"other\", \"side\": \"left\"}, \"p198\": {\"name\": \"198\", \"kind\": \"other\", \"side\": \"left\"}, \"p199\": {\"name\": \"199\", \"kind\": \"other\", \"side\": \"left\"}, \"p200\": {\"name\": \"200\", \"kind\": \"other\", \"side\": \"left\"}}, \"real\": {\"width\": 160, \"height\": 120}, \"picture\": \"box\", \"partof\": \"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      }
+     }
+    },
+    {
+     "note": "unknown kind",
+     "template": {
+      "id": "test.check.equipment_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "ports": [
+       {
+        "id": "p1",
+        "x": 8,
+        "y": 9,
+        "dir": "left"
+       },
+       {
+        "id": "p2",
+        "x": 10,
+        "y": 11,
+        "dir": "right"
+       }
+      ],
+      "params": {
+       "equipment": {
+        "value": "{\"version\": 1, \"type\": \"controller\", \"letter\": \"A\", \"number\": \"\", \"name\": \"Door controller\", \"properties\": {\"rating\": \"16 A\", \"maker\": \"\", \"partnumber\": \"\"}, \"ports\": {\"p1\": {\"name\": \"+12 V\", \"kind\": \"earth\", \"side\": \"left\"}, \"p2\": {\"name\": \"OUT\", \"kind\": \"output\", \"side\": \"right\"}}, \"real\": {\"width\": 160, \"height\": 120}, \"picture\": \"box\", \"partof\": \"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      }
+     }
+    },
+    {
+     "note": "unknown side",
+     "template": {
+      "id": "test.check.equipment_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "ports": [
+       {
+        "id": "p1",
+        "x": 8,
+        "y": 9,
+        "dir": "left"
+       },
+       {
+        "id": "p2",
+        "x": 10,
+        "y": 11,
+        "dir": "right"
+       }
+      ],
+      "params": {
+       "equipment": {
+        "value": "{\"version\": 1, \"type\": \"controller\", \"letter\": \"A\", \"number\": \"\", \"name\": \"Door controller\", \"properties\": {\"rating\": \"16 A\", \"maker\": \"\", \"partnumber\": \"\"}, \"ports\": {\"p1\": {\"name\": \"+12 V\", \"kind\": \"power\", \"side\": \"up\"}, \"p2\": {\"name\": \"OUT\", \"kind\": \"output\", \"side\": \"right\"}}, \"real\": {\"width\": 160, \"height\": 120}, \"picture\": \"box\", \"partof\": \"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      }
+     }
+    },
+    {
+     "note": "name of 61 characters",
+     "template": {
+      "id": "test.check.equipment_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "ports": [
+       {
+        "id": "p1",
+        "x": 8,
+        "y": 9,
+        "dir": "left"
+       },
+       {
+        "id": "p2",
+        "x": 10,
+        "y": 11,
+        "dir": "right"
+       }
+      ],
+      "params": {
+       "equipment": {
+        "value": "{\"version\": 1, \"type\": \"controller\", \"letter\": \"A\", \"number\": \"\", \"name\": \"Door controller\", \"properties\": {\"rating\": \"16 A\", \"maker\": \"\", \"partnumber\": \"\"}, \"ports\": {\"p1\": {\"name\": \"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn\", \"kind\": \"power\", \"side\": \"left\"}, \"p2\": {\"name\": \"OUT\", \"kind\": \"output\", \"side\": \"right\"}}, \"real\": {\"width\": 160, \"height\": 120}, \"picture\": \"box\", \"partof\": \"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      }
+     }
+    },
+    {
+     "note": "port without a name",
+     "template": {
+      "id": "test.check.equipment_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "ports": [
+       {
+        "id": "p1",
+        "x": 8,
+        "y": 9,
+        "dir": "left"
+       },
+       {
+        "id": "p2",
+        "x": 10,
+        "y": 11,
+        "dir": "right"
+       }
+      ],
+      "params": {
+       "equipment": {
+        "value": "{\"version\": 1, \"type\": \"controller\", \"letter\": \"A\", \"number\": \"\", \"name\": \"Door controller\", \"properties\": {\"rating\": \"16 A\", \"maker\": \"\", \"partnumber\": \"\"}, \"ports\": {\"p1\": {\"kind\": \"power\", \"side\": \"left\"}, \"p2\": {\"name\": \"OUT\", \"kind\": \"output\", \"side\": \"right\"}}, \"real\": {\"width\": 160, \"height\": 120}, \"picture\": \"box\", \"partof\": \"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      }
+     }
+    },
+    {
+     "note": "a member that is spelt wrong",
+     "template": {
+      "id": "test.check.equipment_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "ports": [
+       {
+        "id": "p1",
+        "x": 8,
+        "y": 9,
+        "dir": "left"
+       },
+       {
+        "id": "p2",
+        "x": 10,
+        "y": 11,
+        "dir": "right"
+       }
+      ],
+      "params": {
+       "equipment": {
+        "value": "{\"version\": 1, \"type\": \"controller\", \"letter\": \"A\", \"number\": \"\", \"name\": \"Door controller\", \"properties\": {\"rating\": \"16 A\", \"maker\": \"\", \"partnumber\": \"\"}, \"ports\": {\"p1\": {\"name\": \"+12 V\", \"kind\": \"power\", \"side\": \"left\"}, \"p2\": {\"name\": \"OUT\", \"kind\": \"output\", \"side\": \"right\"}}, \"real\": {\"width\": 160, \"height\": 120}, \"picture\": \"box\", \"partof\": \"\", \"propertys\": {}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      }
+     }
+    },
+    {
+     "note": "over 32 KB",
+     "template": {
+      "id": "test.check.equipment_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "ports": [
+       {
+        "id": "p1",
+        "x": 8,
+        "y": 9,
+        "dir": "left"
+       },
+       {
+        "id": "p2",
+        "x": 10,
+        "y": 11,
+        "dir": "right"
+       }
+      ],
+      "params": {
+       "equipment": {
+        "value": "{\"version\": 1, \"type\": \"controller\", \"letter\": \"A\", \"number\": \"\", \"name\": \"Door controller\", \"properties\": {\"rating\": \"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\"}, \"ports\": {\"p1\": {\"name\": \"+12 V\", \"kind\": \"power\", \"side\": \"left\"}, \"p2\": {\"name\": \"OUT\", \"kind\": \"output\", \"side\": \"right\"}}, \"real\": {\"width\": 160, \"height\": 120}, \"picture\": \"box\", \"partof\": \"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,492 @@
+{
+ "library": [
+  {
+   "name": "Check",
+   "id": "test.check",
+   "category": "Check",
+   "group": "Test",
+   "objects": [
+    {
+     "note": "not JSON",
+     "template": {
+      "id": "test.check.real_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "params": {
+       "real": {
+        "value": "{",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      }
+     }
+    },
+    {
+     "note": "not an object",
+     "template": {
+      "id": "test.check.real_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "params": {
+       "real": {
+        "value": "[]",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      }
+     }
+    },
+    {
+     "note": "another version",
+     "template": {
+      "id": "test.check.real_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "params": {
+       "real": {
+        "value": "{\"version\": 2, \"width\": 900, \"height\": 2100, \"length\": 0, \"kind\": \"door\", \"label\": \"\", \"number\": \"\", \"material\": \"\", \"measured\": {\"width\": [\"\", \"\", \"\"], \"height\": [\"\", \"\", \"\"], \"diagonal\": [\"\", \"\"]}, \"drawing\": \"\", \"scale\": {\"units\": \"mm\", \"ratio\": 50, \"mmperpoint\": 0, \"estimated\": false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      }
+     }
+    },
+    {
+     "note": "not hidden",
+     "template": {
+      "id": "test.check.real_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "params": {
+       "real": {
+        "value": "{\"version\": 1, \"width\": 900, \"height\": 2100, \"length\": 0, \"kind\": \"door\", \"label\": \"\", \"number\": \"\", \"material\": \"\", \"measured\": {\"width\": [\"\", \"\", \"\"], \"height\": [\"\", \"\", \"\"], \"diagonal\": [\"\", \"\"]}, \"drawing\": \"\", \"scale\": {\"units\": \"mm\", \"ratio\": 50, \"mmperpoint\": 0, \"estimated\": false}}",
+        "order": 999,
+        "editor": {
+         "type": 0
+        }
+       }
+      }
+     }
+    },
+    {
+     "note": "no width",
+     "template": {
+      "id": "test.check.real_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "params": {
+       "real": {
+        "value": "{\"version\": 1, \"height\": 2100, \"length\": 0, \"kind\": \"door\", \"label\": \"\", \"number\": \"\", \"material\": \"\", \"measured\": {\"width\": [\"\", \"\", \"\"], \"height\": [\"\", \"\", \"\"], \"diagonal\": [\"\", \"\"]}, \"drawing\": \"\", \"scale\": {\"units\": \"mm\", \"ratio\": 50, \"mmperpoint\": 0, \"estimated\": false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      }
+     }
+    },
+    {
+     "note": "height 0",
+     "template": {
+      "id": "test.check.real_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "params": {
+       "real": {
+        "value": "{\"version\": 1, \"width\": 900, \"height\": 0, \"length\": 0, \"kind\": \"door\", \"label\": \"\", \"number\": \"\", \"material\": \"\", \"measured\": {\"width\": [\"\", \"\", \"\"], \"height\": [\"\", \"\", \"\"], \"diagonal\": [\"\", \"\"]}, \"drawing\": \"\", \"scale\": {\"units\": \"mm\", \"ratio\": 50, \"mmperpoint\": 0, \"estimated\": false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      }
+     }
+    },
+    {
+     "note": "length below 0",
+     "template": {
+      "id": "test.check.real_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "params": {
+       "real": {
+        "value": "{\"version\": 1, \"width\": 900, \"height\": 2100, \"length\": -1, \"kind\": \"door\", \"label\": \"\", \"number\": \"\", \"material\": \"\", \"measured\": {\"width\": [\"\", \"\", \"\"], \"height\": [\"\", \"\", \"\"], \"diagonal\": [\"\", \"\"]}, \"drawing\": \"\", \"scale\": {\"units\": \"mm\", \"ratio\": 50, \"mmperpoint\": 0, \"estimated\": false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      }
+     }
+    },
+    {
+     "note": "no kind",
+     "template": {
+      "id": "test.check.real_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "params": {
+       "real": {
+        "value": "{\"version\": 1, \"width\": 900, \"height\": 2100, \"length\": 0, \"kind\": \"\", \"label\": \"\", \"number\": \"\", \"material\": \"\", \"measured\": {\"width\": [\"\", \"\", \"\"], \"height\": [\"\", \"\", \"\"], \"diagonal\": [\"\", \"\"]}, \"drawing\": \"\", \"scale\": {\"units\": \"mm\", \"ratio\": 50, \"mmperpoint\": 0, \"estimated\": false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      }
+     }
+    },
+    {
+     "note": "number is a number",
+     "template": {
+      "id": "test.check.real_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "params": {
+       "real": {
+        "value": "{\"version\": 1, \"width\": 900, \"height\": 2100, \"length\": 0, \"kind\": \"door\", \"label\": \"\", \"number\": 1, \"material\": \"\", \"measured\": {\"width\": [\"\", \"\", \"\"], \"height\": [\"\", \"\", \"\"], \"diagonal\": [\"\", \"\"]}, \"drawing\": \"\", \"scale\": {\"units\": \"mm\", \"ratio\": 50, \"mmperpoint\": 0, \"estimated\": false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      }
+     }
+    },
+    {
+     "note": "in a drawing",
+     "template": {
+      "id": "test.check.real_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "params": {
+       "real": {
+        "value": "{\"version\": 1, \"width\": 900, \"height\": 2100, \"length\": 0, \"kind\": \"door\", \"label\": \"\", \"number\": \"\", \"material\": \"\", \"measured\": {\"width\": [\"\", \"\", \"\"], \"height\": [\"\", \"\", \"\"], \"diagonal\": [\"\", \"\"]}, \"drawing\": \"f1\", \"scale\": {\"units\": \"mm\", \"ratio\": 50, \"mmperpoint\": 0, \"estimated\": false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      }
+     }
+    },
+    {
+     "note": "two widths",
+     "template": {
+      "id": "test.check.real_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "params": {
+       "real": {
+        "value": "{\"version\": 1, \"width\": 900, \"height\": 2100, \"length\": 0, \"kind\": \"door\", \"label\": \"\", \"number\": \"\", \"material\": \"\", \"measured\": {\"width\": [\"\", \"\"], \"height\": [\"\", \"\", \"\"], \"diagonal\": [\"\", \"\"]}, \"drawing\": \"\", \"scale\": {\"units\": \"mm\", \"ratio\": 50, \"mmperpoint\": 0, \"estimated\": false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      }
+     }
+    },
+    {
+     "note": "already measured",
+     "template": {
+      "id": "test.check.real_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "params": {
+       "real": {
+        "value": "{\"version\": 1, \"width\": 900, \"height\": 2100, \"length\": 0, \"kind\": \"door\", \"label\": \"\", \"number\": \"\", \"material\": \"\", \"measured\": {\"width\": [\"\", \"\", \"\"], \"height\": [\"\", \"\", \"\"], \"diagonal\": [\"1\", \"\"]}, \"drawing\": \"\", \"scale\": {\"units\": \"mm\", \"ratio\": 50, \"mmperpoint\": 0, \"estimated\": false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      }
+     }
+    },
+    {
+     "note": "unknown unit",
+     "template": {
+      "id": "test.check.real_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "params": {
+       "real": {
+        "value": "{\"version\": 1, \"width\": 900, \"height\": 2100, \"length\": 0, \"kind\": \"door\", \"label\": \"\", \"number\": \"\", \"material\": \"\", \"measured\": {\"width\": [\"\", \"\", \"\"], \"height\": [\"\", \"\", \"\"], \"diagonal\": [\"\", \"\"]}, \"drawing\": \"\", \"scale\": {\"units\": \"pt\", \"ratio\": 50, \"mmperpoint\": 0, \"estimated\": false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      }
+     }
+    },
+    {
+     "note": "no ratio",
+     "template": {
+      "id": "test.check.real_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "params": {
+       "real": {
+        "value": "{\"version\": 1, \"width\": 900, \"height\": 2100, \"length\": 0, \"kind\": \"door\", \"label\": \"\", \"number\": \"\", \"material\": \"\", \"measured\": {\"width\": [\"\", \"\", \"\"], \"height\": [\"\", \"\", \"\"], \"diagonal\": [\"\", \"\"]}, \"drawing\": \"\", \"scale\": {\"units\": \"mm\", \"ratio\": 0, \"mmperpoint\": 0, \"estimated\": false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      }
+     }
+    },
+    {
+     "note": "a member that is spelt wrong",
+     "template": {
+      "id": "test.check.real_invalid",
+      "data": [
+       "-w/2",
+       "-h/2",
+       "w/2",
+       "-h/2",
+       "w/2",
+       "h/2",
+       "-w/2",
+       "h/2",
+       "-w/2",
+       "0",
+       "w/2",
+       "0"
+      ],
+      "draw": [
+       "M 0 1 L 2 3 L 4 5 L 6 7 Z"
+      ],
+      "params": {
+       "real": {
+        "value": "{\"version\": 1, \"width\": 900, \"height\": 2100, \"length\": 0, \"kind\": \"door\", \"label\": \"\", \"number\": \"\", \"material\": \"\", \"measured\": {\"width\": [\"\", \"\", \"\"], \"height\": [\"\", \"\", \"\"], \"diagonal\": [\"\", \"\"]}, \"drawing\": \"\", \"scale\": {\"units\": \"mm\", \"ratio\": 50, \"mmperpoint\": 0, \"estimated\": false}, \"heigth\": 3}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ ]
+}
