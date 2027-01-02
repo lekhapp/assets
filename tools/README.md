@@ -272,6 +272,12 @@ folder).
    the names of the connections are texts in a fixed order, which `equipmentSlots` of lekhjs
    (`src/model/equipment-look.ts`) repeats by the beginning of the template id: a new library of
    components needs a line there. Parts of a panel have their real size and no connections.
+   Pack 3 is `duct_fittings`, `pipe_fittings`, `plants`, `plan_symbols_iec` and `plan_symbols_ansi`
+   (94 shapes). A new fitting also gets its `kind` in `LINE_FITTINGS` of lekhjs
+   (`src/model/measured/place.ts`), with its inlet at the left edge, and the height
+   of what is drawn in `HEIGHTS` when its box has empty room; which plants and plan symbols go
+   along a line is in `packWayOf` (`src/interaction/line-seat.ts`). Plan symbols are components with
+   the picture `plan`: no connections and no real size, because their size is that of the paper.
 3. Two members are new. The hidden parameter `real` holds the real size in millimetres. `online`,
    which only the library reads and a placed shape does not keep, says how the shape sits on a line:
    `open`, `inline`, `on` or `pack`. The head of `tools/shape-packs/pack-1.js` says which point of

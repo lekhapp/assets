@@ -1,0 +1,1871 @@
+{
+ "library": [
+  {
+   "name": "Floor plan symbols (IEC)",
+   "id": "lekh.planiec",
+   "category": "Floor plan symbols (IEC)",
+   "group": "Trades",
+   "objects": [
+    {
+     "template": {
+      "id": "lekh.planiec.socket",
+      "name": "Socket",
+      "data": [
+       "-6.5*sin(a)",
+       "h*0.5+15+17*sin(a)*sin(a)-6.5*cos(a)",
+       "56",
+       "13",
+       "-a",
+       "6.5*sin(a)",
+       "h*0.5+15+17*sin(a)*sin(a)+6.5*cos(a)",
+       "12",
+       "0",
+       "-h*0.5",
+       "0",
+       "-h*0.05",
+       "-w*0.4",
+       "-h*0.05",
+       "w*0.4",
+       "-h*0.05",
+       "-w*0.4",
+       "h*0.35",
+       "-w*0.4",
+       "h*0.129",
+       "-w*0.221",
+       "-h*0.05",
+       "w*0.221",
+       "-h*0.05",
+       "w*0.4",
+       "h*0.129",
+       "w*0.4",
+       "h*0.35"
+      ],
+      "draw": [
+       "M 8 9 L 10 11 M 12 13 L 14 15",
+       "M 16 17 C 18 19 20 21 10 11 C 22 23 24 25 26 27"
+      ],
+      "no_fill": "0 1",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 7 4",
+        "text": "",
+        "style": {
+         "fontsize": 10,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 40,
+       "height": 40
+      },
+      "libraryview": {
+       "scale": true,
+       "width": 40,
+       "height": 40
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"socket\",\"letter\":\"X\",\"number\":\"\",\"name\":\"Socket\",\"properties\":{},\"ports\":{},\"picture\":\"plan\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "outlet power point plug receptacle earthed"
+     },
+     "params": {
+      "width": 40,
+      "height": 40
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.planiec.socketdouble",
+      "name": "Double socket",
+      "data": [
+       "-6.5*sin(a)",
+       "h*0.5+15+17*sin(a)*sin(a)-6.5*cos(a)",
+       "56",
+       "13",
+       "-a",
+       "6.5*sin(a)",
+       "h*0.5+15+17*sin(a)*sin(a)+6.5*cos(a)",
+       "12",
+       "0",
+       "-h*0.5",
+       "0",
+       "-h*0.05",
+       "-w*0.4",
+       "-h*0.05",
+       "w*0.4",
+       "-h*0.05",
+       "-w*0.4",
+       "h*0.35",
+       "-w*0.4",
+       "h*0.129",
+       "-w*0.221",
+       "-h*0.05",
+       "w*0.221",
+       "-h*0.05",
+       "w*0.4",
+       "h*0.129",
+       "w*0.4",
+       "h*0.35",
+       "0",
+       "h*0.25",
+       "44",
+       "18"
+      ],
+      "draw": [
+       "M 8 9 L 10 11 M 12 13 L 14 15",
+       "M 16 17 C 18 19 20 21 10 11 C 22 23 24 25 26 27"
+      ],
+      "no_fill": "0 1",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 7 4",
+        "text": "",
+        "style": {
+         "fontsize": 10,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "28 29 30 31 4",
+        "text": "2",
+        "style": {
+         "fontsize": 10,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 40,
+       "height": 40
+      },
+      "libraryview": {
+       "scale": true,
+       "width": 40,
+       "height": 40
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"socket-double\",\"letter\":\"X\",\"number\":\"\",\"name\":\"Double socket\",\"properties\":{},\"ports\":{},\"picture\":\"plan\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "twin outlet power point two gang"
+     },
+     "params": {
+      "width": 40,
+      "height": 40
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.planiec.socketrcd",
+      "name": "RCD socket",
+      "data": [
+       "-6.5*sin(a)",
+       "h*0.5+15+17*sin(a)*sin(a)-6.5*cos(a)",
+       "56",
+       "13",
+       "-a",
+       "6.5*sin(a)",
+       "h*0.5+15+17*sin(a)*sin(a)+6.5*cos(a)",
+       "12",
+       "0",
+       "-h*0.5",
+       "0",
+       "-h*0.05",
+       "-w*0.4",
+       "-h*0.05",
+       "w*0.4",
+       "-h*0.05",
+       "-w*0.4",
+       "h*0.35",
+       "-w*0.4",
+       "h*0.129",
+       "-w*0.221",
+       "-h*0.05",
+       "w*0.221",
+       "-h*0.05",
+       "w*0.4",
+       "h*0.129",
+       "w*0.4",
+       "h*0.35",
+       "0",
+       "h*0.25",
+       "44",
+       "18"
+      ],
+      "draw": [
+       "M 8 9 L 10 11 M 12 13 L 14 15",
+       "M 16 17 C 18 19 20 21 10 11 C 22 23 24 25 26 27"
+      ],
+      "no_fill": "0 1",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 7 4",
+        "text": "",
+        "style": {
+         "fontsize": 10,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "28 29 30 31 4",
+        "text": "RCD",
+        "style": {
+         "fontsize": 10,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 40,
+       "height": 40
+      },
+      "libraryview": {
+       "scale": true,
+       "width": 40,
+       "height": 40
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"socket-residual-current\",\"letter\":\"X\",\"number\":\"\",\"name\":\"RCD socket\",\"properties\":{},\"ports\":{},\"picture\":\"plan\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "residual current protection rcbo srcd earth leakage outlet gfci"
+     },
+     "params": {
+      "width": 40,
+      "height": 40
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.planiec.socketoutdoor",
+      "name": "Outdoor socket",
+      "data": [
+       "-6.5*sin(a)",
+       "h*0.5+15+17*sin(a)*sin(a)-6.5*cos(a)",
+       "56",
+       "13",
+       "-a",
+       "6.5*sin(a)",
+       "h*0.5+15+17*sin(a)*sin(a)+6.5*cos(a)",
+       "12",
+       "0",
+       "-h*0.5",
+       "0",
+       "-h*0.05",
+       "-w*0.4",
+       "-h*0.05",
+       "w*0.4",
+       "-h*0.05",
+       "-w*0.4",
+       "h*0.35",
+       "-w*0.4",
+       "h*0.129",
+       "-w*0.221",
+       "-h*0.05",
+       "w*0.221",
+       "-h*0.05",
+       "w*0.4",
+       "h*0.129",
+       "w*0.4",
+       "h*0.35",
+       "0",
+       "h*0.25",
+       "44",
+       "18"
+      ],
+      "draw": [
+       "M 8 9 L 10 11 M 12 13 L 14 15",
+       "M 16 17 C 18 19 20 21 10 11 C 22 23 24 25 26 27"
+      ],
+      "no_fill": "0 1",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 7 4",
+        "text": "",
+        "style": {
+         "fontsize": 10,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "28 29 30 31 4",
+        "text": "IP44",
+        "style": {
+         "fontsize": 9,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 40,
+       "height": 40
+      },
+      "libraryview": {
+       "scale": true,
+       "width": 40,
+       "height": 40
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"socket-outdoor\",\"letter\":\"X\",\"number\":\"\",\"name\":\"Outdoor socket\",\"properties\":{},\"ports\":{},\"picture\":\"plan\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "weatherproof ip44 garden outside outlet"
+     },
+     "params": {
+      "width": 40,
+      "height": 40
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.planiec.data",
+      "name": "Data outlet",
+      "data": [
+       "-6.5*sin(a)",
+       "h*0.5+15+17*sin(a)*sin(a)-6.5*cos(a)",
+       "56",
+       "13",
+       "-a",
+       "6.5*sin(a)",
+       "h*0.5+15+17*sin(a)*sin(a)+6.5*cos(a)",
+       "12",
+       "0",
+       "-h*0.5",
+       "0",
+       "-h*0.1",
+       "-w*0.4",
+       "h*0.35",
+       "-w*0.4",
+       "-h*0.1",
+       "w*0.4",
+       "-h*0.1",
+       "w*0.4",
+       "h*0.35",
+       "0",
+       "h*0.175",
+       "44",
+       "18"
+      ],
+      "draw": [
+       "M 8 9 L 10 11 M 12 13 L 14 15 L 16 17 L 18 19"
+      ],
+      "no_fill": "0",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 7 4",
+        "text": "",
+        "style": {
+         "fontsize": 10,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "20 21 22 23 4",
+        "text": "LAN",
+        "style": {
+         "fontsize": 10,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 40,
+       "height": 40
+      },
+      "libraryview": {
+       "scale": true,
+       "width": 40,
+       "height": 40
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"data-outlet\",\"letter\":\"X\",\"number\":\"\",\"name\":\"Data outlet\",\"properties\":{},\"ports\":{},\"picture\":\"plan\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "rj45 network lan internet telephone"
+     },
+     "params": {
+      "width": 40,
+      "height": 40
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.planiec.tv",
+      "name": "TV outlet",
+      "data": [
+       "-6.5*sin(a)",
+       "h*0.5+15+17*sin(a)*sin(a)-6.5*cos(a)",
+       "56",
+       "13",
+       "-a",
+       "6.5*sin(a)",
+       "h*0.5+15+17*sin(a)*sin(a)+6.5*cos(a)",
+       "12",
+       "0",
+       "-h*0.5",
+       "0",
+       "-h*0.1",
+       "-w*0.4",
+       "h*0.35",
+       "-w*0.4",
+       "-h*0.1",
+       "w*0.4",
+       "-h*0.1",
+       "w*0.4",
+       "h*0.35",
+       "0",
+       "h*0.175",
+       "44",
+       "18"
+      ],
+      "draw": [
+       "M 8 9 L 10 11 M 12 13 L 14 15 L 16 17 L 18 19"
+      ],
+      "no_fill": "0",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 7 4",
+        "text": "",
+        "style": {
+         "fontsize": 10,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "20 21 22 23 4",
+        "text": "TV",
+        "style": {
+         "fontsize": 10,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 40,
+       "height": 40
+      },
+      "libraryview": {
+       "scale": true,
+       "width": 40,
+       "height": 40
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"tv-outlet\",\"letter\":\"X\",\"number\":\"\",\"name\":\"TV outlet\",\"properties\":{},\"ports\":{},\"picture\":\"plan\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "aerial antenna television coaxial"
+     },
+     "params": {
+      "width": 40,
+      "height": 40
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.planiec.light",
+      "name": "Ceiling light",
+      "data": [
+       "-6.5*sin(a)",
+       "h*0.5+15+17*sin(a)*sin(a)-6.5*cos(a)",
+       "56",
+       "13",
+       "-a",
+       "6.5*sin(a)",
+       "h*0.5+15+17*sin(a)*sin(a)+6.5*cos(a)",
+       "12",
+       "0",
+       "0",
+       "w*0.77778",
+       "h*0.77778",
+       "0",
+       "-w*0.27499",
+       "-h*0.27499",
+       "w*0.27499",
+       "h*0.27499",
+       "w*0.27499",
+       "-h*0.27499",
+       "-w*0.27499",
+       "h*0.27499"
+      ],
+      "draw": [
+       "E 8 9 10 11 12",
+       "M 13 14 L 15 16 M 17 18 L 19 20"
+      ],
+      "no_fill": "1",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 7 4",
+        "text": "",
+        "style": {
+         "fontsize": 10,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 36,
+       "height": 36
+      },
+      "libraryview": {
+       "scale": true,
+       "width": 36,
+       "height": 36
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"light\",\"letter\":\"E\",\"number\":\"\",\"name\":\"Ceiling light\",\"properties\":{},\"ports\":{},\"picture\":\"plan\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "lamp luminaire pendant lighting point"
+     },
+     "params": {
+      "width": 36,
+      "height": 36
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.planiec.lightwall",
+      "name": "Wall light",
+      "data": [
+       "-6.5*sin(a)",
+       "h*0.5+15+17*sin(a)*sin(a)-6.5*cos(a)",
+       "56",
+       "13",
+       "-a",
+       "6.5*sin(a)",
+       "h*0.5+15+17*sin(a)*sin(a)+6.5*cos(a)",
+       "12",
+       "0",
+       "-h*0.5",
+       "0",
+       "-h*0.13636",
+       "0",
+       "h*0.18182",
+       "w*0.77778",
+       "h*0.63636",
+       "0",
+       "-w*0.27499",
+       "-h*0.04317",
+       "w*0.27499",
+       "h*0.40681",
+       "w*0.27499",
+       "-h*0.04317",
+       "-w*0.27499",
+       "h*0.40681"
+      ],
+      "draw": [
+       "M 8 9 L 10 11",
+       "E 12 13 14 15 16",
+       "M 17 18 L 19 20 M 21 22 L 23 24"
+      ],
+      "no_fill": "0 2",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 7 4",
+        "text": "",
+        "style": {
+         "fontsize": 10,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 36,
+       "height": 44
+      },
+      "libraryview": {
+       "scale": true,
+       "width": 36,
+       "height": 44
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"light-wall\",\"letter\":\"E\",\"number\":\"\",\"name\":\"Wall light\",\"properties\":{},\"ports\":{},\"picture\":\"plan\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "lamp luminaire sconce bracket"
+     },
+     "params": {
+      "width": 36,
+      "height": 44
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.planiec.lightrecessed",
+      "name": "Downlight",
+      "data": [
+       "-6.5*sin(a)",
+       "h*0.5+15+17*sin(a)*sin(a)-6.5*cos(a)",
+       "56",
+       "13",
+       "-a",
+       "6.5*sin(a)",
+       "h*0.5+15+17*sin(a)*sin(a)+6.5*cos(a)",
+       "12",
+       "0",
+       "0",
+       "w*0.83333",
+       "h*0.83333",
+       "0",
+       "w*0.5",
+       "h*0.5",
+       "-w*0.17678",
+       "-h*0.17678",
+       "w*0.17678",
+       "h*0.17678",
+       "w*0.17678",
+       "-h*0.17678",
+       "-w*0.17678",
+       "h*0.17678"
+      ],
+      "draw": [
+       "E 8 9 10 11 12",
+       "E 8 9 13 14 12",
+       "M 15 16 L 17 18 M 19 20 L 21 22"
+      ],
+      "no_fill": "2",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 7 4",
+        "text": "",
+        "style": {
+         "fontsize": 10,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 36,
+       "height": 36
+      },
+      "libraryview": {
+       "scale": true,
+       "width": 36,
+       "height": 36
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"light-recessed\",\"letter\":\"E\",\"number\":\"\",\"name\":\"Downlight\",\"properties\":{},\"ports\":{},\"picture\":\"plan\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "recessed spot spotlight ceiling"
+     },
+     "params": {
+      "width": 36,
+      "height": 36
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.planiec.lighttube",
+      "name": "Tube light",
+      "data": [
+       "-6.5*sin(a)",
+       "h*0.5+15+17*sin(a)*sin(a)-6.5*cos(a)",
+       "56",
+       "13",
+       "-a",
+       "6.5*sin(a)",
+       "h*0.5+15+17*sin(a)*sin(a)+6.5*cos(a)",
+       "12",
+       "-w*0.5",
+       "0",
+       "w*0.5",
+       "0",
+       "-w*0.5",
+       "-h*0.375",
+       "-w*0.5",
+       "h*0.375",
+       "w*0.5",
+       "-h*0.375",
+       "w*0.5",
+       "h*0.375"
+      ],
+      "draw": [
+       "M 8 9 L 10 11 M 12 13 L 14 15 M 16 17 L 18 19"
+      ],
+      "no_fill": "0",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 7 4",
+        "text": "",
+        "style": {
+         "fontsize": 10,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 120,
+       "height": 24
+      },
+      "libraryview": {
+       "scale": true,
+       "width": 120,
+       "height": 24
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"light-tube\",\"letter\":\"E\",\"number\":\"\",\"name\":\"Tube light\",\"properties\":{},\"ports\":{},\"picture\":\"plan\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "fluorescent led batten linear strip"
+     },
+     "params": {
+      "width": 120,
+      "height": 24
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.planiec.lightemergency",
+      "name": "Emergency light",
+      "data": [
+       "-6.5*sin(a)",
+       "h*0.5+15+17*sin(a)*sin(a)-6.5*cos(a)",
+       "56",
+       "13",
+       "-a",
+       "6.5*sin(a)",
+       "h*0.5+15+17*sin(a)*sin(a)+6.5*cos(a)",
+       "12",
+       "-w*0.38889",
+       "-h*0.38889",
+       "w*0.38889",
+       "-h*0.38889",
+       "w*0.38889",
+       "h*0.38889",
+       "-w*0.38889",
+       "h*0.38889",
+       "0",
+       "0",
+       "w*0.33333",
+       "h*0.33333",
+       "0"
+      ],
+      "draw": [
+       "M 8 9 L 10 11 L 12 13 L 14 15 Z",
+       "M 8 9 L 12 13 M 10 11 L 14 15",
+       {
+        "path": "E 16 17 18 19 20",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -14935010
+         },
+         "strokewidth": 1
+        }
+       }
+      ],
+      "no_fill": "1",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 7 4",
+        "text": "",
+        "style": {
+         "fontsize": 10,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 36,
+       "height": 36
+      },
+      "libraryview": {
+       "scale": true,
+       "width": 36,
+       "height": 36
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"light-emergency\",\"letter\":\"E\",\"number\":\"\",\"name\":\"Emergency light\",\"properties\":{},\"ports\":{},\"picture\":\"plan\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "escape exit battery backup"
+     },
+     "params": {
+      "width": 36,
+      "height": 36
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.planiec.switch",
+      "name": "Switch",
+      "data": [
+       "-6.5*sin(a)",
+       "h*0.5+15+17*sin(a)*sin(a)-6.5*cos(a)",
+       "56",
+       "13",
+       "-a",
+       "6.5*sin(a)",
+       "h*0.5+15+17*sin(a)*sin(a)+6.5*cos(a)",
+       "12",
+       "-w*0.19444",
+       "h*0.19444",
+       "w*0.27778",
+       "h*0.27778",
+       "0",
+       "-w*0.09624",
+       "h*0.09624",
+       "w*0.2966",
+       "-h*0.2966",
+       "w*0.45374",
+       "-h*0.13947"
+      ],
+      "draw": [
+       "E 8 9 10 11 12",
+       "M 13 14 L 15 16 M 15 16 L 17 18"
+      ],
+      "no_fill": "1",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 7 4",
+        "text": "",
+        "style": {
+         "fontsize": 10,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 36,
+       "height": 36
+      },
+      "libraryview": {
+       "scale": true,
+       "width": 36,
+       "height": 36
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"switch\",\"letter\":\"S\",\"number\":\"\",\"name\":\"Switch\",\"properties\":{},\"ports\":{},\"picture\":\"plan\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "light one-way single pole wall"
+     },
+     "params": {
+      "width": 36,
+      "height": 36
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.planiec.switchtwopole",
+      "name": "Two-pole switch",
+      "data": [
+       "-6.5*sin(a)",
+       "h*0.5+15+17*sin(a)*sin(a)-6.5*cos(a)",
+       "56",
+       "13",
+       "-a",
+       "6.5*sin(a)",
+       "h*0.5+15+17*sin(a)*sin(a)+6.5*cos(a)",
+       "12",
+       "-w*0.19444",
+       "h*0.19444",
+       "w*0.27778",
+       "h*0.27778",
+       "0",
+       "-w*0.09624",
+       "h*0.09624",
+       "w*0.2966",
+       "-h*0.2966",
+       "w*0.45374",
+       "-h*0.13947",
+       "w*0.17875",
+       "-h*0.17875",
+       "w*0.33589",
+       "-h*0.02162"
+      ],
+      "draw": [
+       "E 8 9 10 11 12",
+       "M 13 14 L 15 16 M 15 16 L 17 18 M 19 20 L 21 22"
+      ],
+      "no_fill": "1",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 7 4",
+        "text": "",
+        "style": {
+         "fontsize": 10,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 36,
+       "height": 36
+      },
+      "libraryview": {
+       "scale": true,
+       "width": 36,
+       "height": 36
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"switch-two-pole\",\"letter\":\"S\",\"number\":\"\",\"name\":\"Two-pole switch\",\"properties\":{},\"ports\":{},\"picture\":\"plan\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "double pole dp isolator"
+     },
+     "params": {
+      "width": 36,
+      "height": 36
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.planiec.switchtwoway",
+      "name": "Two-way switch",
+      "data": [
+       "-6.5*sin(a)",
+       "h*0.5+15+17*sin(a)*sin(a)-6.5*cos(a)",
+       "56",
+       "13",
+       "-a",
+       "6.5*sin(a)",
+       "h*0.5+15+17*sin(a)*sin(a)+6.5*cos(a)",
+       "12",
+       "0",
+       "0",
+       "w*0.22727",
+       "h*0.22727",
+       "0",
+       "w*0.08035",
+       "-h*0.08035",
+       "w*0.36962",
+       "-h*0.36962",
+       "w*0.49819",
+       "-h*0.24106",
+       "-w*0.08035",
+       "h*0.08035",
+       "-w*0.36962",
+       "h*0.36962",
+       "-w*0.49819",
+       "h*0.24106"
+      ],
+      "draw": [
+       "E 8 9 10 11 12",
+       "M 13 14 L 15 16 M 15 16 L 17 18",
+       "M 19 20 L 21 22 M 21 22 L 23 24"
+      ],
+      "no_fill": "1 2",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 7 4",
+        "text": "",
+        "style": {
+         "fontsize": 10,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 44,
+       "height": 44
+      },
+      "libraryview": {
+       "scale": true,
+       "width": 44,
+       "height": 44
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"switch-two-way\",\"letter\":\"S\",\"number\":\"\",\"name\":\"Two-way switch\",\"properties\":{},\"ports\":{},\"picture\":\"plan\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "light stairs landing changeover three-way"
+     },
+     "params": {
+      "width": 44,
+      "height": 44
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.planiec.switchintermediate",
+      "name": "Intermediate switch",
+      "data": [
+       "-6.5*sin(a)",
+       "h*0.5+15+17*sin(a)*sin(a)-6.5*cos(a)",
+       "56",
+       "13",
+       "-a",
+       "6.5*sin(a)",
+       "h*0.5+15+17*sin(a)*sin(a)+6.5*cos(a)",
+       "12",
+       "0",
+       "0",
+       "w*0.22727",
+       "h*0.22727",
+       "0",
+       "w*0.08035",
+       "-h*0.08035",
+       "w*0.35355",
+       "-h*0.35355",
+       "w*0.48212",
+       "-h*0.22499",
+       "w*0.08035",
+       "h*0.08035",
+       "w*0.35355",
+       "h*0.35355",
+       "w*0.22499",
+       "h*0.48212",
+       "-w*0.08035",
+       "h*0.08035",
+       "-w*0.35355",
+       "h*0.35355",
+       "-w*0.48212",
+       "h*0.22499",
+       "-w*0.08035",
+       "-h*0.08035",
+       "-w*0.35355",
+       "-h*0.35355",
+       "-w*0.22499",
+       "-h*0.48212"
+      ],
+      "draw": [
+       "E 8 9 10 11 12",
+       "M 13 14 L 15 16 M 15 16 L 17 18",
+       "M 19 20 L 21 22 M 21 22 L 23 24",
+       "M 25 26 L 27 28 M 27 28 L 29 30",
+       "M 31 32 L 33 34 M 33 34 L 35 36"
+      ],
+      "no_fill": "1 2 3 4",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 7 4",
+        "text": "",
+        "style": {
+         "fontsize": 10,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 44,
+       "height": 44
+      },
+      "libraryview": {
+       "scale": true,
+       "width": 44,
+       "height": 44
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"switch-intermediate\",\"letter\":\"S\",\"number\":\"\",\"name\":\"Intermediate switch\",\"properties\":{},\"ports\":{},\"picture\":\"plan\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "light stairs crossover four-way"
+     },
+     "params": {
+      "width": 44,
+      "height": 44
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.planiec.dimmer",
+      "name": "Dimmer",
+      "data": [
+       "-6.5*sin(a)",
+       "h*0.5+15+17*sin(a)*sin(a)-6.5*cos(a)",
+       "56",
+       "13",
+       "-a",
+       "6.5*sin(a)",
+       "h*0.5+15+17*sin(a)*sin(a)+6.5*cos(a)",
+       "12",
+       "-w*0.19444",
+       "h*0.19444",
+       "w*0.27778",
+       "h*0.27778",
+       "0",
+       "-w*0.09624",
+       "h*0.09624",
+       "w*0.2966",
+       "-h*0.2966",
+       "w*0.45374",
+       "-h*0.13947",
+       "w*0.02778",
+       "h*0.41667",
+       "w*0.44444",
+       "h*0.41667",
+       "w*0.44444",
+       "h*0.13889"
+      ],
+      "draw": [
+       "E 8 9 10 11 12",
+       "M 13 14 L 15 16 M 15 16 L 17 18",
+       {
+        "path": "M 19 20 L 21 22 L 23 24 Z",
+        "style": {
+         "strokewidth": 1.4
+        }
+       }
+      ],
+      "no_fill": "1",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 7 4",
+        "text": "",
+        "style": {
+         "fontsize": 10,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 36,
+       "height": 36
+      },
+      "libraryview": {
+       "scale": true,
+       "width": 36,
+       "height": 36
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"dimmer\",\"letter\":\"S\",\"number\":\"\",\"name\":\"Dimmer\",\"properties\":{},\"ports\":{},\"picture\":\"plan\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "light control brightness regulator"
+     },
+     "params": {
+      "width": 36,
+      "height": 36
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.planiec.switchpull",
+      "name": "Pull cord switch",
+      "data": [
+       "-6.5*sin(a)",
+       "h*0.5+15+17*sin(a)*sin(a)-6.5*cos(a)",
+       "56",
+       "13",
+       "-a",
+       "6.5*sin(a)",
+       "h*0.5+15+17*sin(a)*sin(a)+6.5*cos(a)",
+       "12",
+       "-w*0.19444",
+       "h*0.02083",
+       "w*0.27778",
+       "h*0.20833",
+       "0",
+       "-w*0.09624",
+       "-h*0.05282",
+       "w*0.2966",
+       "-h*0.34745",
+       "w*0.45374",
+       "-h*0.2296",
+       "-w*0.19444",
+       "h*0.125",
+       "-w*0.19444",
+       "h*0.45833",
+       "-w*0.30556",
+       "h*0.33333",
+       "-w*0.08333",
+       "h*0.33333"
+      ],
+      "draw": [
+       "E 8 9 10 11 12",
+       "M 13 14 L 15 16 M 15 16 L 17 18",
+       "M 19 20 L 21 22 M 23 24 L 21 22 L 25 26"
+      ],
+      "no_fill": "1 2",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 7 4",
+        "text": "",
+        "style": {
+         "fontsize": 10,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 36,
+       "height": 48
+      },
+      "libraryview": {
+       "scale": true,
+       "width": 36,
+       "height": 48
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"switch-pull-cord\",\"letter\":\"S\",\"number\":\"\",\"name\":\"Pull cord switch\",\"properties\":{},\"ports\":{},\"picture\":\"plan\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "bathroom ceiling string"
+     },
+     "params": {
+      "width": 36,
+      "height": 48
+     }
+    }
+   ]
+  }
+ ]
+}

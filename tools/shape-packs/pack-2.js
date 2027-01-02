@@ -709,6 +709,7 @@ function partTexts(d) {
 module.exports = {
     Drawing: Component,
     TYPES,
+    words, equipment, // for pack 3
     libraries: [
         { file: 'symbols_iec', name: 'Electrical symbols (IEC)', id: 'lekh.iec', keywords: ['electrical', 'electric', 'symbol', 'circuit', 'schematic', 'wiring', 'iec'], shapes: iecShapes },
         { file: 'symbols_ansi', name: 'Electrical symbols (ANSI)', id: 'lekh.ansi', keywords: ['electrical', 'electric', 'symbol', 'circuit', 'schematic', 'wiring', 'ladder', 'ansi', 'nema'], shapes: ansiShapes },
