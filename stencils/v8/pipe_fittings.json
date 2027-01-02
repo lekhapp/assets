@@ -140,7 +140,7 @@
         }
        },
        "real": {
-        "value": "{\"version\":1,\"width\":172,\"height\":260,\"length\":0,\"kind\":\"elbow\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "value": "{\"version\":1,\"width\":172,\"height\":172,\"length\":0,\"kind\":\"elbow\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
         "order": 999,
         "editor": {
          "type": 255
@@ -268,7 +268,7 @@
         }
        },
        "real": {
-        "value": "{\"version\":1,\"width\":172,\"height\":178,\"length\":0,\"kind\":\"45° elbow\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "value": "{\"version\":1,\"width\":172,\"height\":130,\"length\":0,\"kind\":\"45° elbow\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
         "order": 999,
         "editor": {
          "type": 255
@@ -406,7 +406,7 @@
         }
        },
        "real": {
-        "value": "{\"version\":1,\"width\":240,\"height\":260,\"length\":0,\"kind\":\"tee\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "value": "{\"version\":1,\"width\":240,\"height\":172,\"length\":0,\"kind\":\"tee\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
         "order": 999,
         "editor": {
          "type": 255
@@ -544,7 +544,7 @@
         }
        },
        "real": {
-        "value": "{\"version\":1,\"width\":320,\"height\":386,\"length\":0,\"kind\":\"Y branch\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "value": "{\"version\":1,\"width\":320,\"height\":234,\"length\":0,\"kind\":\"Y branch\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
         "order": 999,
         "editor": {
          "type": 255
@@ -1290,7 +1290,7 @@
         }
        },
        "real": {
-        "value": "{\"version\":1,\"width\":280,\"height\":280,\"length\":0,\"kind\":\"gate valve\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "value": "{\"version\":1,\"width\":280,\"height\":195,\"length\":0,\"kind\":\"gate valve\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
         "order": 999,
         "editor": {
          "type": 255
@@ -1394,7 +1394,7 @@
         }
        },
        "real": {
-        "value": "{\"version\":1,\"width\":280,\"height\":280,\"length\":0,\"kind\":\"globe valve\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "value": "{\"version\":1,\"width\":280,\"height\":195,\"length\":0,\"kind\":\"globe valve\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
         "order": 999,
         "editor": {
          "type": 255
@@ -1496,7 +1496,7 @@
         }
        },
        "real": {
-        "value": "{\"version\":1,\"width\":280,\"height\":280,\"length\":0,\"kind\":\"ball valve\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "value": "{\"version\":1,\"width\":280,\"height\":185,\"length\":0,\"kind\":\"ball valve\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
         "order": 999,
         "editor": {
          "type": 255
@@ -1516,21 +1516,21 @@
       "name": "Butterfly valve",
       "data": [
        "-w*0.5",
-       "-h*0.325",
+       "-h*0.5",
        "w*0.5",
-       "-h*0.325",
+       "-h*0.5",
        "w*0.5",
-       "h*0.325",
+       "h*0.5",
        "-w*0.5",
-       "h*0.325",
+       "h*0.5",
        "-w*0.3875",
-       "h*0.275",
+       "h*0.42308",
        "w*0.3875",
-       "-h*0.275",
+       "-h*0.42308",
        "0",
        "0",
        "w*0.275",
-       "h*0.22",
+       "h*0.33846",
        "0"
       ],
       "draw": [
@@ -1586,7 +1586,7 @@
       },
       "default": {
        "width": 18.14,
-       "height": 22.68
+       "height": 14.74
       },
       "libraryview": {
        "text": "\n"
@@ -1594,7 +1594,7 @@
       "online": "inline",
       "params": {
        "real": {
-        "value": "{\"version\":1,\"width\":160,\"height\":200,\"length\":0,\"kind\":\"butterfly valve\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "value": "{\"version\":1,\"width\":160,\"height\":130,\"length\":0,\"kind\":\"butterfly valve\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
         "order": 999,
         "editor": {
          "type": 255
@@ -1605,7 +1605,7 @@
      },
      "params": {
       "width": 18.14,
-      "height": 22.68
+      "height": 14.74
      }
     },
     {
@@ -1614,23 +1614,23 @@
       "name": "Check valve",
       "data": [
        "-w*0.5",
-       "-h*0.43333",
+       "-h*0.5",
        "w*0.5",
-       "-h*0.43333",
+       "-h*0.5",
        "w*0.5",
-       "h*0.43333",
+       "h*0.5",
        "-w*0.5",
-       "h*0.43333",
+       "h*0.5",
        "-w*0.35417",
-       "-h*0.33333",
+       "-h*0.38462",
        "w*0.27083",
        "0",
        "-w*0.35417",
-       "h*0.33333",
+       "h*0.38462",
        "w*0.3",
-       "-h*0.34667",
+       "-h*0.4",
        "w*0.3",
-       "h*0.34667"
+       "h*0.4"
       ],
       "draw": [
        {
@@ -1679,7 +1679,7 @@
       },
       "default": {
        "width": 27.21,
-       "height": 17.01
+       "height": 14.74
       },
       "libraryview": {
        "text": "\n"
@@ -1687,7 +1687,7 @@
       "online": "inline",
       "params": {
        "real": {
-        "value": "{\"version\":1,\"width\":240,\"height\":150,\"length\":0,\"kind\":\"check valve\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "value": "{\"version\":1,\"width\":240,\"height\":130,\"length\":0,\"kind\":\"check valve\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
         "order": 999,
         "editor": {
          "type": 255
@@ -1698,7 +1698,7 @@
      },
      "params": {
       "width": 27.21,
-      "height": 17.01
+      "height": 14.74
      }
     },
     {
@@ -1708,31 +1708,31 @@
       "data": [
        "-w*0.5",
        "(-h*0.19375)*(1-2*mirror)",
-       "w*0.08333",
+       "w*0.19307",
        "0",
        "-w*0.5",
        "(h*0.19375)*(1-2*mirror)",
-       "-w*0.175",
+       "-w*0.11386",
        "(h*0.5)*(1-2*mirror)",
-       "w*0.34167",
+       "w*0.5",
        "(h*0.5)*(1-2*mirror)",
-       "w*0.08333",
+       "w*0.19307",
        "(-h*0.13125)*(1-2*mirror)",
-       "-w*0.0625",
+       "w*0.0198",
        "(-h*0.175)*(1-2*mirror)",
-       "w*0.22917",
+       "w*0.36634",
        "(-h*0.2375)*(1-2*mirror)",
-       "-w*0.0625",
+       "w*0.0198",
        "(-h*0.3)*(1-2*mirror)",
-       "w*0.22917",
+       "w*0.36634",
        "(-h*0.3625)*(1-2*mirror)",
-       "w*0.08333",
+       "w*0.19307",
        "(-h*0.40625)*(1-2*mirror)",
-       "w*0.08333",
+       "w*0.19307",
        "(-h*0.475)*(1-2*mirror)",
-       "-w*0.0625",
+       "w*0.0198",
        "(-h*0.475)*(1-2*mirror)",
-       "w*0.22917",
+       "w*0.36634",
        "(-h*0.475)*(1-2*mirror)"
       ],
       "draw": [
@@ -1783,7 +1783,7 @@
        "strokewidth": 1.5
       },
       "default": {
-       "width": 27.21,
+       "width": 22.9,
        "height": 36.28
       },
       "libraryview": {
@@ -1802,7 +1802,7 @@
         }
        },
        "real": {
-        "value": "{\"version\":1,\"width\":240,\"height\":320,\"length\":0,\"kind\":\"relief valve\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "value": "{\"version\":1,\"width\":202,\"height\":312,\"length\":0,\"kind\":\"relief valve\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
         "order": 999,
         "editor": {
          "type": 255
@@ -1812,7 +1812,7 @@
       "aliases": "safety pressure prv temperature discharge"
      },
      "params": {
-      "width": 27.21,
+      "width": 22.9,
       "height": 36.28
      }
     },
@@ -1903,7 +1903,7 @@
         }
        },
        "real": {
-        "value": "{\"version\":1,\"width\":280,\"height\":300,\"length\":0,\"kind\":\"pressure reducing valve\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "value": "{\"version\":1,\"width\":280,\"height\":215,\"length\":0,\"kind\":\"pressure reducing valve\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
         "order": 999,
         "editor": {
          "type": 255
@@ -2063,7 +2063,7 @@
         }
        },
        "real": {
-        "value": "{\"version\":1,\"width\":320,\"height\":300,\"length\":0,\"kind\":\"strainer\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "value": "{\"version\":1,\"width\":320,\"height\":198,\"length\":0,\"kind\":\"strainer\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
         "order": 999,
         "editor": {
          "type": 255
@@ -2162,17 +2162,17 @@
       "name": "Meter",
       "data": [
        "-w*0.5",
-       "-h*0.15",
+       "-h*0.15789",
        "w*0.5",
-       "-h*0.15",
+       "-h*0.15789",
        "w*0.5",
-       "h*0.15",
+       "h*0.15789",
        "-w*0.5",
-       "h*0.15",
+       "h*0.15789",
        "0",
        "0",
        "w*0.79167",
-       "h*0.95",
+       "h*1",
        "0",
        "24",
        "18",
@@ -2233,7 +2233,7 @@
       },
       "default": {
        "width": 27.21,
-       "height": 22.68
+       "height": 21.54
       },
       "libraryview": {
        "text": "\n"
@@ -2241,7 +2241,7 @@
       "online": "inline",
       "params": {
        "real": {
-        "value": "{\"version\":1,\"width\":240,\"height\":200,\"length\":0,\"kind\":\"meter\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "value": "{\"version\":1,\"width\":240,\"height\":190,\"length\":0,\"kind\":\"meter\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
         "order": 999,
         "editor": {
          "type": 255
@@ -2252,7 +2252,7 @@
      },
      "params": {
       "width": 27.21,
-      "height": 22.68
+      "height": 21.54
      }
     },
     {
@@ -2353,7 +2353,7 @@
         }
        },
        "real": {
-        "value": "{\"version\":1,\"width\":120,\"height\":400,\"length\":0,\"kind\":\"pressure gauge\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "value": "{\"version\":1,\"width\":120,\"height\":228,\"length\":0,\"kind\":\"pressure gauge\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
         "order": 999,
         "editor": {
          "type": 255
@@ -2374,155 +2374,155 @@
       "data": [
        "-w*0.5",
        "(-h*0.08333)*(1-2*mirror)",
-       "-w*0.31818",
+       "-w*0.29798",
        "(-h*0.08333)*(1-2*mirror)",
-       "-w*0.28263",
+       "-w*0.25848",
        "(-h*0.08077)*(1-2*mirror)",
-       "-w*0.24795",
+       "-w*0.21995",
        "(-h*0.07314)*(1-2*mirror)",
-       "-w*0.215",
+       "-w*0.18334",
        "(-h*0.06063)*(1-2*mirror)",
-       "-w*0.18459",
+       "-w*0.14955",
        "(-h*0.04355)*(1-2*mirror)",
-       "-w*0.15748",
+       "-w*0.11942",
        "(-h*0.02231)*(1-2*mirror)",
-       "-w*0.13431",
+       "-w*0.09368",
        "(h*0.00254)*(1-2*mirror)",
-       "-w*0.11568",
+       "-w*0.07298",
        "(h*0.03042)*(1-2*mirror)",
-       "-w*0.10203",
+       "-w*0.05781",
        "(h*0.06062)*(1-2*mirror)",
-       "-w*0.09371",
+       "-w*0.04856",
        "(h*0.09241)*(1-2*mirror)",
-       "-w*0.09091",
+       "-w*0.04545",
        "(h*0.125)*(1-2*mirror)",
-       "-w*0.09091",
+       "-w*0.04545",
        "(h*0.18056)*(1-2*mirror)",
-       "-w*0.08923",
+       "-w*0.04359",
        "(h*0.20011)*(1-2*mirror)",
-       "-w*0.08423",
+       "-w*0.03804",
        "(h*0.21918)*(1-2*mirror)",
-       "-w*0.07605",
+       "-w*0.02894",
        "(h*0.2373)*(1-2*mirror)",
-       "-w*0.06487",
+       "-w*0.01652",
        "(h*0.25403)*(1-2*mirror)",
-       "-w*0.05097",
+       "-w*0.00108",
        "(h*0.26894)*(1-2*mirror)",
-       "-w*0.0347",
+       "w*0.017",
        "(h*0.28168)*(1-2*mirror)",
-       "-w*0.01645",
+       "w*0.03727",
        "(h*0.29193)*(1-2*mirror)",
-       "w*0.00332",
+       "w*0.05924",
        "(h*0.29944)*(1-2*mirror)",
-       "w*0.02412",
+       "w*0.08236",
        "(h*0.30402)*(1-2*mirror)",
-       "w*0.04545",
+       "w*0.10606",
        "(h*0.30556)*(1-2*mirror)",
-       "w*0.06679",
+       "w*0.12976",
        "(h*0.30402)*(1-2*mirror)",
-       "w*0.08759",
+       "w*0.15288",
        "(h*0.29944)*(1-2*mirror)",
-       "w*0.10736",
+       "w*0.17485",
        "(h*0.29193)*(1-2*mirror)",
-       "w*0.12561",
+       "w*0.19512",
        "(h*0.28168)*(1-2*mirror)",
-       "w*0.14188",
+       "w*0.2132",
        "(h*0.26894)*(1-2*mirror)",
-       "w*0.15578",
+       "w*0.22864",
        "(h*0.25403)*(1-2*mirror)",
-       "w*0.16696",
+       "w*0.24106",
        "(h*0.2373)*(1-2*mirror)",
-       "w*0.17514",
+       "w*0.25016",
        "(h*0.21918)*(1-2*mirror)",
-       "w*0.18014",
+       "w*0.25571",
        "(h*0.20011)*(1-2*mirror)",
-       "w*0.18182",
+       "w*0.25758",
        "(h*0.18056)*(1-2*mirror)",
-       "w*0.18182",
+       "w*0.25758",
        "(-h*0.5)*(1-2*mirror)",
-       "w*0.36364",
+       "w*0.4596",
        "(-h*0.5)*(1-2*mirror)",
-       "w*0.36364",
+       "w*0.4596",
        "(h*0.18056)*(1-2*mirror)",
-       "w*0.35972",
+       "w*0.45524",
        "(h*0.22618)*(1-2*mirror)",
-       "w*0.34806",
+       "w*0.44229",
        "(h*0.27069)*(1-2*mirror)",
-       "w*0.32896",
+       "w*0.42106",
        "(h*0.31297)*(1-2*mirror)",
-       "w*0.30287",
+       "w*0.39208",
        "(h*0.35199)*(1-2*mirror)",
-       "w*0.27044",
+       "w*0.35605",
        "(h*0.3868)*(1-2*mirror)",
-       "w*0.23248",
+       "w*0.31386",
        "(h*0.41652)*(1-2*mirror)",
-       "w*0.18991",
+       "w*0.26656",
        "(h*0.44043)*(1-2*mirror)",
-       "w*0.14378",
+       "w*0.21531",
        "(h*0.45795)*(1-2*mirror)",
-       "w*0.09523",
+       "w*0.16137",
        "(h*0.46863)*(1-2*mirror)",
-       "w*0.04545",
+       "w*0.10606",
        "(h*0.47222)*(1-2*mirror)",
-       "-w*0.00432",
+       "w*0.05076",
        "(h*0.46863)*(1-2*mirror)",
-       "-w*0.05287",
+       "-w*0.00319",
        "(h*0.45795)*(1-2*mirror)",
-       "-w*0.099",
+       "-w*0.05444",
        "(h*0.44043)*(1-2*mirror)",
-       "-w*0.14157",
+       "-w*0.10174",
        "(h*0.41652)*(1-2*mirror)",
-       "-w*0.17953",
+       "-w*0.14393",
        "(h*0.3868)*(1-2*mirror)",
-       "-w*0.21196",
+       "-w*0.17996",
        "(h*0.35199)*(1-2*mirror)",
-       "-w*0.23805",
+       "-w*0.20894",
        "(h*0.31297)*(1-2*mirror)",
-       "-w*0.25715",
+       "-w*0.23017",
        "(h*0.27069)*(1-2*mirror)",
-       "-w*0.26881",
+       "-w*0.24312",
        "(h*0.22618)*(1-2*mirror)",
-       "-w*0.27273",
+       "-w*0.24747",
        "(h*0.18056)*(1-2*mirror)",
-       "-w*0.27273",
+       "-w*0.24747",
        "(h*0.125)*(1-2*mirror)",
-       "-w*0.27329",
+       "-w*0.2481",
        "(h*0.11848)*(1-2*mirror)",
-       "-w*0.27495",
+       "-w*0.24995",
        "(h*0.11212)*(1-2*mirror)",
-       "-w*0.27768",
+       "-w*0.25298",
        "(h*0.10608)*(1-2*mirror)",
-       "-w*0.28141",
+       "-w*0.25712",
        "(h*0.10051)*(1-2*mirror)",
-       "-w*0.28604",
+       "-w*0.26227",
        "(h*0.09554)*(1-2*mirror)",
-       "-w*0.29146",
+       "-w*0.26829",
        "(h*0.09129)*(1-2*mirror)",
-       "-w*0.29755",
+       "-w*0.27505",
        "(h*0.08787)*(1-2*mirror)",
-       "-w*0.30414",
+       "-w*0.28237",
        "(h*0.08537)*(1-2*mirror)",
-       "-w*0.31107",
+       "-w*0.29008",
        "(h*0.08385)*(1-2*mirror)",
-       "-w*0.31818",
+       "-w*0.29798",
        "(h*0.08333)*(1-2*mirror)",
        "-w*0.5",
        "(h*0.08333)*(1-2*mirror)",
-       "-w*0.42727",
+       "-w*0.41919",
        "(h*0.11667)*(1-2*mirror)",
        "-w*0.5",
        "(h*0.11667)*(1-2*mirror)",
        "-w*0.5",
        "(-h*0.11667)*(1-2*mirror)",
-       "-w*0.42727",
+       "-w*0.41919",
        "(-h*0.11667)*(1-2*mirror)",
-       "w*0.14545",
+       "w*0.21717",
        "(-h*0.43333)*(1-2*mirror)",
-       "w*0.14545",
+       "w*0.21717",
        "(-h*0.5)*(1-2*mirror)",
-       "w*0.4",
+       "w*0.5",
        "(-h*0.5)*(1-2*mirror)",
-       "w*0.4",
+       "w*0.5",
        "(-h*0.43333)*(1-2*mirror)"
       ],
       "draw": [
@@ -2574,7 +2574,7 @@
        "strokewidth": 1.5
       },
       "default": {
-       "width": 37.42,
+       "width": 33.68,
        "height": 40.82
       },
       "libraryview": {
@@ -2593,7 +2593,7 @@
         }
        },
        "real": {
-        "value": "{\"version\":1,\"width\":330,\"height\":360,\"length\":0,\"kind\":\"trap\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "value": "{\"version\":1,\"width\":297,\"height\":350,\"length\":0,\"kind\":\"trap\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
         "order": 999,
         "editor": {
          "type": 255
@@ -2603,7 +2603,7 @@
       "aliases": "p-trap siphon u-bend waste sink"
      },
      "params": {
-      "width": 37.42,
+      "width": 33.68,
       "height": 40.82
      }
     },
@@ -2798,7 +2798,7 @@
         }
        },
        "real": {
-        "value": "{\"version\":1,\"width\":280,\"height\":320,\"length\":0,\"kind\":\"floor drain\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "value": "{\"version\":1,\"width\":280,\"height\":202,\"length\":0,\"kind\":\"floor drain\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
         "order": 999,
         "editor": {
          "type": 255
@@ -2919,81 +2919,81 @@
       "id": "lekh.pipefitting.tap",
       "name": "Tap",
       "data": [
-       "-w*0.15385",
+       "-w*0.125",
        "0",
-       "-w*0.15385",
+       "-w*0.125",
        "(-h*0.35)*(1-2*mirror)",
-       "-w*0.36538",
+       "-w*0.35417",
        "(-h*0.35714)*(1-2*mirror)",
-       "w*0.05769",
+       "w*0.10417",
        "(-h*0.35714)*(1-2*mirror)",
        "-w*0.5",
        "(-h*0.10714)*(1-2*mirror)",
-       "w*0.07692",
+       "w*0.125",
        "(-h*0.10714)*(1-2*mirror)",
-       "w*0.13107",
+       "w*0.18366",
        "(-h*0.10319)*(1-2*mirror)",
-       "w*0.18389",
+       "w*0.24088",
        "(-h*0.09141)*(1-2*mirror)",
-       "w*0.23407",
+       "w*0.29525",
        "(-h*0.07211)*(1-2*mirror)",
-       "w*0.28039",
+       "w*0.34542",
        "(-h*0.04576)*(1-2*mirror)",
-       "w*0.32169",
+       "w*0.39017",
        "(-h*0.013)*(1-2*mirror)",
-       "w*0.35697",
+       "w*0.42838",
        "(h*0.02535)*(1-2*mirror)",
-       "w*0.38535",
+       "w*0.45913",
        "(h*0.06836)*(1-2*mirror)",
-       "w*0.40613",
+       "w*0.48165",
        "(h*0.11496)*(1-2*mirror)",
-       "w*0.41882",
+       "w*0.49538",
        "(h*0.164)*(1-2*mirror)",
-       "w*0.42308",
+       "w*0.5",
        "(h*0.21429)*(1-2*mirror)",
-       "w*0.42308",
+       "w*0.5",
        "(h*0.42857)*(1-2*mirror)",
-       "w*0.19231",
+       "w*0.25",
        "(h*0.42857)*(1-2*mirror)",
-       "w*0.19231",
+       "w*0.25",
        "(h*0.21429)*(1-2*mirror)",
-       "w*0.19089",
+       "w*0.24846",
        "(h*0.19752)*(1-2*mirror)",
-       "w*0.18666",
+       "w*0.24388",
        "(h*0.18118)*(1-2*mirror)",
-       "w*0.17973",
+       "w*0.23638",
        "(h*0.16564)*(1-2*mirror)",
-       "w*0.17027",
+       "w*0.22613",
        "(h*0.15131)*(1-2*mirror)",
-       "w*0.15851",
+       "w*0.21339",
        "(h*0.13852)*(1-2*mirror)",
-       "w*0.14474",
+       "w*0.19847",
        "(h*0.12761)*(1-2*mirror)",
-       "w*0.12931",
+       "w*0.18175",
        "(h*0.11882)*(1-2*mirror)",
-       "w*0.11258",
+       "w*0.16363",
        "(h*0.11239)*(1-2*mirror)",
-       "w*0.09497",
+       "w*0.14455",
        "(h*0.10846)*(1-2*mirror)",
-       "w*0.07692",
+       "w*0.125",
        "(h*0.10714)*(1-2*mirror)",
        "-w*0.5",
        "(h*0.10714)*(1-2*mirror)",
-       "-w*0.28846",
+       "-w*0.27083",
        "(-h*0.19643)*(1-2*mirror)",
-       "-w*0.01923",
+       "w*0.02083",
        "(-h*0.19643)*(1-2*mirror)",
-       "-w*0.01923",
+       "w*0.02083",
        "(h*0.19643)*(1-2*mirror)",
-       "-w*0.28846",
+       "-w*0.27083",
        "(h*0.19643)*(1-2*mirror)",
-       "-w*0.40769",
+       "-w*0.4",
        "(h*0.15)*(1-2*mirror)",
        "-w*0.5",
        "(h*0.15)*(1-2*mirror)",
        "-w*0.5",
        "(-h*0.15)*(1-2*mirror)",
-       "-w*0.40769",
+       "-w*0.4",
        "(-h*0.15)*(1-2*mirror)"
       ],
       "draw": [
@@ -3058,7 +3058,7 @@
        "strokewidth": 1.5
       },
       "default": {
-       "width": 29.48,
+       "width": 27.21,
        "height": 31.75
       },
       "libraryview": {
@@ -3077,7 +3077,7 @@
         }
        },
        "real": {
-        "value": "{\"version\":1,\"width\":260,\"height\":280,\"length\":0,\"kind\":\"tap\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "value": "{\"version\":1,\"width\":240,\"height\":220,\"length\":0,\"kind\":\"tap\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
         "order": 999,
         "editor": {
          "type": 255
@@ -3087,7 +3087,7 @@
       "aliases": "faucet spigot bibcock outlet hose"
      },
      "params": {
-      "width": 29.48,
+      "width": 27.21,
       "height": 31.75
      }
     }

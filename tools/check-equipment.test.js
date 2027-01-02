@@ -257,6 +257,44 @@ test('shape pack 3: a fitting that has an upper side or one branch can be mirror
     for (const { template: t } of has) { assert.equal(t.params.mirror.value, 0, t.id); }
 });
 
+/* Width and height of what a template draws, in the units of its box. */
+function drawnSize(t, { width, height }) {
+    const at = (i) => Function('w', 'h', 'mirror', 'return ' + t.data[i])(width, height, 0);
+    const [xs, ys] = [[], []];
+    const hit = ([x, y]) => { xs.push(x); ys.push(y); };
+    const mix = (q, u) => (q.length === 1 ? q[0] : mix(q.slice(1).map((v, j) => [0, 1].map((n) => q[j][n] * (1 - u) + v[n] * u)), u));
+    for (const { path: p } of t.draw) {
+        const k = p.split(' ');
+        let i = 0;
+        let pen = [0, 0];
+        const point = () => { i += 2; return [at(k[i - 2]), at(k[i - 1])]; };
+        while (i < k.length) {
+            const op = k[i++];
+            if (op === 'Z') { continue; }
+            if (op === 'R' || op === 'E') {
+                const [x, y] = point();
+                const [w, h] = [at(k[i]) / 2, at(k[i + 1]) / 2];
+                hit([x - w, y - h]); hit([x + w, y + h]);
+                break;
+            }
+            const q = [pen, ...Array.from({ length: { M: 1, L: 1, Q: 2, C: 3 }[op] }, point)];
+            if (op === 'M' || op === 'L') { hit(q[1]); }
+            else { for (let n = 0; n <= 50; n++) { hit(mix(q, n / 50)); } }
+            pen = q[q.length - 1];
+        }
+    }
+    return [xs, ys].map((v) => Math.max(...v) - Math.min(...v));
+}
+
+test('shape pack 3: the real size of a fitting is that of what is drawn, not of its box', () => {
+    for (const { template: t, params } of Object.keys(FITTINGS).flatMap(pack3)) {
+        const real = JSON.parse(t.params.real.value);
+        const mm = real.width / params.width;
+        const [w, h] = drawnSize(t, params).map((v) => v * mm);
+        assert.ok(Math.abs(w - real.width) <= 1 && Math.abs(h - real.height) <= 1, t.id + ' is drawn ' + w + ' x ' + h);
+    }
+});
+
 test('shape pack 3: every plant has its kind and its real size', () => {
     const has = pack3('lekh.plant').map(({ template: t, short }) => {
         const real = JSON.parse(t.params.real.value);

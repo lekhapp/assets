@@ -140,7 +140,7 @@
         }
        },
        "real": {
-        "value": "{\"version\":1,\"width\":445,\"height\":600,\"length\":0,\"kind\":\"elbow\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "value": "{\"version\":1,\"width\":445,\"height\":445,\"length\":0,\"kind\":\"elbow\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
         "order": 999,
         "editor": {
          "type": 255
@@ -268,7 +268,7 @@
         }
        },
        "real": {
-        "value": "{\"version\":1,\"width\":400,\"height\":452,\"length\":0,\"kind\":\"45° elbow\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "value": "{\"version\":1,\"width\":400,\"height\":371,\"length\":0,\"kind\":\"45° elbow\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
         "order": 999,
         "editor": {
          "type": 255
@@ -406,7 +406,7 @@
         }
        },
        "real": {
-        "value": "{\"version\":1,\"width\":500,\"height\":560,\"length\":0,\"kind\":\"tee\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "value": "{\"version\":1,\"width\":500,\"height\":425,\"length\":0,\"kind\":\"tee\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
         "order": 999,
         "editor": {
          "type": 255
@@ -544,7 +544,7 @@
         }
        },
        "real": {
-        "value": "{\"version\":1,\"width\":760,\"height\":884,\"length\":0,\"kind\":\"Y branch\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "value": "{\"version\":1,\"width\":760,\"height\":587,\"length\":0,\"kind\":\"Y branch\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
         "order": 999,
         "editor": {
          "type": 255
@@ -2235,43 +2235,43 @@
       "data": [
        "-w*0.5",
        "(-h*0.29762)*(1-2*mirror)",
-       "-w*0.23684",
+       "-w*0.23118",
        "(-h*0.29762)*(1-2*mirror)",
-       "-w*0.23684",
+       "-w*0.23118",
        "(h*0.29762)*(1-2*mirror)",
        "-w*0.5",
        "(h*0.29762)*(1-2*mirror)",
-       "-w*0.23684",
+       "-w*0.23118",
        "(-h*0.5)*(1-2*mirror)",
-       "w*0.39474",
+       "w*0.41398",
        "(-h*0.5)*(1-2*mirror)",
-       "w*0.39474",
+       "w*0.41398",
        "(h*0.5)*(1-2*mirror)",
-       "-w*0.23684",
+       "-w*0.23118",
        "(h*0.5)*(1-2*mirror)",
-       "-w*0.18421",
+       "-w*0.17742",
        "(-h*0.42857)*(1-2*mirror)",
-       "w*0.47895",
+       "w*0.5",
        "(-h*0.30952)*(1-2*mirror)",
-       "-w*0.18421",
+       "-w*0.17742",
        "(-h*0.28095)*(1-2*mirror)",
-       "w*0.47895",
+       "w*0.5",
        "(-h*0.1619)*(1-2*mirror)",
-       "-w*0.18421",
+       "-w*0.17742",
        "(-h*0.13333)*(1-2*mirror)",
-       "w*0.47895",
+       "w*0.5",
        "(-h*0.01429)*(1-2*mirror)",
-       "-w*0.18421",
+       "-w*0.17742",
        "(h*0.01429)*(1-2*mirror)",
-       "w*0.47895",
+       "w*0.5",
        "(h*0.13333)*(1-2*mirror)",
-       "-w*0.18421",
+       "-w*0.17742",
        "(h*0.1619)*(1-2*mirror)",
-       "w*0.47895",
+       "w*0.5",
        "(h*0.28095)*(1-2*mirror)",
-       "-w*0.18421",
+       "-w*0.17742",
        "(h*0.30952)*(1-2*mirror)",
-       "w*0.47895",
+       "w*0.5",
        "(h*0.42857)*(1-2*mirror)"
       ],
       "draw": [
@@ -2320,7 +2320,7 @@
        "strokewidth": 1.5
       },
       "default": {
-       "width": 21.54,
+       "width": 21.09,
        "height": 47.62
       },
       "libraryview": {
@@ -2339,7 +2339,7 @@
         }
        },
        "real": {
-        "value": "{\"version\":1,\"width\":190,\"height\":420,\"length\":0,\"kind\":\"louvre\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "value": "{\"version\":1,\"width\":186,\"height\":420,\"length\":0,\"kind\":\"louvre\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
         "order": 999,
         "editor": {
          "type": 255
@@ -2349,7 +2349,7 @@
       "aliases": "louver weather outside air intake exhaust wall"
      },
      "params": {
-      "width": 21.54,
+      "width": 21.09,
       "height": 47.62
      }
     }

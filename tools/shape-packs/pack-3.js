@@ -51,10 +51,22 @@ class Fitting extends Component {
 }
 const MIRRORED = ['elbow', '45° elbow', 'tee', 'Y branch', 'strainer', 'louvre', 'gate valve', 'globe valve', 'ball valve', 'relief valve', 'pressure reducing valve', 'pressure gauge', 'trap', 'floor drain', 'tap'];
 
+/*
+ * The line runs through the middle of the box, so the box of a fitting with one branch has empty room on its other
+ * side. Its real height is that of what is drawn, in mm; lists and agents say that one.
+ */
+const HEIGHTS = new Map([
+    [DUCT, { elbow: 445, elbow45: 371, tee: 425, ybranch: 587 }],
+    [PIPE, {
+        elbow: 172, elbow45: 130, tee: 172, ybranch: 234, gatevalve: 195, globevalve: 195, ballvalve: 185, reliefvalve: 312,
+        reducingvalve: 215, strainer: 198, gauge: 228, trap: 350, floordrain: 202, tap: 220,
+    }],
+]);
+
 /* A fitting: its kind is its name in lower case. */
 function fitting(s, id, kind, W, H, keywords, draw) {
     const name = kind.charAt(0).toUpperCase() + kind.slice(1);
-    return [id, name, W, H, { kind, online: 'inline', stroke: s.stroke, fill: s.fill, words: keywords }, (d) => {
+    return [id, name, W, H, { kind, height: HEIGHTS.get(s)[id], online: 'inline', stroke: s.stroke, fill: s.fill, words: keywords }, (d) => {
         if (MIRRORED.includes(kind)) { d.mirrors(); }
         d.title(name); // the first text: the line looks for it there
         draw(d, H / 2);
@@ -216,7 +228,7 @@ const ductFittings = [
         d.lines([[[0, 0], [245, 245]], [[600, 0], [355, 245]], [[0, 600], [245, 355]], [[600, 600], [355, 355]]], { width: 1.3 });
         d.rect(c - 55, c - 55, 110, 110, { width: 1.3 });
     }),
-    fitting(DUCT, 'louvre', 'louvre', 190, 420, 'louver weather outside air intake exhaust wall', (d, c) => {
+    fitting(DUCT, 'louvre', 'louvre', 186, 420, 'louver weather outside air intake exhaust wall', (d, c) => {
         d.rect(0, c - 125, 50, 250, { width: 2 });
         d.rect(50, 0, 120, 420, { width: 2, fill: '#ffffff' });
         d.lines(range(6, (i) => [[60, 30 + 62 * i], [186, 80 + 62 * i]]), { width: 2.2 });
@@ -266,18 +278,18 @@ const pipeFittings = [
         d.lines([[[140, c], [140, 50], [250, 20]]], { width: 2.2 });
         d.circle(140, c, 76, { width: 1.5, fill: '#ffffff' });
     }),
-    fitting(PIPE, 'butterflyvalve', 'butterfly valve', 160, 200, 'disc isolating wafer', (d, c) => {
+    fitting(PIPE, 'butterflyvalve', 'butterfly valve', 160, 130, 'disc isolating wafer', (d, c) => {
         d.rect(0, c - 65, 160, 130, { width: 0, stroke: false });
         d.lines([[[0, c - 65], [0, c + 65]], [[160, c - 65], [160, c + 65]]], { width: 2.2 });
         d.lines([[[18, c + 55], [142, c - 55]]], { width: 2.2 });
         d.circle(80, c, 44, { fill: PIPE.stroke, width: 1 });
     }),
-    fitting(PIPE, 'checkvalve', 'check valve', 240, 150, 'non-return one-way backflow clack', (d, c) => {
+    fitting(PIPE, 'checkvalve', 'check valve', 240, 130, 'non-return one-way backflow clack', (d, c) => {
         d.rect(0, c - 65, 240, 130, { width: 1.5 });
         d.poly([[35, c - 50], [185, c], [35, c + 50]], { width: 1.5, fill: PIPE.stroke });
         d.lines([[[192, c - 52], [192, c + 52]]], { width: 2.5 });
     }),
-    fitting(PIPE, 'reliefvalve', 'relief valve', 240, 320, 'safety pressure prv temperature discharge', (d, c) => {
+    fitting(PIPE, 'reliefvalve', 'relief valve', 202, 320, 'safety pressure prv temperature discharge', (d, c) => {
         d.poly([[0, c - 62], [140, c], [0, c + 62]], { width: 1.5 });
         d.poly([[78, 320], [140, c], [202, 320]], { width: 1.5 });
         d.lines([[[140, c], [140, 118], [105, 104], [175, 84], [105, 64], [175, 44], [140, 30], [140, 8]]], { width: 1.5 });
@@ -301,7 +313,7 @@ const pipeFittings = [
         d.circle(c, c, 300, { width: 2, fill: '#ffffff' });
         d.poly([[75, 20.1], [300, c], [75, 279.9]], { width: 1.5 });
     }),
-    fitting(PIPE, 'meter', 'meter', 240, 200, 'water gas flow consumption', (d, c) => {
+    fitting(PIPE, 'meter', 'meter', 240, 190, 'water gas flow consumption', (d, c) => {
         d.rect(0, c - 30, 240, 60, { width: 1.5 });
         d.circle(120, c, 190, { width: 1.8, fill: '#ffffff' });
         letters(d, 'M', 120, c, 24, 18, 12, PIPE.stroke);
@@ -312,7 +324,7 @@ const pipeFittings = [
         d.circle(60, 62, 120, { width: 1.8, fill: '#ffffff' });
         d.lines([[[35, 88], [88, 32]]], { width: 1.8 });
     }),
-    fitting(PIPE, 'trap', 'trap', 330, 360, 'p-trap siphon u-bend waste sink', (d, c) => {
+    fitting(PIPE, 'trap', 'trap', 297, 360, 'p-trap siphon u-bend waste sink', (d, c) => {
         tube(d, PIPE, way([0, c], 0, [['to', 60, c], ['turn', 45, 90], ['to', 105, c + 65], ['turn', 75, -180], ['to', 255, 0]]));
         collar(d, PIPE, 0, c, 180); collar(d, PIPE, 255, 0, -90);
     }),
@@ -328,7 +340,7 @@ const pipeFittings = [
         d.rect(65, 0, 50, 110, { width: 1.5, fill: PIPE.pale });
         d.rect(115, c - 24, 35, 48, { width: 1.5, fill: PIPE.stroke });
     }),
-    fitting(PIPE, 'tap', 'tap', 260, 280, 'faucet spigot bibcock outlet hose', (d, c) => {
+    fitting(PIPE, 'tap', 'tap', 240, 280, 'faucet spigot bibcock outlet hose', (d, c) => {
         d.lines([[[90, c], [90, 42]]], { width: 2.5 });
         d.lines([[[35, 40], [145, 40]]], { width: 3 });
         tube(d, PIPE, way([0, c], 0, [['to', 150, c], ['turn', 60, 90], ['to', 210, 260]]));
