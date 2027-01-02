@@ -1,0 +1,2359 @@
+{
+ "library": [
+  {
+   "name": "Duct fittings",
+   "id": "lekh.ductfitting",
+   "category": "Duct fittings",
+   "group": "Trades",
+   "objects": [
+    {
+     "template": {
+      "id": "lekh.ductfitting.elbow",
+      "name": "Elbow",
+      "data": [
+       "-w*0.5",
+       "(-h*0.20833)*(1-2*mirror)",
+       "-w*0.3506",
+       "(-h*0.19961)*(1-2*mirror)",
+       "-w*0.20487",
+       "(-h*0.17367)*(1-2*mirror)",
+       "-w*0.06641",
+       "(-h*0.13113)*(1-2*mirror)",
+       "w*0.06137",
+       "(-h*0.07305)*(1-2*mirror)",
+       "w*0.17533",
+       "(-h*0.00087)*(1-2*mirror)",
+       "w*0.27266",
+       "(h*0.08365)*(1-2*mirror)",
+       "w*0.35096",
+       "(h*0.17842)*(1-2*mirror)",
+       "w*0.40831",
+       "(h*0.28111)*(1-2*mirror)",
+       "w*0.4433",
+       "(h*0.38919)*(1-2*mirror)",
+       "w*0.45506",
+       "(h*0.5)*(1-2*mirror)",
+       "-w*0.10674",
+       "(h*0.5)*(1-2*mirror)",
+       "-w*0.11158",
+       "(h*0.45437)*(1-2*mirror)",
+       "-w*0.12599",
+       "(h*0.40987)*(1-2*mirror)",
+       "-w*0.1496",
+       "(h*0.36759)*(1-2*mirror)",
+       "-w*0.18185",
+       "(h*0.32856)*(1-2*mirror)",
+       "-w*0.22192",
+       "(h*0.29376)*(1-2*mirror)",
+       "-w*0.26885",
+       "(h*0.26404)*(1-2*mirror)",
+       "-w*0.32146",
+       "(h*0.24012)*(1-2*mirror)",
+       "-w*0.37848",
+       "(h*0.22261)*(1-2*mirror)",
+       "-w*0.43848",
+       "(h*0.21192)*(1-2*mirror)",
+       "-w*0.5",
+       "(h*0.20833)*(1-2*mirror)",
+       "-w*0.42135",
+       "(h*0.24167)*(1-2*mirror)",
+       "-w*0.5",
+       "(h*0.24167)*(1-2*mirror)",
+       "-w*0.5",
+       "(-h*0.24167)*(1-2*mirror)",
+       "-w*0.42135",
+       "(-h*0.24167)*(1-2*mirror)",
+       "w*0.5",
+       "(h*0.44167)*(1-2*mirror)",
+       "w*0.5",
+       "(h*0.5)*(1-2*mirror)",
+       "-w*0.15169",
+       "(h*0.5)*(1-2*mirror)",
+       "-w*0.15169",
+       "(h*0.44167)*(1-2*mirror)"
+      ],
+      "draw": [
+       {
+        "path": "M 0 1 L 2 3 L 4 5 L 6 7 L 8 9 L 10 11 L 12 13 L 14 15 L 16 17 L 18 19 L 20 21 L 22 23 L 24 25 L 26 27 L 28 29 L 30 31 L 32 33 L 34 35 L 36 37 L 38 39 L 40 41 L 42 43 Z",
+        "style": {
+         "strokewidth": 2
+        }
+       },
+       {
+        "path": "M 44 45 L 46 47 L 48 49 L 50 51 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1117450
+         },
+         "strokewidth": 2
+        }
+       },
+       {
+        "path": "M 52 53 L 54 55 L 56 57 L 58 59 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1117450
+         },
+         "strokewidth": 2
+        }
+       }
+      ],
+      "texts": [
+       {
+        "text": "Elbow",
+        "external": "bottom",
+        "style": {
+         "fontsize": 14
+        }
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -2695449
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -10654854
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 50.46,
+       "height": 68.03
+      },
+      "libraryview": {
+       "text": "\n"
+      },
+      "online": "inline",
+      "params": {
+       "mirror": {
+        "value": 0,
+        "display": "Other side",
+        "order": 1,
+        "editor": {
+         "type": 1,
+         "min": 0,
+         "max": 1
+        }
+       },
+       "real": {
+        "value": "{\"version\":1,\"width\":445,\"height\":600,\"length\":0,\"kind\":\"elbow\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "bend 90 degree corner turn"
+     },
+     "params": {
+      "width": 50.46,
+      "height": 68.03
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ductfitting.elbow45",
+      "name": "45° elbow",
+      "data": [
+       "-w*0.5",
+       "(-h*0.27655)*(1-2*mirror)",
+       "-w*0.28686",
+       "(-h*0.2617)*(1-2*mirror)",
+       "-w*0.07896",
+       "(-h*0.21753)*(1-2*mirror)",
+       "w*0.11856",
+       "(-h*0.14513)*(1-2*mirror)",
+       "w*0.30086",
+       "(-h*0.04627)*(1-2*mirror)",
+       "w*0.46343",
+       "(h*0.07661)*(1-2*mirror)",
+       "w*0.02149",
+       "(h*0.46771)*(1-2*mirror)",
+       "-w*0.06651",
+       "(h*0.40119)*(1-2*mirror)",
+       "-w*0.16518",
+       "(h*0.34768)*(1-2*mirror)",
+       "-w*0.2721",
+       "(h*0.30849)*(1-2*mirror)",
+       "-w*0.38463",
+       "(h*0.28458)*(1-2*mirror)",
+       "-w*0.5",
+       "(h*0.27655)*(1-2*mirror)",
+       "-w*0.4125",
+       "(h*0.3208)*(1-2*mirror)",
+       "-w*0.5",
+       "(h*0.3208)*(1-2*mirror)",
+       "-w*0.5",
+       "(-h*0.3208)*(1-2*mirror)",
+       "-w*0.4125",
+       "(-h*0.3208)*(1-2*mirror)",
+       "w*0.43692",
+       "(-h*0.00943)*(1-2*mirror)",
+       "w*0.49879",
+       "(h*0.04532)*(1-2*mirror)",
+       "-w*0.01386",
+       "(h*0.49899)*(1-2*mirror)",
+       "-w*0.07574",
+       "(h*0.44424)*(1-2*mirror)"
+      ],
+      "draw": [
+       {
+        "path": "M 0 1 L 2 3 L 4 5 L 6 7 L 8 9 L 10 11 L 12 13 L 14 15 L 16 17 L 18 19 L 20 21 L 22 23 Z",
+        "style": {
+         "strokewidth": 2
+        }
+       },
+       {
+        "path": "M 24 25 L 26 27 L 28 29 L 30 31 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1117450
+         },
+         "strokewidth": 2
+        }
+       },
+       {
+        "path": "M 32 33 L 34 35 L 36 37 L 38 39 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1117450
+         },
+         "strokewidth": 2
+        }
+       }
+      ],
+      "texts": [
+       {
+        "text": "45° elbow",
+        "external": "bottom",
+        "style": {
+         "fontsize": 14
+        }
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -2695449
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -10654854
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 45.35,
+       "height": 51.25
+      },
+      "libraryview": {
+       "text": "\n"
+      },
+      "online": "inline",
+      "params": {
+       "mirror": {
+        "value": 0,
+        "display": "Other side",
+        "order": 1,
+        "editor": {
+         "type": 1,
+         "min": 0,
+         "max": 1
+        }
+       },
+       "real": {
+        "value": "{\"version\":1,\"width\":400,\"height\":452,\"length\":0,\"kind\":\"45° elbow\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "bend 45 degree half turn"
+     },
+     "params": {
+      "width": 45.35,
+      "height": 51.25
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ductfitting.tee",
+      "name": "Tee",
+      "data": [
+       "-w*0.5",
+       "(-h*0.22321)*(1-2*mirror)",
+       "w*0.5",
+       "(-h*0.22321)*(1-2*mirror)",
+       "w*0.5",
+       "(h*0.22321)*(1-2*mirror)",
+       "w*0.25",
+       "(h*0.22321)*(1-2*mirror)",
+       "w*0.25",
+       "(h*0.5)*(1-2*mirror)",
+       "-w*0.25",
+       "(h*0.5)*(1-2*mirror)",
+       "-w*0.25",
+       "(h*0.22321)*(1-2*mirror)",
+       "-w*0.5",
+       "(h*0.22321)*(1-2*mirror)",
+       "-w*0.43",
+       "(h*0.25893)*(1-2*mirror)",
+       "-w*0.5",
+       "(h*0.25893)*(1-2*mirror)",
+       "-w*0.5",
+       "(-h*0.25893)*(1-2*mirror)",
+       "-w*0.43",
+       "(-h*0.25893)*(1-2*mirror)",
+       "w*0.43",
+       "(-h*0.25893)*(1-2*mirror)",
+       "w*0.5",
+       "(-h*0.25893)*(1-2*mirror)",
+       "w*0.5",
+       "(h*0.25893)*(1-2*mirror)",
+       "w*0.43",
+       "(h*0.25893)*(1-2*mirror)",
+       "w*0.29",
+       "(h*0.4375)*(1-2*mirror)",
+       "w*0.29",
+       "(h*0.5)*(1-2*mirror)",
+       "-w*0.29",
+       "(h*0.5)*(1-2*mirror)",
+       "-w*0.29",
+       "(h*0.4375)*(1-2*mirror)"
+      ],
+      "draw": [
+       {
+        "path": "M 0 1 L 2 3 L 4 5 L 6 7 L 8 9 L 10 11 L 12 13 L 14 15 Z",
+        "style": {
+         "strokewidth": 2
+        }
+       },
+       {
+        "path": "M 16 17 L 18 19 L 20 21 L 22 23 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1117450
+         },
+         "strokewidth": 2
+        }
+       },
+       {
+        "path": "M 24 25 L 26 27 L 28 29 L 30 31 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1117450
+         },
+         "strokewidth": 2
+        }
+       },
+       {
+        "path": "M 32 33 L 34 35 L 36 37 L 38 39 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1117450
+         },
+         "strokewidth": 2
+        }
+       }
+      ],
+      "texts": [
+       {
+        "text": "Tee",
+        "external": "bottom",
+        "style": {
+         "fontsize": 14
+        }
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -2695449
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -10654854
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 56.69,
+       "height": 63.5
+      },
+      "libraryview": {
+       "text": "\n"
+      },
+      "online": "inline",
+      "params": {
+       "mirror": {
+        "value": 0,
+        "display": "Other side",
+        "order": 1,
+        "editor": {
+         "type": 1,
+         "min": 0,
+         "max": 1
+        }
+       },
+       "real": {
+        "value": "{\"version\":1,\"width\":500,\"height\":560,\"length\":0,\"kind\":\"tee\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "t-piece branch junction three-way"
+     },
+     "params": {
+      "width": 56.69,
+      "height": 63.5
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ductfitting.ybranch",
+      "name": "Y branch",
+      "data": [
+       "-w*0.5",
+       "(-h*0.1414)*(1-2*mirror)",
+       "w*0.5",
+       "(-h*0.1414)*(1-2*mirror)",
+       "w*0.5",
+       "(h*0.1414)*(1-2*mirror)",
+       "w*0.18655",
+       "(h*0.1414)*(1-2*mirror)",
+       "w*0.35237",
+       "(h*0.28396)*(1-2*mirror)",
+       "w*0.11977",
+       "(h*0.48394)*(1-2*mirror)",
+       "-w*0.27865",
+       "(h*0.1414)*(1-2*mirror)",
+       "-w*0.5",
+       "(h*0.1414)*(1-2*mirror)",
+       "-w*0.45395",
+       "(h*0.16403)*(1-2*mirror)",
+       "-w*0.5",
+       "(h*0.16403)*(1-2*mirror)",
+       "-w*0.5",
+       "(-h*0.16403)*(1-2*mirror)",
+       "-w*0.45395",
+       "(-h*0.16403)*(1-2*mirror)",
+       "w*0.45395",
+       "(-h*0.16403)*(1-2*mirror)",
+       "w*0.5",
+       "(-h*0.16403)*(1-2*mirror)",
+       "w*0.5",
+       "(h*0.16403)*(1-2*mirror)",
+       "w*0.45395",
+       "(h*0.16403)*(1-2*mirror)",
+       "w*0.33841",
+       "(h*0.23997)*(1-2*mirror)",
+       "w*0.37098",
+       "(h*0.26796)*(1-2*mirror)",
+       "w*0.10116",
+       "(h*0.49993)*(1-2*mirror)",
+       "w*0.06859",
+       "(h*0.47194)*(1-2*mirror)"
+      ],
+      "draw": [
+       {
+        "path": "M 0 1 L 2 3 L 4 5 L 6 7 L 8 9 L 10 11 L 12 13 L 14 15 Z",
+        "style": {
+         "strokewidth": 2
+        }
+       },
+       {
+        "path": "M 16 17 L 18 19 L 20 21 L 22 23 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1117450
+         },
+         "strokewidth": 2
+        }
+       },
+       {
+        "path": "M 24 25 L 26 27 L 28 29 L 30 31 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1117450
+         },
+         "strokewidth": 2
+        }
+       },
+       {
+        "path": "M 32 33 L 34 35 L 36 37 L 38 39 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1117450
+         },
+         "strokewidth": 2
+        }
+       }
+      ],
+      "texts": [
+       {
+        "text": "Y branch",
+        "external": "bottom",
+        "style": {
+         "fontsize": 14
+        }
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -2695449
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -10654854
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 86.17,
+       "height": 100.23
+      },
+      "libraryview": {
+       "text": "\n"
+      },
+      "online": "inline",
+      "params": {
+       "mirror": {
+        "value": 0,
+        "display": "Other side",
+        "order": 1,
+        "editor": {
+         "type": 1,
+         "min": 0,
+         "max": 1
+        }
+       },
+       "real": {
+        "value": "{\"version\":1,\"width\":760,\"height\":884,\"length\":0,\"kind\":\"Y branch\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "wye lateral 45 degree junction"
+     },
+     "params": {
+      "width": 86.17,
+      "height": 100.23
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ductfitting.cross",
+      "name": "Cross",
+      "data": [
+       "-w*0.5",
+       "-h*0.22321",
+       "-w*0.22321",
+       "-h*0.22321",
+       "-w*0.22321",
+       "-h*0.5",
+       "w*0.22321",
+       "-h*0.5",
+       "w*0.22321",
+       "-h*0.22321",
+       "w*0.5",
+       "-h*0.22321",
+       "w*0.5",
+       "h*0.22321",
+       "w*0.22321",
+       "h*0.22321",
+       "w*0.22321",
+       "h*0.5",
+       "-w*0.22321",
+       "h*0.5",
+       "-w*0.22321",
+       "h*0.22321",
+       "-w*0.5",
+       "h*0.22321",
+       "-w*0.4375",
+       "h*0.25893",
+       "-w*0.5",
+       "h*0.25893",
+       "-w*0.5",
+       "-h*0.25893",
+       "-w*0.4375",
+       "-h*0.25893",
+       "w*0.4375",
+       "-h*0.25893",
+       "w*0.5",
+       "-h*0.25893",
+       "w*0.5",
+       "h*0.25893",
+       "w*0.4375",
+       "h*0.25893",
+       "-w*0.25893",
+       "-h*0.4375",
+       "-w*0.25893",
+       "-h*0.5",
+       "w*0.25893",
+       "-h*0.5",
+       "w*0.25893",
+       "-h*0.4375",
+       "w*0.25893",
+       "h*0.4375",
+       "w*0.25893",
+       "h*0.5",
+       "-w*0.25893",
+       "h*0.5",
+       "-w*0.25893",
+       "h*0.4375"
+      ],
+      "draw": [
+       {
+        "path": "M 0 1 L 2 3 L 4 5 L 6 7 L 8 9 L 10 11 L 12 13 L 14 15 L 16 17 L 18 19 L 20 21 L 22 23 Z",
+        "style": {
+         "strokewidth": 2
+        }
+       },
+       {
+        "path": "M 24 25 L 26 27 L 28 29 L 30 31 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1117450
+         },
+         "strokewidth": 2
+        }
+       },
+       {
+        "path": "M 32 33 L 34 35 L 36 37 L 38 39 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1117450
+         },
+         "strokewidth": 2
+        }
+       },
+       {
+        "path": "M 40 41 L 42 43 L 44 45 L 46 47 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1117450
+         },
+         "strokewidth": 2
+        }
+       },
+       {
+        "path": "M 48 49 L 50 51 L 52 53 L 54 55 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1117450
+         },
+         "strokewidth": 2
+        }
+       }
+      ],
+      "texts": [
+       {
+        "text": "Cross",
+        "external": "bottom",
+        "style": {
+         "fontsize": 14
+        }
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -2695449
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -10654854
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 63.5,
+       "height": 63.5
+      },
+      "libraryview": {
+       "text": "\n"
+      },
+      "online": "inline",
+      "params": {
+       "real": {
+        "value": "{\"version\":1,\"width\":560,\"height\":560,\"length\":0,\"kind\":\"cross\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "four-way junction crossing"
+     },
+     "params": {
+      "width": 63.5,
+      "height": 63.5
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ductfitting.reducer",
+      "name": "Reducer",
+      "data": [
+       "-w*0.5",
+       "-h*0.43103",
+       "-w*0.25",
+       "-h*0.43103",
+       "w*0.25",
+       "-h*0.27586",
+       "w*0.5",
+       "-h*0.27586",
+       "w*0.5",
+       "h*0.27586",
+       "w*0.25",
+       "h*0.27586",
+       "-w*0.25",
+       "h*0.43103",
+       "-w*0.5",
+       "h*0.43103",
+       "-w*0.40278",
+       "h*0.5",
+       "-w*0.5",
+       "h*0.5",
+       "-w*0.5",
+       "-h*0.5",
+       "-w*0.40278",
+       "-h*0.5",
+       "w*0.40278",
+       "-h*0.34483",
+       "w*0.5",
+       "-h*0.34483",
+       "w*0.5",
+       "h*0.34483",
+       "w*0.40278",
+       "h*0.34483"
+      ],
+      "draw": [
+       {
+        "path": "M 0 1 L 2 3 L 4 5 L 6 7 L 8 9 L 10 11 L 12 13 L 14 15 Z",
+        "style": {
+         "strokewidth": 2
+        }
+       },
+       {
+        "path": "M 16 17 L 18 19 L 20 21 L 22 23 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1117450
+         },
+         "strokewidth": 2
+        }
+       },
+       {
+        "path": "M 24 25 L 26 27 L 28 29 L 30 31 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1117450
+         },
+         "strokewidth": 2
+        }
+       }
+      ],
+      "texts": [
+       {
+        "text": "Reducer",
+        "external": "bottom",
+        "style": {
+         "fontsize": 14
+        }
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -2695449
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -10654854
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 40.82,
+       "height": 32.88
+      },
+      "libraryview": {
+       "text": "\n"
+      },
+      "online": "inline",
+      "params": {
+       "real": {
+        "value": "{\"version\":1,\"width\":360,\"height\":290,\"length\":0,\"kind\":\"reducer\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "increaser taper smaller size change"
+     },
+     "params": {
+      "width": 40.82,
+      "height": 32.88
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ductfitting.squareround",
+      "name": "Square to round",
+      "data": [
+       "-w*0.5",
+       "-h*0.43103",
+       "w*0.5",
+       "-h*0.43103",
+       "w*0.5",
+       "h*0.43103",
+       "-w*0.5",
+       "h*0.43103",
+       "-w*0.40278",
+       "-h*0.43103",
+       "w*0.5",
+       "0",
+       "-w*0.40278",
+       "h*0.43103",
+       "-w*0.40278",
+       "h*0.5",
+       "-w*0.5",
+       "h*0.5",
+       "-w*0.5",
+       "-h*0.5",
+       "-w*0.40278",
+       "-h*0.5",
+       "w*0.45833",
+       "0",
+       "w*0.08333",
+       "h*0.86207",
+       "0"
+      ],
+      "draw": [
+       {
+        "path": "M 0 1 L 2 3 L 4 5 L 6 7 Z",
+        "style": {
+         "strokewidth": 2
+        }
+       },
+       {
+        "path": "M 8 9 L 10 11 L 12 13",
+        "style": {
+         "strokewidth": 1.3
+        }
+       },
+       {
+        "path": "M 14 15 L 16 17 L 18 19 L 20 21 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1117450
+         },
+         "strokewidth": 2
+        }
+       },
+       {
+        "path": "E 22 23 24 25 26",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1117450
+         },
+         "strokewidth": 1.5
+        }
+       }
+      ],
+      "no_fill": "1",
+      "texts": [
+       {
+        "text": "Square to round",
+        "external": "bottom",
+        "style": {
+         "fontsize": 14
+        }
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -2695449
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -10654854
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 40.82,
+       "height": 32.88
+      },
+      "libraryview": {
+       "text": "\n"
+      },
+      "online": "inline",
+      "params": {
+       "real": {
+        "value": "{\"version\":1,\"width\":360,\"height\":290,\"length\":0,\"kind\":\"square to round\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "transition adapter rectangular round change shape"
+     },
+     "params": {
+      "width": 40.82,
+      "height": 32.88
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ductfitting.flexible",
+      "name": "Flexible duct",
+      "data": [
+       "-w*0.45625",
+       "-h*0.4069",
+       "-w*0.40556",
+       "-h*0.5",
+       "-w*0.35486",
+       "-h*0.4069",
+       "-w*0.30417",
+       "-h*0.5",
+       "-w*0.25347",
+       "-h*0.4069",
+       "-w*0.20278",
+       "-h*0.5",
+       "-w*0.15208",
+       "-h*0.4069",
+       "-w*0.10139",
+       "-h*0.5",
+       "-w*0.05069",
+       "-h*0.4069",
+       "0",
+       "-h*0.5",
+       "w*0.05069",
+       "-h*0.4069",
+       "w*0.10139",
+       "-h*0.5",
+       "w*0.15208",
+       "-h*0.4069",
+       "w*0.20278",
+       "-h*0.5",
+       "w*0.25347",
+       "-h*0.4069",
+       "w*0.30417",
+       "-h*0.5",
+       "w*0.35486",
+       "-h*0.4069",
+       "w*0.40556",
+       "-h*0.5",
+       "w*0.45625",
+       "-h*0.4069",
+       "w*0.45625",
+       "h*0.4069",
+       "w*0.40556",
+       "h*0.5",
+       "w*0.35486",
+       "h*0.4069",
+       "w*0.30417",
+       "h*0.5",
+       "w*0.25347",
+       "h*0.4069",
+       "w*0.20278",
+       "h*0.5",
+       "w*0.15208",
+       "h*0.4069",
+       "w*0.10139",
+       "h*0.5",
+       "w*0.05069",
+       "h*0.4069",
+       "0",
+       "h*0.5",
+       "-w*0.05069",
+       "h*0.4069",
+       "-w*0.10139",
+       "h*0.5",
+       "-w*0.15208",
+       "h*0.4069",
+       "-w*0.20278",
+       "h*0.5",
+       "-w*0.25347",
+       "h*0.4069",
+       "-w*0.30417",
+       "h*0.5",
+       "-w*0.35486",
+       "h*0.4069",
+       "-w*0.40556",
+       "h*0.5",
+       "-w*0.45625",
+       "h*0.4069",
+       "-w*0.5",
+       "-h*0.43103",
+       "-w*0.45625",
+       "-h*0.43103",
+       "-w*0.45625",
+       "h*0.43103",
+       "-w*0.5",
+       "h*0.43103",
+       "w*0.5",
+       "h*0.43103",
+       "w*0.45625",
+       "h*0.43103",
+       "w*0.45625",
+       "-h*0.43103",
+       "w*0.5",
+       "-h*0.43103"
+      ],
+      "draw": [
+       {
+        "path": "M 0 1 L 2 3 L 4 5 L 6 7 L 8 9 L 10 11 L 12 13 L 14 15 L 16 17 L 18 19 L 20 21 L 22 23 L 24 25 L 26 27 L 28 29 L 30 31 L 32 33 L 34 35 L 36 37 L 38 39 L 40 41 L 42 43 L 44 45 L 46 47 L 48 49 L 50 51 L 52 53 L 54 55 L 56 57 L 58 59 L 60 61 L 62 63 L 64 65 L 66 67 L 68 69 L 70 71 L 72 73 L 74 75 Z",
+        "style": {
+         "strokewidth": 1.5
+        }
+       },
+       {
+        "path": "M 2 3 L 72 73 M 4 5 L 70 71 M 6 7 L 68 69 M 8 9 L 66 67 M 10 11 L 64 65 M 12 13 L 62 63 M 14 15 L 60 61 M 16 17 L 58 59 M 18 19 L 56 57 M 20 21 L 54 55 M 22 23 L 52 53 M 24 25 L 50 51 M 26 27 L 48 49 M 28 29 L 46 47 M 30 31 L 44 45 M 32 33 L 42 43 M 34 35 L 40 41",
+        "style": {
+         "strokepaint": {
+          "type": 2,
+          "color": -7364430
+         },
+         "strokewidth": 1
+        }
+       },
+       {
+        "path": "M 76 77 L 78 79 L 80 81 L 82 83 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1117450
+         },
+         "strokewidth": 2
+        }
+       },
+       {
+        "path": "M 84 85 L 86 87 L 88 89 L 90 91 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1117450
+         },
+         "strokewidth": 2
+        }
+       }
+      ],
+      "no_fill": "1",
+      "texts": [
+       {
+        "text": "Flexible duct",
+        "external": "bottom",
+        "style": {
+         "fontsize": 14
+        }
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -2695449
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -10654854
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 90.71,
+       "height": 32.88
+      },
+      "libraryview": {
+       "text": "\n"
+      },
+      "online": "inline",
+      "params": {
+       "real": {
+        "value": "{\"version\":1,\"width\":800,\"height\":290,\"length\":0,\"kind\":\"flexible duct\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "flex hose flexi insulated"
+     },
+     "params": {
+      "width": 90.71,
+      "height": 32.88
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ductfitting.connector",
+      "name": "Flexible connector",
+      "data": [
+       "-w*0.375",
+       "-h*0.43103",
+       "w*0.375",
+       "-h*0.43103",
+       "w*0.375",
+       "h*0.43103",
+       "-w*0.375",
+       "h*0.43103",
+       "-w*0.3125",
+       "-h*0.43103",
+       "-w*0.1875",
+       "-h*0.21724",
+       "-w*0.3125",
+       "0",
+       "-w*0.1875",
+       "h*0.21379",
+       "-w*0.3125",
+       "h*0.43103",
+       "-w*0.0625",
+       "-h*0.43103",
+       "w*0.0625",
+       "-h*0.21724",
+       "-w*0.0625",
+       "0",
+       "w*0.0625",
+       "h*0.21379",
+       "-w*0.0625",
+       "h*0.43103",
+       "w*0.1875",
+       "-h*0.43103",
+       "w*0.3125",
+       "-h*0.21724",
+       "w*0.1875",
+       "0",
+       "w*0.3125",
+       "h*0.21379",
+       "w*0.1875",
+       "h*0.43103",
+       "-w*0.5",
+       "-h*0.5",
+       "-w*0.35417",
+       "-h*0.5",
+       "-w*0.35417",
+       "h*0.5",
+       "-w*0.5",
+       "h*0.5",
+       "w*0.5",
+       "h*0.5",
+       "w*0.35417",
+       "h*0.5",
+       "w*0.35417",
+       "-h*0.5",
+       "w*0.5",
+       "-h*0.5"
+      ],
+      "draw": [
+       {
+        "path": "M 0 1 L 2 3 L 4 5 L 6 7 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1
+         },
+         "strokewidth": 1.5
+        }
+       },
+       {
+        "path": "M 8 9 L 10 11 L 12 13 L 14 15 L 16 17 M 18 19 L 20 21 L 22 23 L 24 25 L 26 27 M 28 29 L 30 31 L 32 33 L 34 35 L 36 37",
+        "style": {
+         "strokewidth": 1.3
+        }
+       },
+       {
+        "path": "M 38 39 L 40 41 L 42 43 L 44 45 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1117450
+         },
+         "strokewidth": 2
+        }
+       },
+       {
+        "path": "M 46 47 L 48 49 L 50 51 L 52 53 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1117450
+         },
+         "strokewidth": 2
+        }
+       }
+      ],
+      "no_fill": "1",
+      "texts": [
+       {
+        "text": "Flexible connector",
+        "external": "bottom",
+        "style": {
+         "fontsize": 14
+        }
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -2695449
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -10654854
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 27.21,
+       "height": 32.88
+      },
+      "libraryview": {
+       "text": "\n"
+      },
+      "online": "inline",
+      "params": {
+       "real": {
+        "value": "{\"version\":1,\"width\":240,\"height\":290,\"length\":0,\"kind\":\"flexible connector\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "canvas anti-vibration collar fan"
+     },
+     "params": {
+      "width": 27.21,
+      "height": 32.88
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ductfitting.silencer",
+      "name": "Silencer",
+      "data": [
+       "-w*0.5",
+       "-h*0.26042",
+       "-w*0.41",
+       "-h*0.5",
+       "w*0.41",
+       "-h*0.5",
+       "w*0.5",
+       "-h*0.26042",
+       "w*0.5",
+       "h*0.26042",
+       "w*0.41",
+       "h*0.5",
+       "-w*0.41",
+       "h*0.5",
+       "-w*0.5",
+       "h*0.26042",
+       "-w*0.37",
+       "-h*0.4625",
+       "w*0.37",
+       "-h*0.4625",
+       "w*0.37",
+       "-h*0.23333",
+       "-w*0.37",
+       "-h*0.23333",
+       "-w*0.37",
+       "h*0.23333",
+       "w*0.37",
+       "h*0.23333",
+       "w*0.37",
+       "h*0.4625",
+       "-w*0.37",
+       "h*0.4625",
+       "-w*0.37",
+       "-h*0.34792",
+       "-w*0.3392",
+       "-h*0.43542",
+       "-w*0.27753",
+       "-h*0.26042",
+       "-w*0.21586",
+       "-h*0.43542",
+       "-w*0.15419",
+       "-h*0.26042",
+       "-w*0.09252",
+       "-h*0.43542",
+       "-w*0.03085",
+       "-h*0.26042",
+       "w*0.03082",
+       "-h*0.43542",
+       "w*0.09249",
+       "-h*0.26042",
+       "w*0.15416",
+       "-h*0.43542",
+       "w*0.21583",
+       "-h*0.26042",
+       "w*0.2775",
+       "-h*0.43542",
+       "w*0.33917",
+       "-h*0.26042",
+       "w*0.37",
+       "-h*0.34792",
+       "-w*0.37",
+       "h*0.34792",
+       "-w*0.3392",
+       "h*0.26042",
+       "-w*0.27753",
+       "h*0.43542",
+       "-w*0.21586",
+       "h*0.26042",
+       "-w*0.15419",
+       "h*0.43542",
+       "-w*0.09252",
+       "h*0.26042",
+       "-w*0.03085",
+       "h*0.43542",
+       "w*0.03082",
+       "h*0.26042",
+       "w*0.09249",
+       "h*0.43542",
+       "w*0.15416",
+       "h*0.26042",
+       "w*0.21583",
+       "h*0.43542",
+       "w*0.2775",
+       "h*0.26042",
+       "w*0.33917",
+       "h*0.43542",
+       "w*0.37",
+       "h*0.34792"
+      ],
+      "draw": [
+       {
+        "path": "M 0 1 L 2 3 L 4 5 L 6 7 L 8 9 L 10 11 L 12 13 L 14 15 Z",
+        "style": {
+         "strokewidth": 2
+        }
+       },
+       {
+        "path": "M 16 17 L 18 19 L 20 21 L 22 23 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1117450
+         },
+         "strokewidth": 1.2
+        }
+       },
+       {
+        "path": "M 24 25 L 26 27 L 28 29 L 30 31 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1117450
+         },
+         "strokewidth": 1.2
+        }
+       },
+       {
+        "path": "M 32 33 L 34 35 L 36 37 L 38 39 L 40 41 L 42 43 L 44 45 L 46 47 L 48 49 L 50 51 L 52 53 L 54 55 L 56 57 L 58 59 M 60 61 L 62 63 L 64 65 L 66 67 L 68 69 L 70 71 L 72 73 L 74 75 L 76 77 L 78 79 L 80 81 L 82 83 L 84 85 L 86 87",
+        "style": {
+         "strokepaint": {
+          "type": 2,
+          "color": -7364430
+         },
+         "strokewidth": 1
+        }
+       }
+      ],
+      "no_fill": "3",
+      "texts": [
+       {
+        "text": "Silencer",
+        "external": "bottom",
+        "style": {
+         "fontsize": 14
+        }
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -2695449
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -10654854
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 113.39,
+       "height": 54.43
+      },
+      "libraryview": {
+       "text": "\n"
+      },
+      "online": "inline",
+      "params": {
+       "real": {
+        "value": "{\"version\":1,\"width\":1000,\"height\":480,\"length\":0,\"kind\":\"silencer\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "attenuator sound noise muffler"
+     },
+     "params": {
+      "width": 113.39,
+      "height": 54.43
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ductfitting.firedamper",
+      "name": "Fire damper",
+      "data": [
+       "-w*0.5",
+       "-h*0.5",
+       "w*0.5",
+       "-h*0.5",
+       "w*0.5",
+       "h*0.5",
+       "-w*0.5",
+       "h*0.5",
+       "-w*0.36667",
+       "h*0.36667",
+       "w*0.36667",
+       "-h*0.36667",
+       "0",
+       "0",
+       "w*0.16667",
+       "h*0.16667",
+       "0",
+       "-w*0.23333",
+       "-h*0.29333",
+       "30",
+       "18",
+       "-a"
+      ],
+      "draw": [
+       {
+        "path": "M 0 1 L 2 3 L 4 5 L 6 7 Z",
+        "style": {
+         "strokewidth": 2
+        }
+       },
+       {
+        "path": "M 8 9 L 10 11",
+        "style": {
+         "strokepaint": {
+          "type": 2,
+          "color": -4179669
+         },
+         "strokewidth": 3
+        }
+       },
+       {
+        "path": "E 12 13 14 15 16",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1
+         },
+         "strokepaint": {
+          "type": 2,
+          "color": -4179669
+         },
+         "strokewidth": 1.5
+        }
+       }
+      ],
+      "no_fill": "1",
+      "texts": [
+       {
+        "text": "Fire damper",
+        "external": "bottom",
+        "style": {
+         "fontsize": 14
+        }
+       },
+       {
+        "location": "17 18 19 20 21",
+        "text": "FD",
+        "style": {
+         "fontsize": 9,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -4179669
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -2695449
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -10654854
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 34.02,
+       "height": 34.02
+      },
+      "libraryview": {
+       "text": "\n"
+      },
+      "online": "inline",
+      "params": {
+       "real": {
+        "value": "{\"version\":1,\"width\":300,\"height\":300,\"length\":0,\"kind\":\"fire damper\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "fd fire stop shutter smoke"
+     },
+     "params": {
+      "width": 34.02,
+      "height": 34.02
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ductfitting.nonreturn",
+      "name": "Non-return damper",
+      "data": [
+       "-w*0.5",
+       "-h*0.5",
+       "w*0.5",
+       "-h*0.5",
+       "w*0.5",
+       "h*0.5",
+       "-w*0.5",
+       "h*0.5",
+       "-w*0.21667",
+       "-h*0.38333",
+       "w*0.16667",
+       "h*0.35",
+       "w*0.13333",
+       "h*0.13333",
+       "0",
+       "-w*0.38333",
+       "h*0.18333",
+       "-w*0.11667",
+       "h*0.18333",
+       "-w*0.21667",
+       "h*0.08333",
+       "-w*0.1",
+       "h*0.18333",
+       "-w*0.21667",
+       "h*0.28333",
+       "w*0.15",
+       "-h*0.15",
+       "w*0.38333",
+       "-h*0.15",
+       "w*0.28333",
+       "-h*0.25",
+       "w*0.4",
+       "-h*0.15",
+       "w*0.28333",
+       "-h*0.05"
+      ],
+      "draw": [
+       {
+        "path": "M 0 1 L 2 3 L 4 5 L 6 7 Z",
+        "style": {
+         "strokewidth": 2
+        }
+       },
+       {
+        "path": "M 8 9 L 10 11",
+        "style": {
+         "strokewidth": 3
+        }
+       },
+       {
+        "path": "E 8 9 12 13 14",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1
+         },
+         "strokewidth": 1.5
+        }
+       },
+       {
+        "path": "M 15 16 L 17 18 M 19 20 L 21 22 L 23 24",
+        "style": {
+         "strokewidth": 1.5
+        }
+       },
+       {
+        "path": "M 25 26 L 27 28 M 29 30 L 31 32 L 33 34",
+        "style": {
+         "strokewidth": 1.5
+        }
+       }
+      ],
+      "no_fill": "1 3 4",
+      "texts": [
+       {
+        "text": "Non-return damper",
+        "external": "bottom",
+        "style": {
+         "fontsize": 14
+        }
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -2695449
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -10654854
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 34.02,
+       "height": 34.02
+      },
+      "libraryview": {
+       "text": "\n"
+      },
+      "online": "inline",
+      "params": {
+       "real": {
+        "value": "{\"version\":1,\"width\":300,\"height\":300,\"length\":0,\"kind\":\"non-return damper\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "backdraft back draught check shutter one-way"
+     },
+     "params": {
+      "width": 34.02,
+      "height": 34.02
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ductfitting.coil",
+      "name": "Heating coil",
+      "data": [
+       "-w*0.5",
+       "-h*0.5",
+       "w*0.5",
+       "-h*0.5",
+       "w*0.5",
+       "h*0.5",
+       "-w*0.5",
+       "h*0.5",
+       "0",
+       "-h*0.42105",
+       "-w*0.28125",
+       "-h*0.34211",
+       "w*0.28125",
+       "-h*0.22816",
+       "-w*0.28125",
+       "-h*0.11421",
+       "w*0.28125",
+       "-h*0.00026",
+       "-w*0.28125",
+       "h*0.11368",
+       "w*0.28125",
+       "h*0.22763",
+       "-w*0.28125",
+       "h*0.34158",
+       "0",
+       "h*0.42105"
+      ],
+      "draw": [
+       {
+        "path": "M 0 1 L 2 3 L 4 5 L 6 7 Z",
+        "style": {
+         "strokewidth": 2
+        }
+       },
+       {
+        "path": "M 8 9 L 10 11 L 12 13 L 14 15 L 16 17 L 18 19 L 20 21 L 22 23 L 24 25",
+        "style": {
+         "strokepaint": {
+          "type": 2,
+          "color": -4179669
+         },
+         "strokewidth": 2
+        }
+       }
+      ],
+      "no_fill": "1",
+      "texts": [
+       {
+        "text": "Heating coil",
+        "external": "bottom",
+        "style": {
+         "fontsize": 14
+        }
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -2695449
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -10654854
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 36.28,
+       "height": 43.09
+      },
+      "libraryview": {
+       "text": "\n"
+      },
+      "online": "inline",
+      "params": {
+       "real": {
+        "value": "{\"version\":1,\"width\":320,\"height\":380,\"length\":0,\"kind\":\"heating coil\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "duct heater battery reheat cooling coil"
+     },
+     "params": {
+      "width": 36.28,
+      "height": 43.09
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ductfitting.accessdoor",
+      "name": "Access door",
+      "data": [
+       "-w*0.5",
+       "-h*0.43103",
+       "w*0.5",
+       "-h*0.43103",
+       "w*0.5",
+       "h*0.43103",
+       "-w*0.5",
+       "h*0.43103",
+       "0",
+       "0",
+       "w*0.53333",
+       "h*0.55172",
+       "w*0.05556",
+       "h*0.08621",
+       "0",
+       "w*0.16667",
+       "-h*0.08621",
+       "w*0.16667",
+       "h*0.08621",
+       "-w*0.42222",
+       "h*0.5",
+       "-w*0.5",
+       "h*0.5",
+       "-w*0.5",
+       "-h*0.5",
+       "-w*0.42222",
+       "-h*0.5",
+       "w*0.42222",
+       "-h*0.5",
+       "w*0.5",
+       "-h*0.5",
+       "w*0.5",
+       "h*0.5",
+       "w*0.42222",
+       "h*0.5"
+      ],
+      "draw": [
+       {
+        "path": "M 0 1 L 2 3 L 4 5 L 6 7 Z",
+        "style": {
+         "strokewidth": 2
+        }
+       },
+       {
+        "path": "R 8 9 10 11 12 13 14",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1
+         },
+         "strokewidth": 1.5
+        }
+       },
+       {
+        "path": "M 15 16 L 17 18",
+        "style": {
+         "strokewidth": 2.5
+        }
+       },
+       {
+        "path": "M 19 20 L 21 22 L 23 24 L 25 26 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1117450
+         },
+         "strokewidth": 2
+        }
+       },
+       {
+        "path": "M 27 28 L 29 30 L 31 32 L 33 34 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1117450
+         },
+         "strokewidth": 2
+        }
+       }
+      ],
+      "no_fill": "2",
+      "texts": [
+       {
+        "text": "Access door",
+        "external": "bottom",
+        "style": {
+         "fontsize": 14
+        }
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -2695449
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -10654854
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 51.02,
+       "height": 32.88
+      },
+      "libraryview": {
+       "text": "\n"
+      },
+      "online": "inline",
+      "params": {
+       "real": {
+        "value": "{\"version\":1,\"width\":450,\"height\":290,\"length\":0,\"kind\":\"access door\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "inspection hatch cleaning panel"
+     },
+     "params": {
+      "width": 51.02,
+      "height": 32.88
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ductfitting.cap",
+      "name": "Cap",
+      "data": [
+       "-w*0.5",
+       "-h*0.43103",
+       "w*0.16667",
+       "-h*0.43103",
+       "w*0.16667",
+       "h*0.43103",
+       "-w*0.5",
+       "h*0.43103",
+       "w*0.11111",
+       "-h*0.5",
+       "w*0.5",
+       "-h*0.5",
+       "w*0.5",
+       "h*0.5",
+       "w*0.11111",
+       "h*0.5"
+      ],
+      "draw": [
+       {
+        "path": "M 0 1 L 2 3 L 4 5 L 6 7 Z",
+        "style": {
+         "strokewidth": 2
+        }
+       },
+       {
+        "path": "M 8 9 L 10 11 L 12 13 L 14 15 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -7364430
+         },
+         "strokewidth": 2
+        }
+       }
+      ],
+      "texts": [
+       {
+        "text": "Cap",
+        "external": "bottom",
+        "style": {
+         "fontsize": 14
+        }
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -2695449
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -10654854
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 10.2,
+       "height": 32.88
+      },
+      "libraryview": {
+       "text": "\n"
+      },
+      "online": "inline",
+      "params": {
+       "real": {
+        "value": "{\"version\":1,\"width\":90,\"height\":290,\"length\":0,\"kind\":\"cap\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "end blank blanking plate stop"
+     },
+     "params": {
+      "width": 10.2,
+      "height": 32.88
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ductfitting.grille",
+      "name": "Grille",
+      "data": [
+       "-w*0.5",
+       "-h*0.32895",
+       "w*0.13636",
+       "-h*0.44737",
+       "w*0.13636",
+       "h*0.44737",
+       "-w*0.5",
+       "h*0.32895",
+       "w*0.13636",
+       "-h*0.5",
+       "w*0.5",
+       "-h*0.5",
+       "w*0.5",
+       "h*0.5",
+       "w*0.13636",
+       "h*0.5",
+       "w*0.15455",
+       "-h*0.34211",
+       "w*0.48182",
+       "-h*0.40789",
+       "w*0.15455",
+       "-h*0.23684",
+       "w*0.48182",
+       "-h*0.30263",
+       "w*0.15455",
+       "-h*0.13158",
+       "w*0.48182",
+       "-h*0.19737",
+       "w*0.15455",
+       "-h*0.02632",
+       "w*0.48182",
+       "-h*0.09211",
+       "w*0.15455",
+       "h*0.07895",
+       "w*0.48182",
+       "h*0.01316",
+       "w*0.15455",
+       "h*0.18421",
+       "w*0.48182",
+       "h*0.11842",
+       "w*0.15455",
+       "h*0.28947",
+       "w*0.48182",
+       "h*0.22368",
+       "w*0.15455",
+       "h*0.39474",
+       "w*0.48182",
+       "h*0.32895"
+      ],
+      "draw": [
+       {
+        "path": "M 0 1 L 2 3 L 4 5 L 6 7 Z",
+        "style": {
+         "strokewidth": 1.5
+        }
+       },
+       {
+        "path": "M 8 9 L 10 11 L 12 13 L 14 15 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1
+         },
+         "strokewidth": 1.5
+        }
+       },
+       {
+        "path": "M 16 17 L 18 19 M 20 21 L 22 23 M 24 25 L 26 27 M 28 29 L 30 31 M 32 33 L 34 35 M 36 37 L 38 39 M 40 41 L 42 43 M 44 45 L 46 47",
+        "style": {
+         "strokewidth": 1.2
+        }
+       }
+      ],
+      "no_fill": "2",
+      "texts": [
+       {
+        "text": "Grille",
+        "external": "bottom",
+        "style": {
+         "fontsize": 14
+        }
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -2695449
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -10654854
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 12.47,
+       "height": 43.09
+      },
+      "libraryview": {
+       "text": "\n"
+      },
+      "online": "inline",
+      "params": {
+       "real": {
+        "value": "{\"version\":1,\"width\":110,\"height\":380,\"length\":0,\"kind\":\"grille\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "register vent air return supply"
+     },
+     "params": {
+      "width": 12.47,
+      "height": 43.09
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ductfitting.diffuser",
+      "name": "Diffuser",
+      "data": [
+       "-w*0.5",
+       "-h*0.5",
+       "w*0.5",
+       "-h*0.5",
+       "w*0.5",
+       "h*0.5",
+       "-w*0.5",
+       "h*0.5",
+       "-w*0.35833",
+       "-h*0.35833",
+       "w*0.35833",
+       "-h*0.35833",
+       "w*0.35833",
+       "h*0.35833",
+       "-w*0.35833",
+       "h*0.35833",
+       "-w*0.225",
+       "-h*0.225",
+       "w*0.225",
+       "-h*0.225",
+       "w*0.225",
+       "h*0.225",
+       "-w*0.225",
+       "h*0.225",
+       "-w*0.09167",
+       "-h*0.09167",
+       "w*0.09167",
+       "-h*0.09167",
+       "-w*0.09167",
+       "h*0.09167",
+       "w*0.09167",
+       "h*0.09167"
+      ],
+      "draw": [
+       {
+        "path": "M 0 1 L 2 3 L 4 5 L 6 7 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1
+         },
+         "strokewidth": 2
+        }
+       },
+       {
+        "path": "M 8 9 L 10 11 L 12 13 L 14 15 Z",
+        "style": {
+         "strokewidth": 1.3
+        }
+       },
+       {
+        "path": "M 16 17 L 18 19 L 20 21 L 22 23 Z",
+        "style": {
+         "strokewidth": 1.3
+        }
+       },
+       {
+        "path": "M 0 1 L 24 25 M 2 3 L 26 27 M 6 7 L 28 29 M 4 5 L 30 31",
+        "style": {
+         "strokewidth": 1.3
+        }
+       },
+       {
+        "path": "M 24 25 L 26 27 L 30 31 L 28 29 Z",
+        "style": {
+         "strokewidth": 1.3
+        }
+       }
+      ],
+      "no_fill": "3",
+      "texts": [
+       {
+        "text": "Diffuser",
+        "external": "bottom",
+        "style": {
+         "fontsize": 14
+        }
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -2695449
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -10654854
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 68.03,
+       "height": 68.03
+      },
+      "libraryview": {
+       "text": "\n"
+      },
+      "online": "inline",
+      "params": {
+       "real": {
+        "value": "{\"version\":1,\"width\":600,\"height\":600,\"length\":0,\"kind\":\"diffuser\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "ceiling air terminal square supply four-way"
+     },
+     "params": {
+      "width": 68.03,
+      "height": 68.03
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ductfitting.louvre",
+      "name": "Louvre",
+      "data": [
+       "-w*0.5",
+       "(-h*0.29762)*(1-2*mirror)",
+       "-w*0.23684",
+       "(-h*0.29762)*(1-2*mirror)",
+       "-w*0.23684",
+       "(h*0.29762)*(1-2*mirror)",
+       "-w*0.5",
+       "(h*0.29762)*(1-2*mirror)",
+       "-w*0.23684",
+       "(-h*0.5)*(1-2*mirror)",
+       "w*0.39474",
+       "(-h*0.5)*(1-2*mirror)",
+       "w*0.39474",
+       "(h*0.5)*(1-2*mirror)",
+       "-w*0.23684",
+       "(h*0.5)*(1-2*mirror)",
+       "-w*0.18421",
+       "(-h*0.42857)*(1-2*mirror)",
+       "w*0.47895",
+       "(-h*0.30952)*(1-2*mirror)",
+       "-w*0.18421",
+       "(-h*0.28095)*(1-2*mirror)",
+       "w*0.47895",
+       "(-h*0.1619)*(1-2*mirror)",
+       "-w*0.18421",
+       "(-h*0.13333)*(1-2*mirror)",
+       "w*0.47895",
+       "(-h*0.01429)*(1-2*mirror)",
+       "-w*0.18421",
+       "(h*0.01429)*(1-2*mirror)",
+       "w*0.47895",
+       "(h*0.13333)*(1-2*mirror)",
+       "-w*0.18421",
+       "(h*0.1619)*(1-2*mirror)",
+       "w*0.47895",
+       "(h*0.28095)*(1-2*mirror)",
+       "-w*0.18421",
+       "(h*0.30952)*(1-2*mirror)",
+       "w*0.47895",
+       "(h*0.42857)*(1-2*mirror)"
+      ],
+      "draw": [
+       {
+        "path": "M 0 1 L 2 3 L 4 5 L 6 7 Z",
+        "style": {
+         "strokewidth": 2
+        }
+       },
+       {
+        "path": "M 8 9 L 10 11 L 12 13 L 14 15 Z",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -1
+         },
+         "strokewidth": 2
+        }
+       },
+       {
+        "path": "M 16 17 L 18 19 M 20 21 L 22 23 M 24 25 L 26 27 M 28 29 L 30 31 M 32 33 L 34 35 M 36 37 L 38 39",
+        "style": {
+         "strokewidth": 2.2
+        }
+       }
+      ],
+      "no_fill": "2",
+      "texts": [
+       {
+        "text": "Louvre",
+        "external": "bottom",
+        "style": {
+         "fontsize": 14
+        }
+       }
+      ],
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -2695449
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -10654854
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 21.54,
+       "height": 47.62
+      },
+      "libraryview": {
+       "text": "\n"
+      },
+      "online": "inline",
+      "params": {
+       "mirror": {
+        "value": 0,
+        "display": "Other side",
+        "order": 1,
+        "editor": {
+         "type": 1,
+         "min": 0,
+         "max": 1
+        }
+       },
+       "real": {
+        "value": "{\"version\":1,\"width\":190,\"height\":420,\"length\":0,\"kind\":\"louvre\",\"label\":\"\",\"number\":\"\",\"material\":\"\",\"measured\":{\"width\":[\"\",\"\",\"\"],\"height\":[\"\",\"\",\"\"],\"diagonal\":[\"\",\"\"]},\"drawing\":\"\",\"scale\":{\"units\":\"mm\",\"ratio\":50,\"mmperpoint\":0,\"estimated\":false}}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "louver weather outside air intake exhaust wall"
+     },
+     "params": {
+      "width": 21.54,
+      "height": 47.62
+     }
+    }
+   ]
+  }
+ ]
+}

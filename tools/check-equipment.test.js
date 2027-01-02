@@ -194,3 +194,90 @@ test('shape pack 2: a panel part has its real size in both values, no connection
     assert.equal(width('rail').height, 35);
     assert.deepEqual(['breaker', 'rcd', 'breaker3', 'fuses'].map((id) => width(id).width / MODULE), [1, 2, 3, 3]);
 });
+
+/*
+ * Shape pack 3. Boards store these ids, kinds and component types, and the lists count by them: nothing here may
+ * ever be changed or taken away.
+ */
+const FITTINGS = {
+    'lekh.ductfitting': {
+        elbow: 'elbow', elbow45: '45° elbow', tee: 'tee', ybranch: 'Y branch', cross: 'cross', reducer: 'reducer',
+        squareround: 'square to round', flexible: 'flexible duct', connector: 'flexible connector', silencer: 'silencer',
+        firedamper: 'fire damper', nonreturn: 'non-return damper', coil: 'heating coil', accessdoor: 'access door', cap: 'cap',
+        grille: 'grille', diffuser: 'diffuser', louvre: 'louvre',
+    },
+    'lekh.pipefitting': {
+        elbow: 'elbow', elbow45: '45° elbow', tee: 'tee', ybranch: 'Y branch', cross: 'cross', reducer: 'reducer',
+        coupling: 'coupling', union: 'union', flange: 'flange joint', cap: 'cap', gatevalve: 'gate valve',
+        globevalve: 'globe valve', ballvalve: 'ball valve', butterflyvalve: 'butterfly valve', checkvalve: 'check valve',
+        reliefvalve: 'relief valve', reducingvalve: 'pressure reducing valve', strainer: 'strainer', pump: 'pump',
+        meter: 'meter', gauge: 'pressure gauge', trap: 'trap', floordrain: 'floor drain', cleanout: 'cleanout', tap: 'tap',
+    },
+};
+/* Kind, width and height in mm, and `pack` for those that grow along a line. */
+const PLANTS = {
+    tree: ['tree', 5000, 5000], treesmall: ['small tree', 2500, 2500], conifer: ['conifer', 3500, 3500], palm: ['palm', 4000, 4000],
+    treeremove: ['tree to remove', 5000, 5000], shrub: ['shrub', 1200, 1200], shrubevergreen: ['evergreen shrub', 1200, 1200],
+    hedge: ['hedge', 3000, 600, 'pack'], grass: ['ornamental grass', 800, 800], flowers: ['flowers', 600, 600],
+    succulent: ['succulent', 500, 500], groundcover: ['ground cover', 1500, 1500], climber: ['climber', 1800, 300, 'pack'],
+    potted: ['potted plant', 500, 500], planter: ['planter box', 1200, 400, 'pack'], flowerbed: ['flower bed', 3000, 1000, 'pack'],
+    vegetables: ['vegetable bed', 2400, 1200, 'pack'],
+};
+/* Component type, letter in IEC, letter in ANSI. */
+const PLAN = {
+    socket: ['socket', 'X', 'REC'], socketdouble: ['socket-double', 'X', 'REC'], socketrcd: ['socket-residual-current', 'X', 'REC'],
+    socketoutdoor: ['socket-outdoor', 'X', 'REC'], data: ['data-outlet', 'X', 'J'], tv: ['tv-outlet', 'X', 'J'],
+    light: ['light', 'E', 'LT'], lightwall: ['light-wall', 'E', 'LT'], lightrecessed: ['light-recessed', 'E', 'LT'],
+    lighttube: ['light-tube', 'E', 'LT'], lightemergency: ['light-emergency', 'E', 'LT'], switch: ['switch', 'S', 'SW'],
+    switchtwopole: ['switch-two-pole', 'S', 'SW'], switchtwoway: ['switch-two-way', 'S', 'SW'],
+    switchintermediate: ['switch-intermediate', 'S', 'SW'], dimmer: ['dimmer', 'S', 'SW'], switchpull: ['switch-pull-cord', 'S', 'SW'],
+};
+const pack3 = (lib) => filesOf(PACKS[2]).flatMap((f) => JSON.parse(f.text).library).filter((l) => l.id === lib)
+    .flatMap((l) => l.objects).map((o) => ({ ...o, short: o.template.id.slice(lib.length + 1) }));
+
+test('shape pack 3: every fitting has its kind, its real size, and goes in a line; its first text is its kind', () => {
+    for (const [lib, want] of Object.entries(FITTINGS)) {
+        const has = pack3(lib).map(({ template: t, short }) => {
+            const real = JSON.parse(t.params.real.value);
+            assert.equal(t.online, 'inline', t.id);
+            assert.ok(real.width > 0 && real.height > 0, t.id);
+            // The line writes the kind beside the fitting, and hides the same text of the shape.
+            assert.equal(t.texts[0].text, real.kind.charAt(0).toUpperCase() + real.kind.slice(1), t.id);
+            assert.equal(t.texts[0].external, 'bottom', t.id);
+            return [short, real.kind];
+        });
+        assert.deepEqual(Object.fromEntries(has), want);
+    }
+});
+
+test('shape pack 3: a fitting that has an upper side or one branch can be mirrored', () => {
+    const has = Object.keys(FITTINGS).flatMap(pack3).filter((o) => o.template.params.mirror);
+    assert.deepEqual([...new Set(has.map((o) => JSON.parse(o.template.params.real.value).kind))], ['elbow', '45° elbow', 'tee', 'Y branch', 'louvre',
+        'gate valve', 'globe valve', 'ball valve', 'relief valve', 'pressure reducing valve', 'strainer', 'pressure gauge', 'trap', 'floor drain', 'tap']);
+    for (const { template: t } of has) { assert.equal(t.params.mirror.value, 0, t.id); }
+});
+
+test('shape pack 3: every plant has its kind and its real size', () => {
+    const has = pack3('lekh.plant').map(({ template: t, short }) => {
+        const real = JSON.parse(t.params.real.value);
+        return [short, [real.kind, real.width, real.height, ...(t.online ? [t.online] : [])]];
+    });
+    assert.deepEqual(Object.fromEntries(has), PLANTS);
+});
+
+test('shape pack 3: plan symbols have the same types in IEC and ANSI, no connections and no real size', () => {
+    ['lekh.planiec', 'lekh.planansi'].forEach((lib, i) => {
+        const has = pack3(lib).map(({ template: t, short }) => {
+            const value = JSON.parse(t.params.equipment.value);
+            assert.equal(value.picture, 'plan', t.id);
+            assert.equal(value.name, t.name, t.id);
+            assert.deepEqual(value.ports, {}, t.id);
+            assert.equal(t.ports, undefined, t.id);
+            assert.equal(t.params.real, undefined, t.id);
+            assert.equal(t.online, undefined, t.id);
+            return [short, [value.type, value.letter]];
+        });
+        assert.deepEqual(Object.fromEntries(has), Object.fromEntries(Object.entries(PLAN).map(([k, v]) => [k, [v[0], v[1 + i]]])));
+    });
+    assert.equal(filesOf(PACKS[2]).flatMap((f) => JSON.parse(f.text).library[0].objects).length, 94);
+});

@@ -17,7 +17,7 @@ const path = require('path');
 const { Drawing, INK, POINTS_PER_MM, paint, round } = require('./shape-packs/drawing');
 
 const REPO_ROOT = path.resolve(__dirname, '..');
-const PACKS = [require('./shape-packs/pack-1'), require('./shape-packs/pack-2')];
+const PACKS = [require('./shape-packs/pack-1'), require('./shape-packs/pack-2'), require('./shape-packs/pack-3')];
 const GROUP = 'Trades';
 
 /* The hidden value `real` (spec 02 §4): the size of the thing, in millimetres. */
