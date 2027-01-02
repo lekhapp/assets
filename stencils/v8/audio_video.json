@@ -1,0 +1,1611 @@
+{
+ "library": [
+  {
+   "name": "Audio and video",
+   "id": "lekh.av",
+   "category": "Audio and video",
+   "group": "Trades",
+   "objects": [
+    {
+     "template": {
+      "id": "lekh.av.screen",
+      "name": "Screen",
+      "data": [
+       "0",
+       "0",
+       "w",
+       "max(h,min(34,w*0.85))",
+       "7",
+       "0",
+       "-w*0.5+min(64,w*0.5)-11",
+       "-8",
+       "-w*0.5+min(64,w*0.5)+11",
+       "-8",
+       "-w*0.5+min(64,w*0.5)+11",
+       "5",
+       "-w*0.5+min(64,w*0.5)-11",
+       "5",
+       "-w*0.5+min(64,w*0.5)",
+       "5",
+       "-w*0.5+min(64,w*0.5)",
+       "9",
+       "-w*0.5+min(64,w*0.5)-5",
+       "9",
+       "-w*0.5+min(64,w*0.5)+5",
+       "9",
+       "w*0.15",
+       "0",
+       "w*0.6",
+       "h*0.20833",
+       "w*0.15",
+       "h*0.1875",
+       "h*0.16667",
+       "w*0.15",
+       "-h*0.1875",
+       "h*0.14583",
+       "-w*0.5",
+       "-h*0.25",
+       "-w*0.5+28",
+       "-h*0.25",
+       "34",
+       "14",
+       "-w*0.5",
+       "h*0.25",
+       "-w*0.5+28",
+       "h*0.25",
+       "0",
+       "h*0.5",
+       "0",
+       "h*0.5-15"
+      ],
+      "draw": [
+       "R 0 1 2 3 4 4 5",
+       {
+        "path": "M 6 7 L 8 9 L 10 11 L 12 13 Z",
+        "style": {
+         "strokewidth": 1.8
+        }
+       },
+       {
+        "path": "M 14 15 L 16 17 M 18 19 L 20 21",
+        "style": {
+         "strokewidth": 1.8
+        }
+       }
+      ],
+      "no_fill": "1 2",
+      "texts": [
+       {
+        "location": "22 23 24 25 5",
+        "text": "Screen",
+        "style": {
+         "fontsize": 14,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "26 27 24 28 5",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "29 30 24 31 5",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "34 35 36 37 5",
+        "text": "HDMI 1",
+        "style": {
+         "fontsize": 10,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "40 41 36 37 5",
+        "text": "HDMI 2",
+        "style": {
+         "fontsize": 10,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "44 45 36 37 5",
+        "text": "LAN",
+        "style": {
+         "fontsize": 10,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "hdmi1",
+        "x": 32,
+        "y": 33,
+        "dir": "left"
+       },
+       {
+        "id": "hdmi2",
+        "x": 38,
+        "y": 39,
+        "dir": "left"
+       },
+       {
+        "id": "lan",
+        "x": 42,
+        "y": 43,
+        "dir": "down"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -12040116
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 240,
+       "height": 96
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"screen\",\"letter\":\"\",\"number\":\"\",\"name\":\"Screen\",\"properties\":{},\"ports\":{\"hdmi1\":{\"name\":\"HDMI 1\",\"kind\":\"input\",\"side\":\"left\"},\"hdmi2\":{\"name\":\"HDMI 2\",\"kind\":\"input\",\"side\":\"left\"},\"lan\":{\"name\":\"LAN\",\"kind\":\"network\",\"side\":\"bottom\"}},\"picture\":\"box\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "display monitor tv television"
+     },
+     "params": {
+      "width": 240,
+      "height": 96
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.av.projector",
+      "name": "Projector",
+      "data": [
+       "0",
+       "0",
+       "w",
+       "max(h,min(34,w*0.85))",
+       "7",
+       "0",
+       "-w*0.5+min(64,w*0.5)-11",
+       "-5",
+       "-w*0.5+min(64,w*0.5)+11",
+       "-5",
+       "-w*0.5+min(64,w*0.5)+11",
+       "5",
+       "-w*0.5+min(64,w*0.5)-11",
+       "5",
+       "-w*0.5+min(64,w*0.5)+5",
+       "0",
+       "5.2",
+       "-w*0.5+min(64,w*0.5)-7",
+       "0",
+       "-w*0.5+min(64,w*0.5)-2",
+       "0",
+       "-w*0.5+min(64,w*0.5)-7",
+       "5",
+       "-w*0.5+min(64,w*0.5)-7",
+       "8",
+       "-w*0.5+min(64,w*0.5)+7",
+       "5",
+       "-w*0.5+min(64,w*0.5)+7",
+       "8",
+       "w*0.15",
+       "0",
+       "w*0.6",
+       "h*0.20833",
+       "w*0.15",
+       "h*0.1875",
+       "h*0.16667",
+       "w*0.15",
+       "-h*0.1875",
+       "h*0.14583",
+       "-w*0.5",
+       "-h*0.25",
+       "-w*0.5+28",
+       "-h*0.25",
+       "34",
+       "14",
+       "-w*0.5",
+       "h*0.25",
+       "-w*0.5+28",
+       "h*0.25",
+       "0",
+       "h*0.5",
+       "0",
+       "h*0.5-15"
+      ],
+      "draw": [
+       "R 0 1 2 3 4 4 5",
+       {
+        "path": "M 6 7 L 8 9 L 10 11 L 12 13 Z",
+        "style": {
+         "strokewidth": 1.8
+        }
+       },
+       {
+        "path": "E 14 15 16 16 5",
+        "style": {
+         "strokewidth": 1.8
+        }
+       },
+       {
+        "path": "M 17 18 L 19 20 M 21 22 L 23 24 M 25 26 L 27 28",
+        "style": {
+         "strokewidth": 1.8
+        }
+       }
+      ],
+      "no_fill": "1 2 3",
+      "texts": [
+       {
+        "location": "29 30 31 32 5",
+        "text": "Projector",
+        "style": {
+         "fontsize": 14,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "33 34 31 35 5",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "36 37 31 38 5",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "41 42 43 44 5",
+        "text": "HDMI 1",
+        "style": {
+         "fontsize": 10,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "47 48 43 44 5",
+        "text": "HDMI 2",
+        "style": {
+         "fontsize": 10,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "51 52 43 44 5",
+        "text": "LAN",
+        "style": {
+         "fontsize": 10,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "hdmi1",
+        "x": 39,
+        "y": 40,
+        "dir": "left"
+       },
+       {
+        "id": "hdmi2",
+        "x": 45,
+        "y": 46,
+        "dir": "left"
+       },
+       {
+        "id": "lan",
+        "x": 49,
+        "y": 50,
+        "dir": "down"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -12040116
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 240,
+       "height": 96
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"projector\",\"letter\":\"\",\"number\":\"\",\"name\":\"Projector\",\"properties\":{},\"ports\":{\"hdmi1\":{\"name\":\"HDMI 1\",\"kind\":\"input\",\"side\":\"left\"},\"hdmi2\":{\"name\":\"HDMI 2\",\"kind\":\"input\",\"side\":\"left\"},\"lan\":{\"name\":\"LAN\",\"kind\":\"network\",\"side\":\"bottom\"}},\"picture\":\"box\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "beamer display"
+     },
+     "params": {
+      "width": 240,
+      "height": 96
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.av.speaker",
+      "name": "Loudspeaker",
+      "data": [
+       "0",
+       "0",
+       "w",
+       "max(h,min(34,w*0.85))",
+       "7",
+       "0",
+       "-w*0.5+min(28,w*0.5)-7",
+       "-11",
+       "-w*0.5+min(28,w*0.5)+7",
+       "-11",
+       "-w*0.5+min(28,w*0.5)+7",
+       "11",
+       "-w*0.5+min(28,w*0.5)-7",
+       "11",
+       "-w*0.5+min(28,w*0.5)",
+       "4",
+       "8",
+       "-w*0.5+min(28,w*0.5)",
+       "-6",
+       "3.2",
+       "w*0.09375",
+       "0",
+       "w*0.6875",
+       "h*0.3125",
+       "w*0.09375",
+       "h*0.28125",
+       "h*0.25",
+       "w*0.09375",
+       "-h*0.28125",
+       "h*0.21875",
+       "-w*0.5",
+       "0"
+      ],
+      "draw": [
+       "R 0 1 2 3 4 4 5",
+       {
+        "path": "M 6 7 L 8 9 L 10 11 L 12 13 Z",
+        "style": {
+         "strokewidth": 1.8
+        }
+       },
+       {
+        "path": "E 14 15 16 16 5",
+        "style": {
+         "strokewidth": 1.8
+        }
+       },
+       {
+        "path": "E 17 18 19 19 5",
+        "style": {
+         "strokewidth": 1.8
+        }
+       }
+      ],
+      "no_fill": "1 2 3",
+      "texts": [
+       {
+        "location": "20 21 22 23 5",
+        "text": "Loudspeaker",
+        "style": {
+         "fontsize": 14,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "24 25 22 26 5",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "27 28 22 29 5",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "cable",
+        "x": 30,
+        "y": 31,
+        "dir": "left"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -12040116
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 192,
+       "height": 64
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"loudspeaker\",\"letter\":\"\",\"number\":\"\",\"name\":\"Loudspeaker\",\"properties\":{},\"ports\":{\"cable\":{\"name\":\"Cable\",\"kind\":\"input\",\"side\":\"left\"}},\"picture\":\"box\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "speaker sound ceiling"
+     },
+     "params": {
+      "width": 192,
+      "height": 64
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.av.microphone",
+      "name": "Microphone",
+      "data": [
+       "0",
+       "0",
+       "w",
+       "max(h,min(34,w*0.85))",
+       "7",
+       "0",
+       "-w*0.5+min(28,w*0.5)-3",
+       "-11",
+       "-w*0.5+min(28,w*0.5)+3",
+       "-11",
+       "-w*0.5+min(28,w*0.5)+3",
+       "0",
+       "-w*0.5+min(28,w*0.5)-3",
+       "0",
+       "-w*0.5+min(28,w*0.5)-7",
+       "-3",
+       "-w*0.5+min(28,w*0.5)-7",
+       "1",
+       "-w*0.5+min(28,w*0.5)-4",
+       "5",
+       "-w*0.5+min(28,w*0.5)+4",
+       "5",
+       "-w*0.5+min(28,w*0.5)+7",
+       "1",
+       "-w*0.5+min(28,w*0.5)+7",
+       "-3",
+       "-w*0.5+min(28,w*0.5)",
+       "5",
+       "-w*0.5+min(28,w*0.5)",
+       "10",
+       "-w*0.5+min(28,w*0.5)-4",
+       "10",
+       "-w*0.5+min(28,w*0.5)+4",
+       "10",
+       "w*0.09375",
+       "0",
+       "w*0.6875",
+       "h*0.3125",
+       "w*0.09375",
+       "h*0.28125",
+       "h*0.25",
+       "w*0.09375",
+       "-h*0.28125",
+       "h*0.21875",
+       "w*0.5",
+       "0"
+      ],
+      "draw": [
+       "R 0 1 2 3 4 4 5",
+       {
+        "path": "M 6 7 L 8 9 L 10 11 L 12 13 Z",
+        "style": {
+         "strokewidth": 1.8
+        }
+       },
+       {
+        "path": "M 14 15 L 16 17 L 18 19 L 20 21 L 22 23 L 24 25 M 26 27 L 28 29 M 30 31 L 32 33",
+        "style": {
+         "strokewidth": 1.8
+        }
+       }
+      ],
+      "no_fill": "1 2",
+      "texts": [
+       {
+        "location": "34 35 36 37 5",
+        "text": "Microphone",
+        "style": {
+         "fontsize": 14,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "38 39 36 40 5",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "41 42 36 43 5",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "cable",
+        "x": 44,
+        "y": 45,
+        "dir": "right"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -12040116
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 192,
+       "height": 64
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"microphone\",\"letter\":\"\",\"number\":\"\",\"name\":\"Microphone\",\"properties\":{},\"ports\":{\"cable\":{\"name\":\"Cable\",\"kind\":\"output\",\"side\":\"right\"}},\"picture\":\"box\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "mic sound"
+     },
+     "params": {
+      "width": 192,
+      "height": 64
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.av.amplifier",
+      "name": "Amplifier",
+      "data": [
+       "0",
+       "0",
+       "w",
+       "max(h,min(34,w*0.85))",
+       "7",
+       "0",
+       "-w*0.5+min(64,w*0.5)-11",
+       "-7",
+       "-w*0.5+min(64,w*0.5)+11",
+       "-7",
+       "-w*0.5+min(64,w*0.5)+11",
+       "7",
+       "-w*0.5+min(64,w*0.5)-11",
+       "7",
+       "-w*0.5+min(64,w*0.5)+6",
+       "0",
+       "5.2",
+       "-w*0.5+min(64,w*0.5)-8",
+       "2",
+       "-w*0.5+min(64,w*0.5)-8",
+       "-2",
+       "-w*0.5+min(64,w*0.5)-5",
+       "2",
+       "-w*0.5+min(64,w*0.5)-5",
+       "-4",
+       "-w*0.5+min(64,w*0.5)-2",
+       "2",
+       "-w*0.5+min(64,w*0.5)-2",
+       "-1",
+       "w*0.0625",
+       "0",
+       "w*0.54167",
+       "h*0.20833",
+       "w*0.0625",
+       "h*0.1875",
+       "h*0.16667",
+       "w*0.0625",
+       "-h*0.1875",
+       "h*0.14583",
+       "-w*0.5",
+       "-h*0.25",
+       "-w*0.5+28",
+       "-h*0.25",
+       "34",
+       "14",
+       "-w*0.5",
+       "h*0.25",
+       "-w*0.5+28",
+       "h*0.25",
+       "w*0.5",
+       "-h*0.25",
+       "w*0.5-28",
+       "-h*0.25",
+       "w*0.5",
+       "h*0.25",
+       "w*0.5-28",
+       "h*0.25"
+      ],
+      "draw": [
+       "R 0 1 2 3 4 4 5",
+       {
+        "path": "M 6 7 L 8 9 L 10 11 L 12 13 Z",
+        "style": {
+         "strokewidth": 1.8
+        }
+       },
+       {
+        "path": "E 14 15 16 16 5",
+        "style": {
+         "strokewidth": 1.8
+        }
+       },
+       {
+        "path": "M 17 18 L 19 20 M 21 22 L 23 24 M 25 26 L 27 28",
+        "style": {
+         "strokewidth": 1.8
+        }
+       }
+      ],
+      "no_fill": "1 2 3",
+      "texts": [
+       {
+        "location": "29 30 31 32 5",
+        "text": "Amplifier",
+        "style": {
+         "fontsize": 14,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "33 34 31 35 5",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "36 37 31 38 5",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "41 42 43 44 5",
+        "text": "IN 1",
+        "style": {
+         "fontsize": 10,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "47 48 43 44 5",
+        "text": "IN 2",
+        "style": {
+         "fontsize": 10,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "51 52 43 44 5",
+        "text": "OUT 1",
+        "style": {
+         "fontsize": 10,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 3,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "55 56 43 44 5",
+        "text": "OUT 2",
+        "style": {
+         "fontsize": 10,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 3,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "in1",
+        "x": 39,
+        "y": 40,
+        "dir": "left"
+       },
+       {
+        "id": "in2",
+        "x": 45,
+        "y": 46,
+        "dir": "left"
+       },
+       {
+        "id": "out1",
+        "x": 49,
+        "y": 50,
+        "dir": "right"
+       },
+       {
+        "id": "out2",
+        "x": 53,
+        "y": 54,
+        "dir": "right"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -12040116
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 288,
+       "height": 96
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"amplifier\",\"letter\":\"\",\"number\":\"\",\"name\":\"Amplifier\",\"properties\":{},\"ports\":{\"in1\":{\"name\":\"IN 1\",\"kind\":\"input\",\"side\":\"left\"},\"in2\":{\"name\":\"IN 2\",\"kind\":\"input\",\"side\":\"left\"},\"out1\":{\"name\":\"OUT 1\",\"kind\":\"output\",\"side\":\"right\"},\"out2\":{\"name\":\"OUT 2\",\"kind\":\"output\",\"side\":\"right\"}},\"picture\":\"box\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "amp sound power"
+     },
+     "params": {
+      "width": 288,
+      "height": 96
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.av.player",
+      "name": "Media player",
+      "data": [
+       "0",
+       "0",
+       "w",
+       "max(h,min(34,w*0.85))",
+       "7",
+       "0",
+       "-w*0.5+min(28,w*0.5)-11",
+       "-8",
+       "-w*0.5+min(28,w*0.5)+11",
+       "-8",
+       "-w*0.5+min(28,w*0.5)+11",
+       "8",
+       "-w*0.5+min(28,w*0.5)-11",
+       "8",
+       "-w*0.5+min(28,w*0.5)-3",
+       "-4",
+       "-w*0.5+min(28,w*0.5)+5",
+       "0",
+       "-w*0.5+min(28,w*0.5)-3",
+       "4",
+       "w*0.6",
+       "h*0.20833",
+       "0",
+       "h*0.1875",
+       "h*0.16667",
+       "0",
+       "-h*0.1875",
+       "h*0.14583",
+       "w*0.5",
+       "0",
+       "w*0.5-28",
+       "0",
+       "34",
+       "14",
+       "0",
+       "h*0.5",
+       "0",
+       "h*0.5-15"
+      ],
+      "draw": [
+       "R 0 1 2 3 4 4 5",
+       {
+        "path": "M 6 7 L 8 9 L 10 11 L 12 13 Z",
+        "style": {
+         "strokewidth": 1.8
+        }
+       },
+       {
+        "path": "M 14 15 L 16 17 L 18 19 Z",
+        "style": {
+         "strokewidth": 1.8
+        }
+       }
+      ],
+      "no_fill": "1 2",
+      "texts": [
+       {
+        "location": "0 1 20 21 5",
+        "text": "Media player",
+        "style": {
+         "fontsize": 14,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "22 23 20 24 5",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "25 26 20 27 5",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "30 31 32 33 5",
+        "text": "HDMI",
+        "style": {
+         "fontsize": 10,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 3,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "36 37 32 33 5",
+        "text": "LAN",
+        "style": {
+         "fontsize": 10,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "hdmi",
+        "x": 28,
+        "y": 29,
+        "dir": "right"
+       },
+       {
+        "id": "lan",
+        "x": 34,
+        "y": 35,
+        "dir": "down"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -12040116
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 240,
+       "height": 96
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"media-player\",\"letter\":\"\",\"number\":\"\",\"name\":\"Media player\",\"properties\":{},\"ports\":{\"hdmi\":{\"name\":\"HDMI\",\"kind\":\"output\",\"side\":\"right\"},\"lan\":{\"name\":\"LAN\",\"kind\":\"network\",\"side\":\"bottom\"}},\"picture\":\"box\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "signage source streaming"
+     },
+     "params": {
+      "width": 240,
+      "height": 96
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.av.switcher",
+      "name": "Video switcher",
+      "data": [
+       "0",
+       "0",
+       "w",
+       "max(h,min(34,w*0.85))",
+       "7",
+       "0",
+       "-w*0.5+min(64,w*0.5)-11",
+       "-7",
+       "-w*0.5+min(64,w*0.5)-5",
+       "-7",
+       "-w*0.5+min(64,w*0.5)+3",
+       "0",
+       "-w*0.5+min(64,w*0.5)+11",
+       "0",
+       "-w*0.5+min(64,w*0.5)-11",
+       "0",
+       "-w*0.5+min(64,w*0.5)-7",
+       "0",
+       "-w*0.5+min(64,w*0.5)-11",
+       "7",
+       "-w*0.5+min(64,w*0.5)-7",
+       "7",
+       "-w*0.5+min(64,w*0.5)+7",
+       "-4",
+       "-w*0.5+min(64,w*0.5)+7",
+       "4",
+       "w*0.0625",
+       "0",
+       "w*0.54167",
+       "h*0.10417",
+       "w*0.0625",
+       "h*0.09375",
+       "h*0.08333",
+       "w*0.0625",
+       "-h*0.09375",
+       "h*0.07292",
+       "-w*0.5",
+       "-h*0.375",
+       "-w*0.5+28",
+       "-h*0.375",
+       "34",
+       "14",
+       "-w*0.5",
+       "-h*0.125",
+       "-w*0.5+28",
+       "-h*0.125",
+       "-w*0.5",
+       "h*0.125",
+       "-w*0.5+28",
+       "h*0.125",
+       "-w*0.5",
+       "h*0.375",
+       "-w*0.5+28",
+       "h*0.375",
+       "w*0.5",
+       "-h*0.125",
+       "w*0.5-28",
+       "-h*0.125",
+       "w*0.5",
+       "h*0.125",
+       "w*0.5-28",
+       "h*0.125",
+       "0",
+       "h*0.5",
+       "0",
+       "h*0.5-15"
+      ],
+      "draw": [
+       "R 0 1 2 3 4 4 5",
+       {
+        "path": "M 6 7 L 8 9 L 10 11 L 12 13 M 14 15 L 16 17 M 18 19 L 20 21 M 22 23 L 12 13 L 24 25",
+        "style": {
+         "strokewidth": 1.8
+        }
+       }
+      ],
+      "no_fill": "1",
+      "texts": [
+       {
+        "location": "26 27 28 29 5",
+        "text": "Video switcher",
+        "style": {
+         "fontsize": 14,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "30 31 28 32 5",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "33 34 28 35 5",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "38 39 40 41 5",
+        "text": "IN 1",
+        "style": {
+         "fontsize": 10,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "44 45 40 41 5",
+        "text": "IN 2",
+        "style": {
+         "fontsize": 10,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "48 49 40 41 5",
+        "text": "IN 3",
+        "style": {
+         "fontsize": 10,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "52 53 40 41 5",
+        "text": "IN 4",
+        "style": {
+         "fontsize": 10,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "56 57 40 41 5",
+        "text": "OUT 1",
+        "style": {
+         "fontsize": 10,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 3,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "60 61 40 41 5",
+        "text": "OUT 2",
+        "style": {
+         "fontsize": 10,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 3,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "64 65 40 41 5",
+        "text": "LAN",
+        "style": {
+         "fontsize": 10,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "in1",
+        "x": 36,
+        "y": 37,
+        "dir": "left"
+       },
+       {
+        "id": "in2",
+        "x": 42,
+        "y": 43,
+        "dir": "left"
+       },
+       {
+        "id": "in3",
+        "x": 46,
+        "y": 47,
+        "dir": "left"
+       },
+       {
+        "id": "in4",
+        "x": 50,
+        "y": 51,
+        "dir": "left"
+       },
+       {
+        "id": "out1",
+        "x": 54,
+        "y": 55,
+        "dir": "right"
+       },
+       {
+        "id": "out2",
+        "x": 58,
+        "y": 59,
+        "dir": "right"
+       },
+       {
+        "id": "lan",
+        "x": 62,
+        "y": 63,
+        "dir": "down"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -12040116
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 288,
+       "height": 192
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"video-switcher\",\"letter\":\"\",\"number\":\"\",\"name\":\"Video switcher\",\"properties\":{},\"ports\":{\"in1\":{\"name\":\"IN 1\",\"kind\":\"input\",\"side\":\"left\"},\"in2\":{\"name\":\"IN 2\",\"kind\":\"input\",\"side\":\"left\"},\"in3\":{\"name\":\"IN 3\",\"kind\":\"input\",\"side\":\"left\"},\"in4\":{\"name\":\"IN 4\",\"kind\":\"input\",\"side\":\"left\"},\"out1\":{\"name\":\"OUT 1\",\"kind\":\"output\",\"side\":\"right\"},\"out2\":{\"name\":\"OUT 2\",\"kind\":\"output\",\"side\":\"right\"},\"lan\":{\"name\":\"LAN\",\"kind\":\"network\",\"side\":\"bottom\"}},\"picture\":\"box\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "hdmi matrix selector input"
+     },
+     "params": {
+      "width": 288,
+      "height": 192
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.av.touchpanel",
+      "name": "Touch panel",
+      "data": [
+       "0",
+       "0",
+       "w",
+       "max(h,min(34,w*0.85))",
+       "7",
+       "0",
+       "-w*0.5+min(28,w*0.5)-11",
+       "-8",
+       "-w*0.5+min(28,w*0.5)+11",
+       "-8",
+       "-w*0.5+min(28,w*0.5)+11",
+       "8",
+       "-w*0.5+min(28,w*0.5)-11",
+       "8",
+       "-w*0.5+min(28,w*0.5)-7",
+       "-3",
+       "-w*0.5+min(28,w*0.5)-2",
+       "-3",
+       "-w*0.5+min(28,w*0.5)-7",
+       "1",
+       "-w*0.5+min(28,w*0.5)-2",
+       "1",
+       "-w*0.5+min(28,w*0.5)+5",
+       "0",
+       "5.2",
+       "w*0.09375",
+       "0",
+       "w*0.6875",
+       "h*0.3125",
+       "w*0.09375",
+       "h*0.28125",
+       "h*0.25",
+       "w*0.09375",
+       "-h*0.28125",
+       "h*0.21875",
+       "-w*0.5",
+       "0"
+      ],
+      "draw": [
+       "R 0 1 2 3 4 4 5",
+       {
+        "path": "M 6 7 L 8 9 L 10 11 L 12 13 Z",
+        "style": {
+         "strokewidth": 1.8
+        }
+       },
+       {
+        "path": "M 14 15 L 16 17 M 18 19 L 20 21",
+        "style": {
+         "strokewidth": 1.8
+        }
+       },
+       {
+        "path": "E 22 23 24 24 5",
+        "style": {
+         "strokewidth": 1.8
+        }
+       }
+      ],
+      "no_fill": "1 2 3",
+      "texts": [
+       {
+        "location": "25 26 27 28 5",
+        "text": "Touch panel",
+        "style": {
+         "fontsize": 14,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "29 30 27 31 5",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "32 33 27 34 5",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "lan",
+        "x": 35,
+        "y": 36,
+        "dir": "left"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -12040116
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 192,
+       "height": 64
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"touch-panel\",\"letter\":\"\",\"number\":\"\",\"name\":\"Touch panel\",\"properties\":{},\"ports\":{\"lan\":{\"name\":\"LAN\",\"kind\":\"network\",\"side\":\"left\"}},\"picture\":\"box\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "control room"
+     },
+     "params": {
+      "width": 192,
+      "height": 64
+     }
+    }
+   ]
+  }
+ ]
+}

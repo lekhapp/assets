@@ -1,0 +1,6394 @@
+{
+ "library": [
+  {
+   "name": "Electrical symbols (ANSI)",
+   "id": "lekh.ansi",
+   "category": "Electrical symbols (ANSI)",
+   "group": "Trades",
+   "objects": [
+    {
+     "template": {
+      "id": "lekh.ansi.fuse",
+      "name": "Fuse",
+      "data": [
+       "w*0.5+42-8*sin(a)",
+       "-8*cos(a)",
+       "76",
+       "16",
+       "-a",
+       "w*0.5+42+8*sin(a)",
+       "8*cos(a)",
+       "0",
+       "-h*0.5",
+       "0",
+       "-h*0.21875",
+       "0",
+       "h*0.21875",
+       "0",
+       "h*0.5",
+       "0",
+       "-h*0.5",
+       "0",
+       "h*0.5",
+       "0",
+       "-h*0.1875",
+       "w*0.125",
+       "h*0.0625",
+       "0",
+       "0",
+       "h*0.1875",
+       "0",
+       "-h*0.15625",
+       "w*0.25",
+       "-h*0.15625",
+       "w*0.25",
+       "0",
+       "0",
+       "0",
+       "-w*0.25",
+       "0",
+       "-w*0.25",
+       "h*0.15625",
+       "0",
+       "h*0.15625",
+       "16",
+       "-h*0.5+13",
+       "20",
+       "11",
+       "16",
+       "h*0.5-13"
+      ],
+      "draw": [
+       "M 7 8 L 9 10 M 11 12 L 13 14",
+       {
+        "path": "E 19 20 21 22 23",
+        "style": {
+         "strokewidth": 1.4
+        }
+       },
+       {
+        "path": "E 24 25 21 22 23",
+        "style": {
+         "strokewidth": 1.4
+        }
+       },
+       "M 26 27 C 28 29 30 31 32 33 C 34 35 36 37 38 39"
+      ],
+      "no_fill": "0 3",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "40 41 42 43 4",
+        "text": "1",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "44 45 42 43 4",
+        "text": "2",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "t1",
+        "x": 15,
+        "y": 16,
+        "dir": "up"
+       },
+       {
+        "id": "t2",
+        "x": 17,
+        "y": 18,
+        "dir": "down"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 48,
+       "height": 96
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"fuse\",\"letter\":\"FU\",\"number\":\"\",\"name\":\"Fuse\",\"properties\":{},\"ports\":{\"t1\":{\"name\":\"1\",\"kind\":\"power\",\"side\":\"top\"},\"t2\":{\"name\":\"2\",\"kind\":\"power\",\"side\":\"bottom\"}},\"real\":{\"width\":18,\"height\":85},\"picture\":\"symbol\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "fuse link cartridge protection"
+     },
+     "params": {
+      "width": 48,
+      "height": 96
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ansi.breaker",
+      "name": "Circuit breaker",
+      "data": [
+       "w*0.5+42-8*sin(a)",
+       "-8*cos(a)",
+       "76",
+       "16",
+       "-a",
+       "w*0.5+42+8*sin(a)",
+       "8*cos(a)",
+       "0",
+       "-h*0.5",
+       "0",
+       "-h*0.17708",
+       "0",
+       "h*0.17708",
+       "0",
+       "h*0.5",
+       "0",
+       "-h*0.5",
+       "0",
+       "h*0.5",
+       "0",
+       "-h*0.14583",
+       "w*0.125",
+       "h*0.0625",
+       "0",
+       "0",
+       "h*0.14583",
+       "w*0.10417",
+       "-h*0.1875",
+       "w*0.35417",
+       "-h*0.09375",
+       "w*0.35417",
+       "h*0.09375",
+       "w*0.10417",
+       "h*0.1875",
+       "16",
+       "-h*0.5+13",
+       "20",
+       "11",
+       "16",
+       "h*0.5-13"
+      ],
+      "draw": [
+       "M 7 8 L 9 10 M 11 12 L 13 14",
+       {
+        "path": "E 19 20 21 22 23",
+        "style": {
+         "strokewidth": 1.4
+        }
+       },
+       {
+        "path": "E 24 25 21 22 23",
+        "style": {
+         "strokewidth": 1.4
+        }
+       },
+       "M 26 27 C 28 29 30 31 32 33"
+      ],
+      "no_fill": "0 3",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "34 35 36 37 4",
+        "text": "1",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "38 39 36 37 4",
+        "text": "2",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "t1",
+        "x": 15,
+        "y": 16,
+        "dir": "up"
+       },
+       {
+        "id": "t2",
+        "x": 17,
+        "y": 18,
+        "dir": "down"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 48,
+       "height": 96
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"circuit-breaker\",\"letter\":\"CB\",\"number\":\"\",\"name\":\"Circuit breaker\",\"properties\":{},\"ports\":{\"t1\":{\"name\":\"1\",\"kind\":\"power\",\"side\":\"top\"},\"t2\":{\"name\":\"2\",\"kind\":\"power\",\"side\":\"bottom\"}},\"real\":{\"width\":18,\"height\":85},\"picture\":\"symbol\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "mccb molded case protection trip"
+     },
+     "params": {
+      "width": 48,
+      "height": 96
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ansi.breaker3",
+      "name": "3-pole circuit breaker",
+      "data": [
+       "w*0.5+42-8*sin(a)",
+       "-8*cos(a)",
+       "76",
+       "16",
+       "-a",
+       "w*0.5+42+8*sin(a)",
+       "8*cos(a)",
+       "-w*0.33333",
+       "-h*0.5",
+       "-w*0.33333",
+       "-h*0.17708",
+       "-w*0.33333",
+       "h*0.17708",
+       "-w*0.33333",
+       "h*0.5",
+       "-w*0.33333",
+       "-h*0.5",
+       "-w*0.33333",
+       "h*0.5",
+       "-w*0.33333",
+       "-h*0.14583",
+       "w*0.04167",
+       "h*0.0625",
+       "0",
+       "-w*0.33333",
+       "h*0.14583",
+       "-w*0.29861",
+       "-h*0.1875",
+       "-w*0.21528",
+       "-h*0.09375",
+       "-w*0.21528",
+       "h*0.09375",
+       "-w*0.29861",
+       "h*0.1875",
+       "0",
+       "-h*0.5",
+       "0",
+       "-h*0.17708",
+       "0",
+       "h*0.17708",
+       "0",
+       "h*0.5",
+       "0",
+       "-h*0.5",
+       "0",
+       "h*0.5",
+       "0",
+       "-h*0.14583",
+       "0",
+       "h*0.14583",
+       "w*0.03472",
+       "-h*0.1875",
+       "w*0.11806",
+       "-h*0.09375",
+       "w*0.11806",
+       "h*0.09375",
+       "w*0.03472",
+       "h*0.1875",
+       "w*0.33333",
+       "-h*0.5",
+       "w*0.33333",
+       "-h*0.17708",
+       "w*0.33333",
+       "h*0.17708",
+       "w*0.33333",
+       "h*0.5",
+       "w*0.33333",
+       "-h*0.5",
+       "w*0.33333",
+       "h*0.5",
+       "w*0.33333",
+       "-h*0.14583",
+       "w*0.33333",
+       "h*0.14583",
+       "w*0.36806",
+       "-h*0.1875",
+       "w*0.45139",
+       "-h*0.09375",
+       "w*0.45139",
+       "h*0.09375",
+       "w*0.36806",
+       "h*0.1875",
+       "-w*0.23611",
+       "0",
+       "w*0.43056",
+       "0",
+       "-w*0.33333+16",
+       "-h*0.5+13",
+       "20",
+       "11",
+       "-w*0.33333+16",
+       "h*0.5-13",
+       "16",
+       "-h*0.5+13",
+       "16",
+       "h*0.5-13",
+       "w*0.33333+16",
+       "-h*0.5+13",
+       "w*0.33333+16",
+       "h*0.5-13"
+      ],
+      "draw": [
+       "M 7 8 L 9 10 M 11 12 L 13 14",
+       {
+        "path": "E 19 20 21 22 23",
+        "style": {
+         "strokewidth": 1.4
+        }
+       },
+       {
+        "path": "E 24 25 21 22 23",
+        "style": {
+         "strokewidth": 1.4
+        }
+       },
+       "M 26 27 C 28 29 30 31 32 33",
+       "M 34 35 L 36 37 M 38 39 L 40 41",
+       {
+        "path": "E 46 47 21 22 23",
+        "style": {
+         "strokewidth": 1.4
+        }
+       },
+       {
+        "path": "E 48 49 21 22 23",
+        "style": {
+         "strokewidth": 1.4
+        }
+       },
+       "M 50 51 C 52 53 54 55 56 57",
+       "M 58 59 L 60 61 M 62 63 L 64 65",
+       {
+        "path": "E 70 71 21 22 23",
+        "style": {
+         "strokewidth": 1.4
+        }
+       },
+       {
+        "path": "E 72 73 21 22 23",
+        "style": {
+         "strokewidth": 1.4
+        }
+       },
+       "M 74 75 C 76 77 78 79 80 81",
+       {
+        "path": "M 82 83 L 84 85",
+        "style": {
+         "strokewidth": 1.2,
+         "dasharray": [
+          4,
+          3
+         ],
+         "dashpatternphase": 0
+        }
+       }
+      ],
+      "no_fill": "0 3 4 7 8 11 12",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "86 87 88 89 4",
+        "text": "1",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "90 91 88 89 4",
+        "text": "2",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "92 93 88 89 4",
+        "text": "3",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "94 95 88 89 4",
+        "text": "4",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "96 97 88 89 4",
+        "text": "5",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "98 99 88 89 4",
+        "text": "6",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "t1",
+        "x": 15,
+        "y": 16,
+        "dir": "up"
+       },
+       {
+        "id": "t2",
+        "x": 17,
+        "y": 18,
+        "dir": "down"
+       },
+       {
+        "id": "t3",
+        "x": 42,
+        "y": 43,
+        "dir": "up"
+       },
+       {
+        "id": "t4",
+        "x": 44,
+        "y": 45,
+        "dir": "down"
+       },
+       {
+        "id": "t5",
+        "x": 66,
+        "y": 67,
+        "dir": "up"
+       },
+       {
+        "id": "t6",
+        "x": 68,
+        "y": 69,
+        "dir": "down"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 144,
+       "height": 96
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"circuit-breaker-3-pole\",\"letter\":\"CB\",\"number\":\"\",\"name\":\"3-pole circuit breaker\",\"properties\":{},\"ports\":{\"t1\":{\"name\":\"1\",\"kind\":\"power\",\"side\":\"top\"},\"t2\":{\"name\":\"2\",\"kind\":\"power\",\"side\":\"bottom\"},\"t3\":{\"name\":\"3\",\"kind\":\"power\",\"side\":\"top\"},\"t4\":{\"name\":\"4\",\"kind\":\"power\",\"side\":\"bottom\"},\"t5\":{\"name\":\"5\",\"kind\":\"power\",\"side\":\"top\"},\"t6\":{\"name\":\"6\",\"kind\":\"power\",\"side\":\"bottom\"}},\"real\":{\"width\":54,\"height\":85},\"picture\":\"symbol\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "mccb three phase protection trip"
+     },
+     "params": {
+      "width": 144,
+      "height": 96
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ansi.rcd",
+      "name": "Ground fault breaker",
+      "data": [
+       "w*0.5+42-8*sin(a)",
+       "-8*cos(a)",
+       "76",
+       "16",
+       "-a",
+       "w*0.5+42+8*sin(a)",
+       "8*cos(a)",
+       "-w*0.25",
+       "-h*0.5",
+       "-w*0.25",
+       "-h*0.17708",
+       "-w*0.25",
+       "h*0.17708",
+       "-w*0.25",
+       "h*0.5",
+       "-w*0.25",
+       "-h*0.5",
+       "-w*0.25",
+       "h*0.5",
+       "-w*0.25",
+       "-h*0.14583",
+       "w*0.0625",
+       "h*0.0625",
+       "0",
+       "-w*0.25",
+       "h*0.14583",
+       "-w*0.19792",
+       "-h*0.1875",
+       "-w*0.07292",
+       "-h*0.09375",
+       "-w*0.07292",
+       "h*0.09375",
+       "-w*0.19792",
+       "h*0.1875",
+       "w*0.25",
+       "-h*0.5",
+       "w*0.25",
+       "-h*0.17708",
+       "w*0.25",
+       "h*0.17708",
+       "w*0.25",
+       "h*0.5",
+       "w*0.25",
+       "-h*0.5",
+       "w*0.25",
+       "h*0.5",
+       "w*0.25",
+       "-h*0.14583",
+       "w*0.25",
+       "h*0.14583",
+       "w*0.30208",
+       "-h*0.1875",
+       "w*0.42708",
+       "-h*0.09375",
+       "w*0.42708",
+       "h*0.09375",
+       "w*0.30208",
+       "h*0.1875",
+       "-w*0.4375",
+       "0",
+       "w*0.39583",
+       "0",
+       "0",
+       "h*0.23958",
+       "w*0.6875",
+       "h*0.09375",
+       "-w*0.34375",
+       "h*0.23958",
+       "-w*0.4375",
+       "h*0.23958",
+       "w*0.09375",
+       "-h*0.10417",
+       "18",
+       "12",
+       "-w*0.25+16",
+       "-h*0.5+13",
+       "20",
+       "11",
+       "-w*0.25+16",
+       "h*0.5-13",
+       "w*0.25+16",
+       "-h*0.5+13",
+       "w*0.25+16",
+       "h*0.5-13"
+      ],
+      "draw": [
+       "M 7 8 L 9 10 M 11 12 L 13 14",
+       {
+        "path": "E 19 20 21 22 23",
+        "style": {
+         "strokewidth": 1.4
+        }
+       },
+       {
+        "path": "E 24 25 21 22 23",
+        "style": {
+         "strokewidth": 1.4
+        }
+       },
+       "M 26 27 C 28 29 30 31 32 33",
+       "M 34 35 L 36 37 M 38 39 L 40 41",
+       {
+        "path": "E 46 47 21 22 23",
+        "style": {
+         "strokewidth": 1.4
+        }
+       },
+       {
+        "path": "E 48 49 21 22 23",
+        "style": {
+         "strokewidth": 1.4
+        }
+       },
+       "M 50 51 C 52 53 54 55 56 57",
+       {
+        "path": "M 58 59 L 60 61",
+        "style": {
+         "strokewidth": 1.2,
+         "dasharray": [
+          4,
+          3
+         ],
+         "dashpatternphase": 0
+        }
+       },
+       {
+        "path": "E 62 63 64 65 23",
+        "style": {
+         "strokewidth": 1.4
+        }
+       },
+       {
+        "path": "M 66 67 L 68 69 L 58 59",
+        "style": {
+         "strokewidth": 1.2
+        }
+       }
+      ],
+      "no_fill": "0 3 4 7 8 9 10",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "74 75 76 77 4",
+        "text": "1",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "78 79 76 77 4",
+        "text": "2",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "80 81 76 77 4",
+        "text": "3",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "82 83 76 77 4",
+        "text": "4",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "70 71 72 73 4",
+        "text": "GF",
+        "style": {
+         "fontsize": 10,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "t1",
+        "x": 15,
+        "y": 16,
+        "dir": "up"
+       },
+       {
+        "id": "t2",
+        "x": 17,
+        "y": 18,
+        "dir": "down"
+       },
+       {
+        "id": "t3",
+        "x": 42,
+        "y": 43,
+        "dir": "up"
+       },
+       {
+        "id": "t4",
+        "x": 44,
+        "y": 45,
+        "dir": "down"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 96,
+       "height": 96
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"residual-current-breaker\",\"letter\":\"CB\",\"number\":\"\",\"name\":\"Ground fault breaker\",\"properties\":{},\"ports\":{\"t1\":{\"name\":\"1\",\"kind\":\"power\",\"side\":\"top\"},\"t2\":{\"name\":\"2\",\"kind\":\"power\",\"side\":\"bottom\"},\"t3\":{\"name\":\"3\",\"kind\":\"power\",\"side\":\"top\"},\"t4\":{\"name\":\"4\",\"kind\":\"power\",\"side\":\"bottom\"}},\"real\":{\"width\":36,\"height\":85},\"picture\":\"symbol\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "gfci gfi rcd earth leakage residual current"
+     },
+     "params": {
+      "width": 96,
+      "height": 96
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ansi.disconnect3",
+      "name": "3-pole disconnect switch",
+      "data": [
+       "w*0.5+42-8*sin(a)",
+       "-8*cos(a)",
+       "76",
+       "16",
+       "-a",
+       "w*0.5+42+8*sin(a)",
+       "8*cos(a)",
+       "-w*0.33333",
+       "-h*0.5",
+       "-w*0.33333",
+       "-h*0.17708",
+       "-w*0.33333",
+       "h*0.17708",
+       "-w*0.33333",
+       "h*0.5",
+       "-w*0.33333",
+       "-h*0.5",
+       "-w*0.33333",
+       "h*0.5",
+       "-w*0.33333",
+       "-h*0.14583",
+       "w*0.04167",
+       "h*0.0625",
+       "0",
+       "-w*0.33333",
+       "h*0.14583",
+       "-w*0.34028",
+       "h*0.11458",
+       "-w*0.43056",
+       "-h*0.15625",
+       "0",
+       "-h*0.5",
+       "0",
+       "-h*0.17708",
+       "0",
+       "h*0.17708",
+       "0",
+       "h*0.5",
+       "0",
+       "-h*0.5",
+       "0",
+       "h*0.5",
+       "0",
+       "-h*0.14583",
+       "0",
+       "h*0.14583",
+       "-w*0.00694",
+       "h*0.11458",
+       "-w*0.09722",
+       "-h*0.15625",
+       "w*0.33333",
+       "-h*0.5",
+       "w*0.33333",
+       "-h*0.17708",
+       "w*0.33333",
+       "h*0.17708",
+       "w*0.33333",
+       "h*0.5",
+       "w*0.33333",
+       "-h*0.5",
+       "w*0.33333",
+       "h*0.5",
+       "w*0.33333",
+       "-h*0.14583",
+       "w*0.33333",
+       "h*0.14583",
+       "w*0.32639",
+       "h*0.11458",
+       "w*0.23611",
+       "-h*0.15625",
+       "-w*0.38194",
+       "0",
+       "w*0.28472",
+       "0",
+       "-w*0.33333+16",
+       "-h*0.5+13",
+       "20",
+       "11",
+       "-w*0.33333+16",
+       "h*0.5-13",
+       "16",
+       "-h*0.5+13",
+       "16",
+       "h*0.5-13",
+       "w*0.33333+16",
+       "-h*0.5+13",
+       "w*0.33333+16",
+       "h*0.5-13"
+      ],
+      "draw": [
+       "M 7 8 L 9 10 M 11 12 L 13 14",
+       {
+        "path": "E 19 20 21 22 23",
+        "style": {
+         "strokewidth": 1.4
+        }
+       },
+       {
+        "path": "E 24 25 21 22 23",
+        "style": {
+         "strokewidth": 1.4
+        }
+       },
+       "M 26 27 L 28 29",
+       "M 30 31 L 32 33 M 34 35 L 36 37",
+       {
+        "path": "E 42 43 21 22 23",
+        "style": {
+         "strokewidth": 1.4
+        }
+       },
+       {
+        "path": "E 44 45 21 22 23",
+        "style": {
+         "strokewidth": 1.4
+        }
+       },
+       "M 46 47 L 48 49",
+       "M 50 51 L 52 53 M 54 55 L 56 57",
+       {
+        "path": "E 62 63 21 22 23",
+        "style": {
+         "strokewidth": 1.4
+        }
+       },
+       {
+        "path": "E 64 65 21 22 23",
+        "style": {
+         "strokewidth": 1.4
+        }
+       },
+       "M 66 67 L 68 69",
+       {
+        "path": "M 70 71 L 72 73",
+        "style": {
+         "strokewidth": 1.2,
+         "dasharray": [
+          4,
+          3
+         ],
+         "dashpatternphase": 0
+        }
+       }
+      ],
+      "no_fill": "0 3 4 7 8 11 12",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "74 75 76 77 4",
+        "text": "1",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "78 79 76 77 4",
+        "text": "2",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "80 81 76 77 4",
+        "text": "3",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "82 83 76 77 4",
+        "text": "4",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "84 85 76 77 4",
+        "text": "5",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "86 87 76 77 4",
+        "text": "6",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "t1",
+        "x": 15,
+        "y": 16,
+        "dir": "up"
+       },
+       {
+        "id": "t2",
+        "x": 17,
+        "y": 18,
+        "dir": "down"
+       },
+       {
+        "id": "t3",
+        "x": 38,
+        "y": 39,
+        "dir": "up"
+       },
+       {
+        "id": "t4",
+        "x": 40,
+        "y": 41,
+        "dir": "down"
+       },
+       {
+        "id": "t5",
+        "x": 58,
+        "y": 59,
+        "dir": "up"
+       },
+       {
+        "id": "t6",
+        "x": 60,
+        "y": 61,
+        "dir": "down"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 144,
+       "height": 96
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"disconnect-switch-3-pole\",\"letter\":\"DS\",\"number\":\"\",\"name\":\"3-pole disconnect switch\",\"properties\":{},\"ports\":{\"t1\":{\"name\":\"1\",\"kind\":\"power\",\"side\":\"top\"},\"t2\":{\"name\":\"2\",\"kind\":\"power\",\"side\":\"bottom\"},\"t3\":{\"name\":\"3\",\"kind\":\"power\",\"side\":\"top\"},\"t4\":{\"name\":\"4\",\"kind\":\"power\",\"side\":\"bottom\"},\"t5\":{\"name\":\"5\",\"kind\":\"power\",\"side\":\"top\"},\"t6\":{\"name\":\"6\",\"kind\":\"power\",\"side\":\"bottom\"}},\"real\":{\"width\":54,\"height\":85},\"picture\":\"symbol\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "isolator main switch safety switch"
+     },
+     "params": {
+      "width": 144,
+      "height": 96
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ansi.surge",
+      "name": "Surge protector",
+      "data": [
+       "w*0.5+42-8*sin(a)",
+       "-8*cos(a)",
+       "76",
+       "16",
+       "-a",
+       "w*0.5+42+8*sin(a)",
+       "8*cos(a)",
+       "0",
+       "-h*0.5",
+       "0",
+       "-h*0.14583",
+       "0",
+       "h*0.14583",
+       "0",
+       "h*0.5",
+       "0",
+       "-h*0.5",
+       "0",
+       "h*0.5",
+       "-w*0.375",
+       "-h*0.14583",
+       "w*0.375",
+       "-h*0.14583",
+       "w*0.375",
+       "h*0.14583",
+       "-w*0.375",
+       "h*0.14583",
+       "0",
+       "0",
+       "32",
+       "18",
+       "16",
+       "-h*0.5+13",
+       "20",
+       "11",
+       "16",
+       "h*0.5-13"
+      ],
+      "draw": [
+       "M 7 8 L 9 10 M 11 12 L 13 14",
+       "M 19 20 L 21 22 L 23 24 L 25 26 Z"
+      ],
+      "no_fill": "0",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "31 32 33 34 4",
+        "text": "1",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "35 36 33 34 4",
+        "text": "GND",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "27 28 29 30 4",
+        "text": "SPD",
+        "style": {
+         "fontsize": 11,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "t1",
+        "x": 15,
+        "y": 16,
+        "dir": "up"
+       },
+       {
+        "id": "PE",
+        "x": 17,
+        "y": 18,
+        "dir": "down"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 48,
+       "height": 96
+      },
+      "libraryview": {
+       "scale": true,
+       "width": 40,
+       "height": 80
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"surge-protector\",\"letter\":\"SPD\",\"number\":\"\",\"name\":\"Surge protector\",\"properties\":{},\"ports\":{\"t1\":{\"name\":\"1\",\"kind\":\"power\",\"side\":\"top\"},\"PE\":{\"name\":\"GND\",\"kind\":\"ground\",\"side\":\"bottom\"}},\"real\":{\"width\":18,\"height\":85},\"picture\":\"symbol\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "spd tvss surge arrester lightning"
+     },
+     "params": {
+      "width": 48,
+      "height": 96
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ansi.contactor",
+      "name": "Contactor",
+      "data": [
+       "w*0.5+42-8*sin(a)",
+       "-8*cos(a)",
+       "76",
+       "16",
+       "-a",
+       "w*0.5+42+8*sin(a)",
+       "8*cos(a)",
+       "-w*0.375",
+       "-h*0.5",
+       "-w*0.375",
+       "-h*0.17708",
+       "-w*0.375",
+       "h*0.17708",
+       "-w*0.375",
+       "h*0.5",
+       "-w*0.375",
+       "-h*0.5",
+       "-w*0.375",
+       "h*0.5",
+       "-w*0.375",
+       "0",
+       "w*0.17708",
+       "h*0.35417",
+       "0",
+       "26",
+       "18",
+       "-w*0.125",
+       "-h*0.5",
+       "-w*0.125",
+       "-h*0.0625",
+       "-w*0.125",
+       "h*0.0625",
+       "-w*0.125",
+       "h*0.5",
+       "-w*0.125",
+       "-h*0.5",
+       "-w*0.125",
+       "h*0.5",
+       "-w*0.1875",
+       "-h*0.0625",
+       "-w*0.0625",
+       "-h*0.0625",
+       "-w*0.1875",
+       "h*0.0625",
+       "-w*0.0625",
+       "h*0.0625",
+       "w*0.125",
+       "-h*0.5",
+       "w*0.125",
+       "-h*0.0625",
+       "w*0.125",
+       "h*0.0625",
+       "w*0.125",
+       "h*0.5",
+       "w*0.125",
+       "-h*0.5",
+       "w*0.125",
+       "h*0.5",
+       "w*0.0625",
+       "-h*0.0625",
+       "w*0.1875",
+       "-h*0.0625",
+       "w*0.0625",
+       "h*0.0625",
+       "w*0.1875",
+       "h*0.0625",
+       "w*0.375",
+       "-h*0.5",
+       "w*0.375",
+       "-h*0.0625",
+       "w*0.375",
+       "h*0.0625",
+       "w*0.375",
+       "h*0.5",
+       "w*0.375",
+       "-h*0.5",
+       "w*0.375",
+       "h*0.5",
+       "w*0.3125",
+       "-h*0.0625",
+       "w*0.4375",
+       "-h*0.0625",
+       "w*0.3125",
+       "h*0.0625",
+       "w*0.4375",
+       "h*0.0625",
+       "-w*0.28646",
+       "0",
+       "w*0.375",
+       "0",
+       "-w*0.375+16",
+       "-h*0.5+13",
+       "20",
+       "11",
+       "-w*0.375+16",
+       "h*0.5-13",
+       "-w*0.125+16",
+       "-h*0.5+13",
+       "-w*0.125+16",
+       "h*0.5-13",
+       "w*0.125+16",
+       "-h*0.5+13",
+       "w*0.125+16",
+       "h*0.5-13",
+       "w*0.375+16",
+       "-h*0.5+13",
+       "w*0.375+16",
+       "h*0.5-13"
+      ],
+      "draw": [
+       "M 7 8 L 9 10 M 11 12 L 13 14",
+       "E 19 20 21 22 23",
+       "M 26 27 L 28 29 M 30 31 L 32 33",
+       "M 38 39 L 40 41 M 42 43 L 44 45",
+       "M 46 47 L 48 49 M 50 51 L 52 53",
+       "M 58 59 L 60 61 M 62 63 L 64 65",
+       "M 66 67 L 68 69 M 70 71 L 72 73",
+       "M 78 79 L 80 81 M 82 83 L 84 85",
+       {
+        "path": "M 86 87 L 88 89",
+        "style": {
+         "strokewidth": 1.2,
+         "dasharray": [
+          4,
+          3
+         ],
+         "dashpatternphase": 0
+        }
+       }
+      ],
+      "no_fill": "0 2 3 4 5 6 7 8",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "90 91 92 93 4",
+        "text": "A1",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "94 95 92 93 4",
+        "text": "A2",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "96 97 92 93 4",
+        "text": "1",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "98 99 92 93 4",
+        "text": "2",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "100 101 92 93 4",
+        "text": "3",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "102 103 92 93 4",
+        "text": "4",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "104 105 92 93 4",
+        "text": "5",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "106 107 92 93 4",
+        "text": "6",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "19 20 24 25 4",
+        "text": "M",
+        "style": {
+         "fontsize": 13,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "A1",
+        "x": 15,
+        "y": 16,
+        "dir": "up"
+       },
+       {
+        "id": "A2",
+        "x": 17,
+        "y": 18,
+        "dir": "down"
+       },
+       {
+        "id": "t1",
+        "x": 34,
+        "y": 35,
+        "dir": "up"
+       },
+       {
+        "id": "t2",
+        "x": 36,
+        "y": 37,
+        "dir": "down"
+       },
+       {
+        "id": "t3",
+        "x": 54,
+        "y": 55,
+        "dir": "up"
+       },
+       {
+        "id": "t4",
+        "x": 56,
+        "y": 57,
+        "dir": "down"
+       },
+       {
+        "id": "t5",
+        "x": 74,
+        "y": 75,
+        "dir": "up"
+       },
+       {
+        "id": "t6",
+        "x": 76,
+        "y": 77,
+        "dir": "down"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 192,
+       "height": 96
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"contactor\",\"letter\":\"M\",\"number\":\"\",\"name\":\"Contactor\",\"properties\":{},\"ports\":{\"A1\":{\"name\":\"A1\",\"kind\":\"other\",\"side\":\"top\"},\"A2\":{\"name\":\"A2\",\"kind\":\"other\",\"side\":\"bottom\"},\"t1\":{\"name\":\"1\",\"kind\":\"power\",\"side\":\"top\"},\"t2\":{\"name\":\"2\",\"kind\":\"power\",\"side\":\"bottom\"},\"t3\":{\"name\":\"3\",\"kind\":\"power\",\"side\":\"top\"},\"t4\":{\"name\":\"4\",\"kind\":\"power\",\"side\":\"bottom\"},\"t5\":{\"name\":\"5\",\"kind\":\"power\",\"side\":\"top\"},\"t6\":{\"name\":\"6\",\"kind\":\"power\",\"side\":\"bottom\"}},\"real\":{\"width\":45,\"height\":85},\"picture\":\"symbol\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "motor starter power relay three pole coil"
+     },
+     "params": {
+      "width": 192,
+      "height": 96
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ansi.overload",
+      "name": "Overload relay",
+      "data": [
+       "w*0.5+42-8*sin(a)",
+       "-8*cos(a)",
+       "76",
+       "16",
+       "-a",
+       "w*0.5+42+8*sin(a)",
+       "8*cos(a)",
+       "-w*0.375",
+       "-h*0.5",
+       "-w*0.375",
+       "-h*0.14583",
+       "-w*0.375",
+       "h*0.14583",
+       "-w*0.375",
+       "h*0.5",
+       "-w*0.375",
+       "-h*0.5",
+       "-w*0.375",
+       "h*0.5",
+       "-w*0.30729",
+       "-h*0.14583",
+       "-w*0.30729",
+       "-h*0.02083",
+       "-w*0.36458",
+       "-h*0.02083",
+       "-w*0.44271",
+       "h*0.14583",
+       "-w*0.44271",
+       "h*0.02083",
+       "-w*0.38542",
+       "h*0.02083",
+       "-w*0.125",
+       "-h*0.5",
+       "-w*0.125",
+       "-h*0.14583",
+       "-w*0.125",
+       "h*0.14583",
+       "-w*0.125",
+       "h*0.5",
+       "-w*0.125",
+       "-h*0.5",
+       "-w*0.125",
+       "h*0.5",
+       "-w*0.05729",
+       "-h*0.14583",
+       "-w*0.05729",
+       "-h*0.02083",
+       "-w*0.11458",
+       "-h*0.02083",
+       "-w*0.19271",
+       "h*0.14583",
+       "-w*0.19271",
+       "h*0.02083",
+       "-w*0.13542",
+       "h*0.02083",
+       "w*0.125",
+       "-h*0.5",
+       "w*0.125",
+       "-h*0.14583",
+       "w*0.125",
+       "h*0.14583",
+       "w*0.125",
+       "h*0.5",
+       "w*0.125",
+       "-h*0.5",
+       "w*0.125",
+       "h*0.5",
+       "w*0.19271",
+       "-h*0.14583",
+       "w*0.19271",
+       "-h*0.02083",
+       "w*0.13542",
+       "-h*0.02083",
+       "w*0.05729",
+       "h*0.14583",
+       "w*0.05729",
+       "h*0.02083",
+       "w*0.11458",
+       "h*0.02083",
+       "w*0.375",
+       "-h*0.5",
+       "w*0.375",
+       "-h*0.0625",
+       "w*0.375",
+       "h*0.0625",
+       "w*0.375",
+       "h*0.5",
+       "w*0.375",
+       "-h*0.5",
+       "w*0.375",
+       "h*0.5",
+       "w*0.3125",
+       "-h*0.0625",
+       "w*0.4375",
+       "-h*0.0625",
+       "w*0.3125",
+       "h*0.0625",
+       "w*0.4375",
+       "h*0.0625",
+       "w*0.30729",
+       "h*0.125",
+       "w*0.44271",
+       "-h*0.125",
+       "-w*0.375",
+       "0",
+       "w*0.375",
+       "0",
+       "w*0.25",
+       "-h*0.09375",
+       "20",
+       "14",
+       "-w*0.375+16",
+       "-h*0.5+13",
+       "11",
+       "-w*0.375+16",
+       "h*0.5-13",
+       "-w*0.125+16",
+       "-h*0.5+13",
+       "-w*0.125+16",
+       "h*0.5-13",
+       "w*0.125+16",
+       "-h*0.5+13",
+       "w*0.125+16",
+       "h*0.5-13",
+       "w*0.375+16",
+       "-h*0.5+13",
+       "w*0.375+16",
+       "h*0.5-13"
+      ],
+      "draw": [
+       "M 7 8 L 9 10 M 11 12 L 13 14",
+       "M 9 10 C 19 20 21 22 23 24 M 11 12 C 25 26 27 28 29 30",
+       "M 31 32 L 33 34 M 35 36 L 37 38",
+       "M 33 34 C 43 44 45 46 47 48 M 35 36 C 49 50 51 52 53 54",
+       "M 55 56 L 57 58 M 59 60 L 61 62",
+       "M 57 58 C 67 68 69 70 71 72 M 59 60 C 73 74 75 76 77 78",
+       "M 79 80 L 81 82 M 83 84 L 85 86",
+       "M 91 92 L 93 94 M 95 96 L 97 98 M 99 100 L 101 102",
+       {
+        "path": "M 103 104 L 105 106",
+        "style": {
+         "strokewidth": 1.2,
+         "dasharray": [
+          4,
+          3
+         ],
+         "dashpatternphase": 0
+        }
+       }
+      ],
+      "no_fill": "0 1 2 3 4 5 6 7 8",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "111 112 109 113 4",
+        "text": "1",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "114 115 109 113 4",
+        "text": "2",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "116 117 109 113 4",
+        "text": "3",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "118 119 109 113 4",
+        "text": "4",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "120 121 109 113 4",
+        "text": "5",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "122 123 109 113 4",
+        "text": "6",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "124 125 109 113 4",
+        "text": "95",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "126 127 109 113 4",
+        "text": "96",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "107 108 109 110 4",
+        "text": "OL",
+        "style": {
+         "fontsize": 11,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "t1",
+        "x": 15,
+        "y": 16,
+        "dir": "up"
+       },
+       {
+        "id": "t2",
+        "x": 17,
+        "y": 18,
+        "dir": "down"
+       },
+       {
+        "id": "t3",
+        "x": 39,
+        "y": 40,
+        "dir": "up"
+       },
+       {
+        "id": "t4",
+        "x": 41,
+        "y": 42,
+        "dir": "down"
+       },
+       {
+        "id": "t5",
+        "x": 63,
+        "y": 64,
+        "dir": "up"
+       },
+       {
+        "id": "t6",
+        "x": 65,
+        "y": 66,
+        "dir": "down"
+       },
+       {
+        "id": "t95",
+        "x": 87,
+        "y": 88,
+        "dir": "up"
+       },
+       {
+        "id": "t96",
+        "x": 89,
+        "y": 90,
+        "dir": "down"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 192,
+       "height": 96
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"overload-relay\",\"letter\":\"OL\",\"number\":\"\",\"name\":\"Overload relay\",\"properties\":{},\"ports\":{\"t1\":{\"name\":\"1\",\"kind\":\"power\",\"side\":\"top\"},\"t2\":{\"name\":\"2\",\"kind\":\"power\",\"side\":\"bottom\"},\"t3\":{\"name\":\"3\",\"kind\":\"power\",\"side\":\"top\"},\"t4\":{\"name\":\"4\",\"kind\":\"power\",\"side\":\"bottom\"},\"t5\":{\"name\":\"5\",\"kind\":\"power\",\"side\":\"top\"},\"t6\":{\"name\":\"6\",\"kind\":\"power\",\"side\":\"bottom\"},\"t95\":{\"name\":\"95\",\"kind\":\"relay\",\"side\":\"top\"},\"t96\":{\"name\":\"96\",\"kind\":\"relay\",\"side\":\"bottom\"}},\"picture\":\"symbol\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "thermal motor protection heater"
+     },
+     "params": {
+      "width": 192,
+      "height": 96
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ansi.relay",
+      "name": "Relay",
+      "data": [
+       "0",
+       "-h*0.5-9",
+       "96",
+       "16",
+       "-a",
+       "0",
+       "h*0.5+9",
+       "-w*0.5",
+       "-h*0.33333",
+       "-w*0.11806",
+       "-h*0.33333",
+       "w*0.11806",
+       "-h*0.33333",
+       "w*0.5",
+       "-h*0.33333",
+       "-w*0.5",
+       "-h*0.33333",
+       "w*0.5",
+       "-h*0.33333",
+       "0",
+       "-h*0.33333",
+       "w*0.23611",
+       "h*0.23611",
+       "0",
+       "26",
+       "18",
+       "-w*0.5",
+       "0",
+       "-w*0.04167",
+       "0",
+       "w*0.04167",
+       "0",
+       "w*0.5",
+       "0",
+       "-w*0.25",
+       "0",
+       "-w*0.25",
+       "h*0.33333",
+       "-w*0.04167",
+       "h*0.33333",
+       "w*0.04167",
+       "h*0.33333",
+       "w*0.5",
+       "h*0.33333",
+       "-w*0.04167",
+       "-h*0.08333",
+       "-w*0.04167",
+       "h*0.08333",
+       "w*0.04167",
+       "-h*0.08333",
+       "w*0.04167",
+       "h*0.08333",
+       "-w*0.04167",
+       "h*0.25",
+       "-w*0.04167",
+       "h*0.41667",
+       "w*0.04167",
+       "h*0.25",
+       "w*0.04167",
+       "h*0.41667",
+       "-w*0.08333",
+       "h*0.09028",
+       "w*0.08333",
+       "-h*0.09028",
+       "w*0.02778",
+       "h*0.02778",
+       "-w*0.5",
+       "0",
+       "w*0.5",
+       "0",
+       "w*0.5",
+       "h*0.33333",
+       "-w*0.5+17",
+       "-h*0.33333-8-6*sin(a)*sin(a)",
+       "20",
+       "11",
+       "w*0.5-17",
+       "-h*0.33333-8-6*sin(a)*sin(a)",
+       "-w*0.5+17",
+       "-8-6*sin(a)*sin(a)",
+       "w*0.5-17",
+       "-8-6*sin(a)*sin(a)",
+       "w*0.5-17",
+       "h*0.33333-8-6*sin(a)*sin(a)"
+      ],
+      "draw": [
+       "M 7 8 L 9 10 M 11 12 L 13 14",
+       "E 19 20 21 22 23",
+       "M 26 27 L 28 29 M 30 31 L 32 33 M 34 35 L 36 37 L 38 39 M 40 41 L 42 43",
+       "M 44 45 L 46 47 M 48 49 L 50 51",
+       "M 52 53 L 54 55 M 56 57 L 58 59",
+       "M 60 61 L 62 63",
+       {
+        "path": "E 34 35 64 65 23",
+        "style": {
+         "fillpaint": {
+          "type": 2,
+          "color": -14935010
+         },
+         "strokewidth": 1
+        }
+       }
+      ],
+      "no_fill": "0 2 3 4 5",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "72 73 74 75 4",
+        "text": "A1",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "76 77 74 75 4",
+        "text": "A2",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 3,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "78 79 74 75 4",
+        "text": "11",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "80 81 74 75 4",
+        "text": "12",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 3,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "82 83 74 75 4",
+        "text": "14",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 3,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "19 20 24 25 4",
+        "text": "CR",
+        "style": {
+         "fontsize": 12,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "A1",
+        "x": 15,
+        "y": 16,
+        "dir": "left"
+       },
+       {
+        "id": "A2",
+        "x": 17,
+        "y": 18,
+        "dir": "right"
+       },
+       {
+        "id": "t11",
+        "x": 66,
+        "y": 67,
+        "dir": "left"
+       },
+       {
+        "id": "t12",
+        "x": 68,
+        "y": 69,
+        "dir": "right"
+       },
+       {
+        "id": "t14",
+        "x": 70,
+        "y": 71,
+        "dir": "right"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 144,
+       "height": 144
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"relay\",\"letter\":\"CR\",\"number\":\"\",\"name\":\"Relay\",\"properties\":{},\"ports\":{\"A1\":{\"name\":\"A1\",\"kind\":\"other\",\"side\":\"left\"},\"A2\":{\"name\":\"A2\",\"kind\":\"other\",\"side\":\"right\"},\"t11\":{\"name\":\"11\",\"kind\":\"relay\",\"side\":\"left\"},\"t12\":{\"name\":\"12\",\"kind\":\"relay\",\"side\":\"right\"},\"t14\":{\"name\":\"14\",\"kind\":\"relay\",\"side\":\"right\"}},\"real\":{\"width\":16,\"height\":80},\"picture\":\"symbol\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "control relay coil form c"
+     },
+     "params": {
+      "width": 144,
+      "height": 144
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ansi.coil",
+      "name": "Relay coil",
+      "data": [
+       "0",
+       "-h*0.5-9",
+       "96",
+       "16",
+       "-a",
+       "0",
+       "h*0.5+9",
+       "-w*0.5",
+       "0",
+       "-w*0.17708",
+       "0",
+       "w*0.17708",
+       "0",
+       "w*0.5",
+       "0",
+       "-w*0.5",
+       "0",
+       "w*0.5",
+       "0",
+       "0",
+       "0",
+       "w*0.35417",
+       "h*0.70833",
+       "0",
+       "26",
+       "18",
+       "-w*0.5+17",
+       "-8-6*sin(a)*sin(a)",
+       "20",
+       "11",
+       "w*0.5-17",
+       "-8-6*sin(a)*sin(a)"
+      ],
+      "draw": [
+       "M 7 8 L 9 10 M 11 12 L 13 14",
+       "E 19 20 21 22 23"
+      ],
+      "no_fill": "0",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "26 27 28 29 4",
+        "text": "A1",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "30 31 28 29 4",
+        "text": "A2",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 3,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "19 20 24 25 4",
+        "text": "CR",
+        "style": {
+         "fontsize": 12,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "A1",
+        "x": 15,
+        "y": 16,
+        "dir": "left"
+       },
+       {
+        "id": "A2",
+        "x": 17,
+        "y": 18,
+        "dir": "right"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 96,
+       "height": 48
+      },
+      "libraryview": {
+       "scale": true,
+       "width": 60,
+       "height": 30
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"relay-coil\",\"letter\":\"CR\",\"number\":\"\",\"name\":\"Relay coil\",\"properties\":{},\"ports\":{\"A1\":{\"name\":\"A1\",\"kind\":\"other\",\"side\":\"left\"},\"A2\":{\"name\":\"A2\",\"kind\":\"other\",\"side\":\"right\"}},\"picture\":\"symbol\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "control relay operating coil"
+     },
+     "params": {
+      "width": 96,
+      "height": 48
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ansi.timercoil",
+      "name": "On-delay timer",
+      "data": [
+       "0",
+       "-h*0.5-9",
+       "96",
+       "16",
+       "-a",
+       "0",
+       "h*0.5+9",
+       "-w*0.5",
+       "0",
+       "-w*0.17708",
+       "0",
+       "w*0.17708",
+       "0",
+       "w*0.5",
+       "0",
+       "-w*0.5",
+       "0",
+       "w*0.5",
+       "0",
+       "0",
+       "0",
+       "w*0.35417",
+       "h*0.70833",
+       "0",
+       "26",
+       "18",
+       "-w*0.5+17",
+       "-8-6*sin(a)*sin(a)",
+       "20",
+       "11",
+       "w*0.5-17",
+       "-8-6*sin(a)*sin(a)"
+      ],
+      "draw": [
+       "M 7 8 L 9 10 M 11 12 L 13 14",
+       "E 19 20 21 22 23"
+      ],
+      "no_fill": "0",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "26 27 28 29 4",
+        "text": "A1",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "30 31 28 29 4",
+        "text": "A2",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 3,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "19 20 24 25 4",
+        "text": "TR",
+        "style": {
+         "fontsize": 12,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "A1",
+        "x": 15,
+        "y": 16,
+        "dir": "left"
+       },
+       {
+        "id": "A2",
+        "x": 17,
+        "y": 18,
+        "dir": "right"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 96,
+       "height": 48
+      },
+      "libraryview": {
+       "scale": true,
+       "width": 60,
+       "height": 30
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"timer-on-delay\",\"letter\":\"TR\",\"number\":\"\",\"name\":\"On-delay timer\",\"properties\":{},\"ports\":{\"A1\":{\"name\":\"A1\",\"kind\":\"other\",\"side\":\"left\"},\"A2\":{\"name\":\"A2\",\"kind\":\"other\",\"side\":\"right\"}},\"real\":{\"width\":18,\"height\":85},\"picture\":\"symbol\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "time relay coil ton"
+     },
+     "params": {
+      "width": 96,
+      "height": 48
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ansi.contactno",
+      "name": "Normally open contact",
+      "data": [
+       "0",
+       "-h*0.5-9",
+       "96",
+       "16",
+       "-a",
+       "0",
+       "h*0.5+9",
+       "-w*0.5",
+       "0",
+       "-w*0.0625",
+       "0",
+       "w*0.0625",
+       "0",
+       "w*0.5",
+       "0",
+       "-w*0.5",
+       "0",
+       "w*0.5",
+       "0",
+       "-w*0.0625",
+       "-h*0.25",
+       "-w*0.0625",
+       "h*0.25",
+       "w*0.0625",
+       "-h*0.25",
+       "w*0.0625",
+       "h*0.25",
+       "-w*0.5+17",
+       "-8-6*sin(a)*sin(a)",
+       "20",
+       "11",
+       "w*0.5-17",
+       "-8-6*sin(a)*sin(a)"
+      ],
+      "draw": [
+       "M 7 8 L 9 10 M 11 12 L 13 14",
+       "M 19 20 L 21 22 M 23 24 L 25 26"
+      ],
+      "no_fill": "0 1",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "27 28 29 30 4",
+        "text": "13",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "31 32 29 30 4",
+        "text": "14",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 3,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "t13",
+        "x": 15,
+        "y": 16,
+        "dir": "left"
+       },
+       {
+        "id": "t14",
+        "x": 17,
+        "y": 18,
+        "dir": "right"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 96,
+       "height": 48
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"contact-normally-open\",\"letter\":\"CR\",\"number\":\"\",\"name\":\"Normally open contact\",\"properties\":{},\"ports\":{\"t13\":{\"name\":\"13\",\"kind\":\"relay\",\"side\":\"left\"},\"t14\":{\"name\":\"14\",\"kind\":\"relay\",\"side\":\"right\"}},\"picture\":\"symbol\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "make contact no auxiliary"
+     },
+     "params": {
+      "width": 96,
+      "height": 48
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ansi.contactnc",
+      "name": "Normally closed contact",
+      "data": [
+       "0",
+       "-h*0.5-9",
+       "96",
+       "16",
+       "-a",
+       "0",
+       "h*0.5+9",
+       "-w*0.5",
+       "0",
+       "-w*0.0625",
+       "0",
+       "w*0.0625",
+       "0",
+       "w*0.5",
+       "0",
+       "-w*0.5",
+       "0",
+       "w*0.5",
+       "0",
+       "-w*0.0625",
+       "-h*0.25",
+       "-w*0.0625",
+       "h*0.25",
+       "w*0.0625",
+       "-h*0.25",
+       "w*0.0625",
+       "h*0.25",
+       "-w*0.125",
+       "h*0.27083",
+       "w*0.125",
+       "-h*0.27083",
+       "-w*0.5+17",
+       "-8-6*sin(a)*sin(a)",
+       "20",
+       "11",
+       "w*0.5-17",
+       "-8-6*sin(a)*sin(a)"
+      ],
+      "draw": [
+       "M 7 8 L 9 10 M 11 12 L 13 14",
+       "M 19 20 L 21 22 M 23 24 L 25 26",
+       "M 27 28 L 29 30"
+      ],
+      "no_fill": "0 1 2",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "31 32 33 34 4",
+        "text": "21",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "35 36 33 34 4",
+        "text": "22",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 3,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "t21",
+        "x": 15,
+        "y": 16,
+        "dir": "left"
+       },
+       {
+        "id": "t22",
+        "x": 17,
+        "y": 18,
+        "dir": "right"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 96,
+       "height": 48
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"contact-normally-closed\",\"letter\":\"CR\",\"number\":\"\",\"name\":\"Normally closed contact\",\"properties\":{},\"ports\":{\"t21\":{\"name\":\"21\",\"kind\":\"relay\",\"side\":\"left\"},\"t22\":{\"name\":\"22\",\"kind\":\"relay\",\"side\":\"right\"}},\"picture\":\"symbol\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "break contact nc auxiliary"
+     },
+     "params": {
+      "width": 96,
+      "height": 48
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ansi.contactco",
+      "name": "Changeover contact",
+      "data": [
+       "0",
+       "-h*0.5-9",
+       "96",
+       "16",
+       "-a",
+       "0",
+       "h*0.5+9",
+       "-w*0.5",
+       "0",
+       "-w*0.27083",
+       "0",
+       "-w*0.27083",
+       "-h*0.25",
+       "-w*0.27083",
+       "h*0.25",
+       "-w*0.0625",
+       "-h*0.25",
+       "w*0.0625",
+       "-h*0.25",
+       "w*0.5",
+       "-h*0.25",
+       "-w*0.0625",
+       "-h*0.375",
+       "-w*0.0625",
+       "-h*0.125",
+       "w*0.0625",
+       "-h*0.375",
+       "w*0.0625",
+       "-h*0.125",
+       "-w*0.0625",
+       "h*0.25",
+       "w*0.0625",
+       "h*0.25",
+       "w*0.5",
+       "h*0.25",
+       "-w*0.0625",
+       "h*0.125",
+       "-w*0.0625",
+       "h*0.375",
+       "w*0.0625",
+       "h*0.125",
+       "w*0.0625",
+       "h*0.375",
+       "-w*0.125",
+       "-h*0.11458",
+       "w*0.125",
+       "-h*0.38542",
+       "-w*0.5",
+       "0",
+       "w*0.5",
+       "-h*0.25",
+       "w*0.5",
+       "h*0.25",
+       "-w*0.5+17",
+       "-8-6*sin(a)*sin(a)",
+       "20",
+       "11",
+       "w*0.5-17",
+       "-h*0.25-8-6*sin(a)*sin(a)",
+       "w*0.5-17",
+       "h*0.25-8-6*sin(a)*sin(a)"
+      ],
+      "draw": [
+       "M 7 8 L 9 10 M 11 12 L 13 14",
+       "M 11 12 L 15 16 M 17 18 L 19 20 M 21 22 L 23 24 M 25 26 L 27 28",
+       "M 13 14 L 29 30 M 31 32 L 33 34 M 35 36 L 37 38 M 39 40 L 41 42",
+       "M 43 44 L 45 46"
+      ],
+      "no_fill": "0 1 2 3",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "53 54 55 56 4",
+        "text": "11",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "57 58 55 56 4",
+        "text": "12",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 3,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "59 60 55 56 4",
+        "text": "14",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 3,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "t11",
+        "x": 47,
+        "y": 48,
+        "dir": "left"
+       },
+       {
+        "id": "t12",
+        "x": 49,
+        "y": 50,
+        "dir": "right"
+       },
+       {
+        "id": "t14",
+        "x": 51,
+        "y": 52,
+        "dir": "right"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 96,
+       "height": 96
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"contact-changeover\",\"letter\":\"CR\",\"number\":\"\",\"name\":\"Changeover contact\",\"properties\":{},\"ports\":{\"t11\":{\"name\":\"11\",\"kind\":\"relay\",\"side\":\"left\"},\"t12\":{\"name\":\"12\",\"kind\":\"relay\",\"side\":\"right\"},\"t14\":{\"name\":\"14\",\"kind\":\"relay\",\"side\":\"right\"}},\"picture\":\"symbol\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "form c spdt transfer"
+     },
+     "params": {
+      "width": 96,
+      "height": 96
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ansi.buttonno",
+      "name": "Normally open push button",
+      "data": [
+       "0",
+       "-h*0.5-12",
+       "96",
+       "16",
+       "-a",
+       "0",
+       "h*0.5+9",
+       "-w*0.5",
+       "0",
+       "-w*0.20833",
+       "0",
+       "w*0.20833",
+       "0",
+       "w*0.5",
+       "0",
+       "-w*0.5",
+       "0",
+       "w*0.5",
+       "0",
+       "-w*0.17708",
+       "0",
+       "w*0.0625",
+       "h*0.125",
+       "0",
+       "w*0.17708",
+       "0",
+       "-w*0.20833",
+       "-h*0.20833",
+       "w*0.20833",
+       "-h*0.20833",
+       "0",
+       "-h*0.20833",
+       "0",
+       "-h*0.45833",
+       "-w*0.08333",
+       "-h*0.45833",
+       "w*0.08333",
+       "-h*0.45833",
+       "-w*0.5+17",
+       "-8-6*sin(a)*sin(a)",
+       "20",
+       "11",
+       "w*0.5-17",
+       "-8-6*sin(a)*sin(a)"
+      ],
+      "draw": [
+       "M 7 8 L 9 10 M 11 12 L 13 14",
+       {
+        "path": "E 19 20 21 22 23",
+        "style": {
+         "strokewidth": 1.4
+        }
+       },
+       {
+        "path": "E 24 25 21 22 23",
+        "style": {
+         "strokewidth": 1.4
+        }
+       },
+       "M 26 27 L 28 29 M 30 31 L 32 33 M 34 35 L 36 37"
+      ],
+      "no_fill": "0 3",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "38 39 40 41 4",
+        "text": "13",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "42 43 40 41 4",
+        "text": "14",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 3,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "t13",
+        "x": 15,
+        "y": 16,
+        "dir": "left"
+       },
+       {
+        "id": "t14",
+        "x": 17,
+        "y": 18,
+        "dir": "right"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 96,
+       "height": 48
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"push-button-normally-open\",\"letter\":\"PB\",\"number\":\"\",\"name\":\"Normally open push button\",\"properties\":{},\"ports\":{\"t13\":{\"name\":\"13\",\"kind\":\"other\",\"side\":\"left\"},\"t14\":{\"name\":\"14\",\"kind\":\"other\",\"side\":\"right\"}},\"picture\":\"symbol\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "start pushbutton momentary"
+     },
+     "params": {
+      "width": 96,
+      "height": 48
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ansi.buttonnc",
+      "name": "Normally closed push button",
+      "data": [
+       "0",
+       "-h*0.5-9",
+       "96",
+       "16",
+       "-a",
+       "0",
+       "h*0.5+9",
+       "-w*0.5",
+       "0",
+       "-w*0.20833",
+       "0",
+       "w*0.20833",
+       "0",
+       "w*0.5",
+       "0",
+       "-w*0.5",
+       "0",
+       "w*0.5",
+       "0",
+       "-w*0.17708",
+       "0",
+       "w*0.0625",
+       "h*0.125",
+       "0",
+       "w*0.17708",
+       "0",
+       "-w*0.20833",
+       "h*0.08333",
+       "w*0.20833",
+       "h*0.08333",
+       "0",
+       "h*0.08333",
+       "0",
+       "-h*0.29167",
+       "-w*0.08333",
+       "-h*0.29167",
+       "w*0.08333",
+       "-h*0.29167",
+       "-w*0.5+17",
+       "-8-6*sin(a)*sin(a)",
+       "20",
+       "11",
+       "w*0.5-17",
+       "-8-6*sin(a)*sin(a)"
+      ],
+      "draw": [
+       "M 7 8 L 9 10 M 11 12 L 13 14",
+       {
+        "path": "E 19 20 21 22 23",
+        "style": {
+         "strokewidth": 1.4
+        }
+       },
+       {
+        "path": "E 24 25 21 22 23",
+        "style": {
+         "strokewidth": 1.4
+        }
+       },
+       "M 26 27 L 28 29 M 30 31 L 32 33 M 34 35 L 36 37"
+      ],
+      "no_fill": "0 3",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "38 39 40 41 4",
+        "text": "21",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "42 43 40 41 4",
+        "text": "22",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 3,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "t21",
+        "x": 15,
+        "y": 16,
+        "dir": "left"
+       },
+       {
+        "id": "t22",
+        "x": 17,
+        "y": 18,
+        "dir": "right"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 96,
+       "height": 48
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"push-button-normally-closed\",\"letter\":\"PB\",\"number\":\"\",\"name\":\"Normally closed push button\",\"properties\":{},\"ports\":{\"t21\":{\"name\":\"21\",\"kind\":\"other\",\"side\":\"left\"},\"t22\":{\"name\":\"22\",\"kind\":\"other\",\"side\":\"right\"}},\"picture\":\"symbol\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "stop pushbutton momentary"
+     },
+     "params": {
+      "width": 96,
+      "height": 48
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ansi.estop",
+      "name": "Emergency stop",
+      "data": [
+       "0",
+       "-h*0.5-12",
+       "96",
+       "16",
+       "-a",
+       "0",
+       "h*0.5+9",
+       "-w*0.5",
+       "0",
+       "-w*0.20833",
+       "0",
+       "w*0.20833",
+       "0",
+       "w*0.5",
+       "0",
+       "-w*0.5",
+       "0",
+       "w*0.5",
+       "0",
+       "-w*0.17708",
+       "0",
+       "w*0.0625",
+       "h*0.125",
+       "0",
+       "w*0.17708",
+       "0",
+       "-w*0.20833",
+       "h*0.08333",
+       "w*0.20833",
+       "h*0.08333",
+       "0",
+       "h*0.08333",
+       "0",
+       "-h*0.25",
+       "-w*0.125",
+       "-h*0.25",
+       "-w*0.125",
+       "-h*0.52083",
+       "w*0.125",
+       "-h*0.52083",
+       "w*0.125",
+       "-h*0.25",
+       "-w*0.5+17",
+       "-8-6*sin(a)*sin(a)",
+       "20",
+       "11",
+       "w*0.5-17",
+       "-8-6*sin(a)*sin(a)"
+      ],
+      "draw": [
+       "M 7 8 L 9 10 M 11 12 L 13 14",
+       {
+        "path": "E 19 20 21 22 23",
+        "style": {
+         "strokewidth": 1.4
+        }
+       },
+       {
+        "path": "E 24 25 21 22 23",
+        "style": {
+         "strokewidth": 1.4
+        }
+       },
+       "M 26 27 L 28 29 M 30 31 L 32 33",
+       "M 34 35 C 36 37 38 39 40 41 Z"
+      ],
+      "no_fill": "0 3",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "42 43 44 45 4",
+        "text": "21",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "46 47 44 45 4",
+        "text": "22",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 3,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "t21",
+        "x": 15,
+        "y": 16,
+        "dir": "left"
+       },
+       {
+        "id": "t22",
+        "x": 17,
+        "y": 18,
+        "dir": "right"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 96,
+       "height": 48
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"emergency-stop\",\"letter\":\"PB\",\"number\":\"\",\"name\":\"Emergency stop\",\"properties\":{},\"ports\":{\"t21\":{\"name\":\"21\",\"kind\":\"other\",\"side\":\"left\"},\"t22\":{\"name\":\"22\",\"kind\":\"other\",\"side\":\"right\"}},\"picture\":\"symbol\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "e-stop mushroom safety"
+     },
+     "params": {
+      "width": 96,
+      "height": 48
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ansi.selector",
+      "name": "Selector switch",
+      "data": [
+       "0",
+       "-h*0.5-12",
+       "96",
+       "16",
+       "-a",
+       "0",
+       "h*0.5+9",
+       "-w*0.5",
+       "-h*0.25",
+       "-w*0.20833",
+       "-h*0.25",
+       "w*0.20833",
+       "-h*0.25",
+       "w*0.5",
+       "-h*0.25",
+       "-w*0.5",
+       "-h*0.25",
+       "w*0.5",
+       "-h*0.25",
+       "-w*0.17708",
+       "-h*0.25",
+       "w*0.0625",
+       "h*0.0625",
+       "0",
+       "w*0.17708",
+       "-h*0.25",
+       "-w*0.5",
+       "h*0.25",
+       "-w*0.20833",
+       "h*0.25",
+       "w*0.20833",
+       "h*0.25",
+       "w*0.5",
+       "h*0.25",
+       "-w*0.5",
+       "h*0.25",
+       "w*0.5",
+       "h*0.25",
+       "-w*0.17708",
+       "h*0.25",
+       "w*0.17708",
+       "h*0.25",
+       "-w*0.20833",
+       "-h*0.34375",
+       "w*0.20833",
+       "-h*0.34375",
+       "-w*0.20833",
+       "h*0.15625",
+       "w*0.20833",
+       "h*0.15625",
+       "0",
+       "-h*0.34375",
+       "0",
+       "-h*0.42708",
+       "-w*0.07292",
+       "-h*0.48958",
+       "w*0.07292",
+       "-h*0.36458",
+       "0",
+       "h*0.15625",
+       "-w*0.5+17",
+       "-h*0.25-8-6*sin(a)*sin(a)",
+       "20",
+       "11",
+       "w*0.5-17",
+       "-h*0.25-8-6*sin(a)*sin(a)",
+       "-w*0.5+17",
+       "h*0.25-8-6*sin(a)*sin(a)",
+       "w*0.5-17",
+       "h*0.25-8-6*sin(a)*sin(a)"
+      ],
+      "draw": [
+       "M 7 8 L 9 10 M 11 12 L 13 14",
+       {
+        "path": "E 19 20 21 22 23",
+        "style": {
+         "strokewidth": 1.4
+        }
+       },
+       {
+        "path": "E 24 25 21 22 23",
+        "style": {
+         "strokewidth": 1.4
+        }
+       },
+       "M 26 27 L 28 29 M 30 31 L 32 33",
+       {
+        "path": "E 38 39 21 22 23",
+        "style": {
+         "strokewidth": 1.4
+        }
+       },
+       {
+        "path": "E 40 41 21 22 23",
+        "style": {
+         "strokewidth": 1.4
+        }
+       },
+       "M 42 43 L 44 45 M 46 47 L 48 49 M 50 51 L 52 53 M 54 55 L 56 57",
+       {
+        "path": "M 50 51 L 58 59",
+        "style": {
+         "strokewidth": 1.2,
+         "dasharray": [
+          4,
+          3
+         ],
+         "dashpatternphase": 0
+        }
+       }
+      ],
+      "no_fill": "0 3 6 7",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "60 61 62 63 4",
+        "text": "13",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "64 65 62 63 4",
+        "text": "14",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 3,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "66 67 62 63 4",
+        "text": "23",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "68 69 62 63 4",
+        "text": "24",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 3,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "t13",
+        "x": 15,
+        "y": 16,
+        "dir": "left"
+       },
+       {
+        "id": "t14",
+        "x": 17,
+        "y": 18,
+        "dir": "right"
+       },
+       {
+        "id": "t23",
+        "x": 34,
+        "y": 35,
+        "dir": "left"
+       },
+       {
+        "id": "t24",
+        "x": 36,
+        "y": 37,
+        "dir": "right"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 96,
+       "height": 96
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"selector-switch\",\"letter\":\"SS\",\"number\":\"\",\"name\":\"Selector switch\",\"properties\":{},\"ports\":{\"t13\":{\"name\":\"13\",\"kind\":\"other\",\"side\":\"left\"},\"t14\":{\"name\":\"14\",\"kind\":\"other\",\"side\":\"right\"},\"t23\":{\"name\":\"23\",\"kind\":\"other\",\"side\":\"left\"},\"t24\":{\"name\":\"24\",\"kind\":\"other\",\"side\":\"right\"}},\"picture\":\"symbol\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "rotary three position hand off auto"
+     },
+     "params": {
+      "width": 96,
+      "height": 96
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ansi.limit",
+      "name": "Limit switch",
+      "data": [
+       "0",
+       "-h*0.5-9",
+       "96",
+       "16",
+       "-a",
+       "0",
+       "h*0.5+9",
+       "-w*0.5",
+       "0",
+       "-w*0.20833",
+       "0",
+       "w*0.20833",
+       "0",
+       "w*0.5",
+       "0",
+       "-w*0.5",
+       "0",
+       "w*0.5",
+       "0",
+       "-w*0.17708",
+       "0",
+       "w*0.0625",
+       "h*0.125",
+       "0",
+       "w*0.17708",
+       "0",
+       "-w*0.14583",
+       "h*0.02083",
+       "w*0.20833",
+       "h*0.29167",
+       "-w*0.03125",
+       "h*0.10833",
+       "w*0.09375",
+       "h*0.20417",
+       "w*0.01042",
+       "h*0.35417",
+       "-w*0.5+17",
+       "-8-6*sin(a)*sin(a)",
+       "20",
+       "11",
+       "w*0.5-17",
+       "-8-6*sin(a)*sin(a)"
+      ],
+      "draw": [
+       "M 7 8 L 9 10 M 11 12 L 13 14",
+       {
+        "path": "E 19 20 21 22 23",
+        "style": {
+         "strokewidth": 1.4
+        }
+       },
+       {
+        "path": "E 24 25 21 22 23",
+        "style": {
+         "strokewidth": 1.4
+        }
+       },
+       "M 26 27 L 28 29",
+       {
+        "path": "M 30 31 L 32 33 L 34 35 Z",
+        "style": {
+         "strokewidth": 1.4
+        }
+       }
+      ],
+      "no_fill": "0 3",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "36 37 38 39 4",
+        "text": "13",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "40 41 38 39 4",
+        "text": "14",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 3,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "t13",
+        "x": 15,
+        "y": 16,
+        "dir": "left"
+       },
+       {
+        "id": "t14",
+        "x": 17,
+        "y": 18,
+        "dir": "right"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 96,
+       "height": 48
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"limit-switch\",\"letter\":\"LS\",\"number\":\"\",\"name\":\"Limit switch\",\"properties\":{},\"ports\":{\"t13\":{\"name\":\"13\",\"kind\":\"other\",\"side\":\"left\"},\"t14\":{\"name\":\"14\",\"kind\":\"other\",\"side\":\"right\"}},\"picture\":\"symbol\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "position switch door machine"
+     },
+     "params": {
+      "width": 96,
+      "height": 48
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ansi.switch",
+      "name": "Switch",
+      "data": [
+       "0",
+       "-h*0.5-9",
+       "96",
+       "16",
+       "-a",
+       "0",
+       "h*0.5+9",
+       "-w*0.5",
+       "0",
+       "-w*0.20833",
+       "0",
+       "w*0.20833",
+       "0",
+       "w*0.5",
+       "0",
+       "-w*0.5",
+       "0",
+       "w*0.5",
+       "0",
+       "-w*0.17708",
+       "0",
+       "w*0.0625",
+       "h*0.125",
+       "0",
+       "w*0.17708",
+       "0",
+       "-w*0.14583",
+       "-h*0.02083",
+       "w*0.15625",
+       "-h*0.3125",
+       "-w*0.5+17",
+       "-8-6*sin(a)*sin(a)",
+       "20",
+       "11",
+       "w*0.5-17",
+       "-8-6*sin(a)*sin(a)"
+      ],
+      "draw": [
+       "M 7 8 L 9 10 M 11 12 L 13 14",
+       {
+        "path": "E 19 20 21 22 23",
+        "style": {
+         "strokewidth": 1.4
+        }
+       },
+       {
+        "path": "E 24 25 21 22 23",
+        "style": {
+         "strokewidth": 1.4
+        }
+       },
+       "M 26 27 L 28 29"
+      ],
+      "no_fill": "0 3",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "30 31 32 33 4",
+        "text": "1",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "34 35 32 33 4",
+        "text": "2",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 3,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "t1",
+        "x": 15,
+        "y": 16,
+        "dir": "left"
+       },
+       {
+        "id": "t2",
+        "x": 17,
+        "y": 18,
+        "dir": "right"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 96,
+       "height": 48
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"switch\",\"letter\":\"SW\",\"number\":\"\",\"name\":\"Switch\",\"properties\":{},\"ports\":{\"t1\":{\"name\":\"1\",\"kind\":\"other\",\"side\":\"left\"},\"t2\":{\"name\":\"2\",\"kind\":\"other\",\"side\":\"right\"}},\"picture\":\"symbol\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "single pole toggle on off spst"
+     },
+     "params": {
+      "width": 96,
+      "height": 48
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ansi.lamp",
+      "name": "Indicator light",
+      "data": [
+       "0",
+       "-h*0.5-9",
+       "96",
+       "16",
+       "-a",
+       "0",
+       "h*0.5+9",
+       "-w*0.5",
+       "0",
+       "-w*0.14583",
+       "0",
+       "w*0.14583",
+       "0",
+       "w*0.5",
+       "0",
+       "-w*0.5",
+       "0",
+       "w*0.5",
+       "0",
+       "0",
+       "0",
+       "w*0.29167",
+       "h*0.58333",
+       "0",
+       "-w*0.10417",
+       "-h*0.20833",
+       "-w*0.16667",
+       "-h*0.33333",
+       "w*0.10417",
+       "-h*0.20833",
+       "w*0.16667",
+       "-h*0.33333",
+       "-w*0.10417",
+       "h*0.20833",
+       "-w*0.16667",
+       "h*0.33333",
+       "w*0.10417",
+       "h*0.20833",
+       "w*0.16667",
+       "h*0.33333",
+       "-w*0.5+17",
+       "-8-6*sin(a)*sin(a)",
+       "20",
+       "11",
+       "w*0.5-17",
+       "-8-6*sin(a)*sin(a)"
+      ],
+      "draw": [
+       "M 7 8 L 9 10 M 11 12 L 13 14",
+       "E 19 20 21 22 23",
+       "M 24 25 L 26 27 M 28 29 L 30 31 M 32 33 L 34 35 M 36 37 L 38 39"
+      ],
+      "no_fill": "0 2",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "40 41 42 43 4",
+        "text": "X1",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "44 45 42 43 4",
+        "text": "X2",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 3,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "X1",
+        "x": 15,
+        "y": 16,
+        "dir": "left"
+       },
+       {
+        "id": "X2",
+        "x": 17,
+        "y": 18,
+        "dir": "right"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 96,
+       "height": 48
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"indicator-light\",\"letter\":\"LT\",\"number\":\"\",\"name\":\"Indicator light\",\"properties\":{},\"ports\":{\"X1\":{\"name\":\"X1\",\"kind\":\"other\",\"side\":\"left\"},\"X2\":{\"name\":\"X2\",\"kind\":\"other\",\"side\":\"right\"}},\"picture\":\"symbol\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "lamp signal pilot light"
+     },
+     "params": {
+      "width": 96,
+      "height": 48
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ansi.horn",
+      "name": "Horn",
+      "data": [
+       "0",
+       "-h*0.5-12",
+       "96",
+       "16",
+       "-a",
+       "0",
+       "h*0.5+9",
+       "-w*0.5",
+       "0",
+       "-w*0.125",
+       "0",
+       "w*0.125",
+       "0",
+       "w*0.5",
+       "0",
+       "-w*0.5",
+       "0",
+       "w*0.5",
+       "0",
+       "-w*0.125",
+       "-h*0.125",
+       "w*0.125",
+       "-h*0.125",
+       "w*0.125",
+       "h*0.125",
+       "-w*0.125",
+       "h*0.125",
+       "-w*0.22917",
+       "-h*0.45833",
+       "w*0.22917",
+       "-h*0.45833",
+       "-w*0.5+17",
+       "-8-6*sin(a)*sin(a)",
+       "20",
+       "11",
+       "w*0.5-17",
+       "-8-6*sin(a)*sin(a)"
+      ],
+      "draw": [
+       "M 7 8 L 9 10 M 11 12 L 13 14",
+       "M 19 20 L 21 22 L 23 24 L 25 26 Z",
+       "M 19 20 L 27 28 L 29 30 L 21 22 Z"
+      ],
+      "no_fill": "0",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "31 32 33 34 4",
+        "text": "1",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "35 36 33 34 4",
+        "text": "2",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 3,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "t1",
+        "x": 15,
+        "y": 16,
+        "dir": "left"
+       },
+       {
+        "id": "t2",
+        "x": 17,
+        "y": 18,
+        "dir": "right"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 96,
+       "height": 48
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"horn\",\"letter\":\"AH\",\"number\":\"\",\"name\":\"Horn\",\"properties\":{},\"ports\":{\"t1\":{\"name\":\"1\",\"kind\":\"other\",\"side\":\"left\"},\"t2\":{\"name\":\"2\",\"kind\":\"other\",\"side\":\"right\"}},\"picture\":\"symbol\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "sounder siren alarm"
+     },
+     "params": {
+      "width": 96,
+      "height": 48
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ansi.motor3",
+      "name": "3-phase motor",
+      "data": [
+       "w*0.5+42-8*sin(a)",
+       "-8*cos(a)",
+       "76",
+       "16",
+       "-a",
+       "w*0.5+42+8*sin(a)",
+       "8*cos(a)",
+       "-w*0.4",
+       "-h*0.5",
+       "-w*0.4",
+       "h*0.02083",
+       "-w*0.21667",
+       "h*0.02083",
+       "0",
+       "-h*0.5",
+       "0",
+       "-h*0.25",
+       "w*0.4",
+       "-h*0.5",
+       "w*0.4",
+       "h*0.02083",
+       "w*0.21667",
+       "h*0.02083",
+       "0",
+       "h*0.29167",
+       "0",
+       "h*0.5",
+       "0",
+       "h*0.02083",
+       "w*0.43333",
+       "h*0.54167",
+       "0",
+       "40",
+       "36",
+       "-w*0.4",
+       "-h*0.5",
+       "0",
+       "-h*0.5",
+       "w*0.4",
+       "-h*0.5",
+       "0",
+       "h*0.5",
+       "-w*0.4+16",
+       "-h*0.5+13",
+       "20",
+       "11",
+       "16",
+       "-h*0.5+13",
+       "w*0.4+16",
+       "-h*0.5+13",
+       "16",
+       "h*0.5-13"
+      ],
+      "draw": [
+       "M 7 8 L 9 10 L 11 12 M 13 14 L 15 16 M 17 18 L 19 20 L 21 22 M 23 24 L 25 26",
+       "E 27 28 29 30 31"
+      ],
+      "no_fill": "0",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "42 43 44 45 4",
+        "text": "T1",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "46 47 44 45 4",
+        "text": "T2",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "48 49 44 45 4",
+        "text": "T3",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "50 51 44 45 4",
+        "text": "GND",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "27 28 32 33 4",
+        "text": "MTR",
+        "style": {
+         "fontsize": 14,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "U",
+        "x": 34,
+        "y": 35,
+        "dir": "up"
+       },
+       {
+        "id": "V",
+        "x": 36,
+        "y": 37,
+        "dir": "up"
+       },
+       {
+        "id": "W",
+        "x": 38,
+        "y": 39,
+        "dir": "up"
+       },
+       {
+        "id": "PE",
+        "x": 40,
+        "y": 41,
+        "dir": "down"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 120,
+       "height": 96
+      },
+      "libraryview": {
+       "scale": true,
+       "width": 80,
+       "height": 64
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"motor-3-phase\",\"letter\":\"MTR\",\"number\":\"\",\"name\":\"3-phase motor\",\"properties\":{},\"ports\":{\"U\":{\"name\":\"T1\",\"kind\":\"power\",\"side\":\"top\"},\"V\":{\"name\":\"T2\",\"kind\":\"power\",\"side\":\"top\"},\"W\":{\"name\":\"T3\",\"kind\":\"power\",\"side\":\"top\"},\"PE\":{\"name\":\"GND\",\"kind\":\"ground\",\"side\":\"bottom\"}},\"picture\":\"symbol\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "three phase induction drive"
+     },
+     "params": {
+      "width": 120,
+      "height": 96
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ansi.motor1",
+      "name": "Single-phase motor",
+      "data": [
+       "w*0.5+42-8*sin(a)",
+       "-8*cos(a)",
+       "76",
+       "16",
+       "-a",
+       "w*0.5+42+8*sin(a)",
+       "8*cos(a)",
+       "-w*0.33333",
+       "-h*0.5",
+       "-w*0.33333",
+       "-h*0.08333",
+       "w*0.33333",
+       "-h*0.5",
+       "w*0.33333",
+       "-h*0.08333",
+       "0",
+       "h*0.29167",
+       "0",
+       "h*0.5",
+       "0",
+       "h*0.02083",
+       "w*0.72222",
+       "h*0.54167",
+       "0",
+       "40",
+       "36",
+       "-w*0.33333",
+       "-h*0.5",
+       "w*0.33333",
+       "-h*0.5",
+       "0",
+       "h*0.5",
+       "-w*0.33333+16",
+       "-h*0.5+13",
+       "20",
+       "11",
+       "w*0.33333+16",
+       "-h*0.5+13",
+       "16",
+       "h*0.5-13"
+      ],
+      "draw": [
+       "M 7 8 L 9 10 M 11 12 L 13 14 M 15 16 L 17 18",
+       "E 19 20 21 22 23"
+      ],
+      "no_fill": "0",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "32 33 34 35 4",
+        "text": "L",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "36 37 34 35 4",
+        "text": "N",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "38 39 34 35 4",
+        "text": "GND",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "19 20 24 25 4",
+        "text": "MTR",
+        "style": {
+         "fontsize": 14,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "L",
+        "x": 26,
+        "y": 27,
+        "dir": "up"
+       },
+       {
+        "id": "N",
+        "x": 28,
+        "y": 29,
+        "dir": "up"
+       },
+       {
+        "id": "PE",
+        "x": 30,
+        "y": 31,
+        "dir": "down"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 72,
+       "height": 96
+      },
+      "libraryview": {
+       "scale": true,
+       "width": 48,
+       "height": 64
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"motor-1-phase\",\"letter\":\"MTR\",\"number\":\"\",\"name\":\"Single-phase motor\",\"properties\":{},\"ports\":{\"L\":{\"name\":\"L\",\"kind\":\"power\",\"side\":\"top\"},\"N\":{\"name\":\"N\",\"kind\":\"power\",\"side\":\"top\"},\"PE\":{\"name\":\"GND\",\"kind\":\"ground\",\"side\":\"bottom\"}},\"picture\":\"symbol\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "one phase fan pump"
+     },
+     "params": {
+      "width": 72,
+      "height": 96
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ansi.heater",
+      "name": "Heater",
+      "data": [
+       "0",
+       "-h*0.5-9",
+       "96",
+       "16",
+       "-a",
+       "0",
+       "h*0.5+9",
+       "-w*0.5",
+       "0",
+       "-w*0.21875",
+       "0",
+       "-w*0.18229",
+       "-h*0.1875",
+       "-w*0.10938",
+       "h*0.1875",
+       "-w*0.03646",
+       "-h*0.1875",
+       "w*0.03646",
+       "h*0.1875",
+       "w*0.10938",
+       "-h*0.1875",
+       "w*0.18229",
+       "h*0.1875",
+       "w*0.21875",
+       "0",
+       "w*0.5",
+       "0",
+       "-w*0.5",
+       "0",
+       "w*0.5",
+       "0",
+       "-w*0.5+17",
+       "-8-6*sin(a)*sin(a)",
+       "20",
+       "11",
+       "w*0.5-17",
+       "-8-6*sin(a)*sin(a)"
+      ],
+      "draw": [
+       "M 7 8 L 9 10 L 11 12 L 13 14 L 15 16 L 17 18 L 19 20 L 21 22 L 23 24 L 25 26"
+      ],
+      "no_fill": "0",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "31 32 33 34 4",
+        "text": "1",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "35 36 33 34 4",
+        "text": "2",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 3,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "t1",
+        "x": 27,
+        "y": 28,
+        "dir": "left"
+       },
+       {
+        "id": "t2",
+        "x": 29,
+        "y": 30,
+        "dir": "right"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 96,
+       "height": 48
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"heater\",\"letter\":\"HTR\",\"number\":\"\",\"name\":\"Heater\",\"properties\":{},\"ports\":{\"t1\":{\"name\":\"1\",\"kind\":\"power\",\"side\":\"left\"},\"t2\":{\"name\":\"2\",\"kind\":\"power\",\"side\":\"right\"}},\"picture\":\"symbol\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "heating element resistor"
+     },
+     "params": {
+      "width": 96,
+      "height": 48
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ansi.transformer",
+      "name": "Transformer",
+      "data": [
+       "w*0.5+42-8*sin(a)",
+       "-8*cos(a)",
+       "76",
+       "16",
+       "-a",
+       "w*0.5+42+8*sin(a)",
+       "8*cos(a)",
+       "-w*0.33333",
+       "-h*0.5",
+       "-w*0.33333",
+       "-h*0.14583",
+       "w*0.33333",
+       "-h*0.5",
+       "w*0.33333",
+       "-h*0.14583",
+       "-w*0.33333",
+       "h*0.14583",
+       "-w*0.33333",
+       "h*0.5",
+       "w*0.33333",
+       "h*0.14583",
+       "w*0.33333",
+       "h*0.5",
+       "-w*0.33333",
+       "-h*0.05208",
+       "-w*0.16667",
+       "-h*0.05208",
+       "-w*0.16667",
+       "-h*0.14583",
+       "0",
+       "-h*0.05208",
+       "0",
+       "-h*0.14583",
+       "w*0.16667",
+       "-h*0.05208",
+       "w*0.16667",
+       "-h*0.14583",
+       "w*0.33333",
+       "-h*0.05208",
+       "-w*0.33333",
+       "h*0.05208",
+       "-w*0.16667",
+       "h*0.05208",
+       "-w*0.16667",
+       "h*0.14583",
+       "0",
+       "h*0.05208",
+       "0",
+       "h*0.14583",
+       "w*0.16667",
+       "h*0.05208",
+       "w*0.16667",
+       "h*0.14583",
+       "w*0.33333",
+       "h*0.05208",
+       "-w*0.33333",
+       "-h*0.5",
+       "w*0.33333",
+       "-h*0.5",
+       "-w*0.33333",
+       "h*0.5",
+       "w*0.33333",
+       "h*0.5",
+       "-w*0.30556",
+       "-h*0.02083",
+       "w*0.30556",
+       "-h*0.02083",
+       "-w*0.30556",
+       "h*0.02083",
+       "w*0.30556",
+       "h*0.02083",
+       "-w*0.33333+16",
+       "-h*0.5+13",
+       "20",
+       "11",
+       "w*0.33333+16",
+       "-h*0.5+13",
+       "-w*0.33333+16",
+       "h*0.5-13",
+       "w*0.33333+16",
+       "h*0.5-13"
+      ],
+      "draw": [
+       "M 7 8 L 9 10 M 11 12 L 13 14 M 15 16 L 17 18 M 19 20 L 21 22",
+       "M 9 10 C 23 24 25 26 27 28 C 25 26 29 30 31 32 C 29 30 33 34 35 36 C 33 34 37 38 13 14",
+       "M 15 16 C 39 40 41 42 43 44 C 41 42 45 46 47 48 C 45 46 49 50 51 52 C 49 50 53 54 19 20",
+       {
+        "path": "M 63 64 L 65 66 M 67 68 L 69 70",
+        "style": {
+         "strokewidth": 1.4
+        }
+       }
+      ],
+      "no_fill": "0 1 2 3",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "71 72 73 74 4",
+        "text": "H1",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "75 76 73 74 4",
+        "text": "H2",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "77 78 73 74 4",
+        "text": "X1",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "79 80 73 74 4",
+        "text": "X2",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "P1",
+        "x": 55,
+        "y": 56,
+        "dir": "up"
+       },
+       {
+        "id": "P2",
+        "x": 57,
+        "y": 58,
+        "dir": "up"
+       },
+       {
+        "id": "S1",
+        "x": 59,
+        "y": 60,
+        "dir": "down"
+       },
+       {
+        "id": "S2",
+        "x": 61,
+        "y": 62,
+        "dir": "down"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 72,
+       "height": 96
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"transformer\",\"letter\":\"T\",\"number\":\"\",\"name\":\"Transformer\",\"properties\":{},\"ports\":{\"P1\":{\"name\":\"H1\",\"kind\":\"power\",\"side\":\"top\"},\"P2\":{\"name\":\"H2\",\"kind\":\"power\",\"side\":\"top\"},\"S1\":{\"name\":\"X1\",\"kind\":\"power\",\"side\":\"bottom\"},\"S2\":{\"name\":\"X2\",\"kind\":\"power\",\"side\":\"bottom\"}},\"picture\":\"symbol\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "single phase control isolating"
+     },
+     "params": {
+      "width": 72,
+      "height": 96
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ansi.supply",
+      "name": "Power supply",
+      "data": [
+       "w*0.5+42-8*sin(a)",
+       "-8*cos(a)",
+       "76",
+       "16",
+       "-a",
+       "w*0.5+42+8*sin(a)",
+       "8*cos(a)",
+       "-w*0.46667",
+       "-h*0.25",
+       "w*0.46667",
+       "-h*0.25",
+       "w*0.46667",
+       "h*0.25",
+       "-w*0.46667",
+       "h*0.25",
+       "-w*0.4",
+       "-h*0.5",
+       "-w*0.4",
+       "-h*0.25",
+       "0",
+       "-h*0.5",
+       "0",
+       "-h*0.25",
+       "w*0.4",
+       "-h*0.5",
+       "w*0.4",
+       "-h*0.25",
+       "-w*0.2",
+       "h*0.25",
+       "-w*0.2",
+       "h*0.5",
+       "w*0.2",
+       "h*0.25",
+       "w*0.2",
+       "h*0.5",
+       "-w*0.4",
+       "-h*0.5",
+       "0",
+       "-h*0.5",
+       "w*0.4",
+       "-h*0.5",
+       "-w*0.2",
+       "h*0.5",
+       "w*0.2",
+       "h*0.5",
+       "-w*0.25",
+       "-h*0.10417",
+       "28",
+       "w*0.25",
+       "h*0.10417",
+       "-w*0.4+16",
+       "-h*0.5+13",
+       "20",
+       "11",
+       "16",
+       "-h*0.5+13",
+       "w*0.4+16",
+       "-h*0.5+13",
+       "-w*0.2+16",
+       "h*0.5-13",
+       "w*0.2+16",
+       "h*0.5-13"
+      ],
+      "draw": [
+       "M 7 8 L 9 10 L 11 12 L 13 14 Z",
+       "M 15 16 L 17 18 M 19 20 L 21 22 M 23 24 L 25 26 M 27 28 L 29 30 M 31 32 L 33 34",
+       "M 9 10 L 13 14"
+      ],
+      "no_fill": "1 2",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "50 51 52 53 4",
+        "text": "L",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "54 55 52 53 4",
+        "text": "N",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "56 57 52 53 4",
+        "text": "GND",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "58 59 52 53 4",
+        "text": "+",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "60 61 52 53 4",
+        "text": "−",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "45 46 47 3 4",
+        "text": "AC",
+        "style": {
+         "fontsize": 12,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "48 49 47 3 4",
+        "text": "DC",
+        "style": {
+         "fontsize": 12,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 1,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "L",
+        "x": 35,
+        "y": 36,
+        "dir": "up"
+       },
+       {
+        "id": "N",
+        "x": 37,
+        "y": 38,
+        "dir": "up"
+       },
+       {
+        "id": "PE",
+        "x": 39,
+        "y": 40,
+        "dir": "up"
+       },
+       {
+        "id": "plus",
+        "x": 41,
+        "y": 42,
+        "dir": "down"
+       },
+       {
+        "id": "minus",
+        "x": 43,
+        "y": 44,
+        "dir": "down"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 120,
+       "height": 96
+      },
+      "libraryview": {
+       "scale": true,
+       "width": 80,
+       "height": 64
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"power-supply\",\"letter\":\"PS\",\"number\":\"\",\"name\":\"Power supply\",\"properties\":{},\"ports\":{\"L\":{\"name\":\"L\",\"kind\":\"power\",\"side\":\"top\"},\"N\":{\"name\":\"N\",\"kind\":\"power\",\"side\":\"top\"},\"PE\":{\"name\":\"GND\",\"kind\":\"ground\",\"side\":\"top\"},\"plus\":{\"name\":\"+\",\"kind\":\"power\",\"side\":\"bottom\"},\"minus\":{\"name\":\"−\",\"kind\":\"ground\",\"side\":\"bottom\"}},\"picture\":\"symbol\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "rectifier converter dc ac 24v"
+     },
+     "params": {
+      "width": 120,
+      "height": 96
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ansi.battery",
+      "name": "Battery",
+      "data": [
+       "w*0.5+42-8*sin(a)",
+       "-8*cos(a)",
+       "76",
+       "16",
+       "-a",
+       "w*0.5+42+8*sin(a)",
+       "8*cos(a)",
+       "0",
+       "-h*0.5",
+       "0",
+       "-h*0.125",
+       "0",
+       "h*0.125",
+       "0",
+       "h*0.5",
+       "0",
+       "-h*0.5",
+       "0",
+       "h*0.5",
+       "-w*0.33333",
+       "-h*0.125",
+       "w*0.33333",
+       "-h*0.125",
+       "-w*0.33333",
+       "h*0.05208",
+       "w*0.33333",
+       "h*0.05208",
+       "-w*0.16667",
+       "-h*0.05208",
+       "w*0.16667",
+       "-h*0.05208",
+       "-w*0.16667",
+       "h*0.125",
+       "w*0.16667",
+       "h*0.125",
+       "0",
+       "-h*0.05208",
+       "0",
+       "h*0.05208",
+       "16",
+       "-h*0.5+13",
+       "20",
+       "11",
+       "16",
+       "h*0.5-13"
+      ],
+      "draw": [
+       "M 7 8 L 9 10 M 11 12 L 13 14",
+       "M 19 20 L 21 22 M 23 24 L 25 26",
+       {
+        "path": "M 27 28 L 29 30 M 31 32 L 33 34",
+        "style": {
+         "strokewidth": 3.2
+        }
+       },
+       {
+        "path": "M 35 36 L 37 38",
+        "style": {
+         "strokewidth": 1.2,
+         "dasharray": [
+          4,
+          3
+         ],
+         "dashpatternphase": 0
+        }
+       }
+      ],
+      "no_fill": "0 1 2 3",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "39 40 41 42 4",
+        "text": "+",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "43 44 41 42 4",
+        "text": "−",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "plus",
+        "x": 15,
+        "y": 16,
+        "dir": "up"
+       },
+       {
+        "id": "minus",
+        "x": 17,
+        "y": 18,
+        "dir": "down"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 48,
+       "height": 96
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"battery\",\"letter\":\"BAT\",\"number\":\"\",\"name\":\"Battery\",\"properties\":{},\"ports\":{\"plus\":{\"name\":\"+\",\"kind\":\"power\",\"side\":\"top\"},\"minus\":{\"name\":\"−\",\"kind\":\"ground\",\"side\":\"bottom\"}},\"picture\":\"symbol\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "accumulator cell backup"
+     },
+     "params": {
+      "width": 48,
+      "height": 96
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ansi.earth",
+      "name": "Ground",
+      "data": [
+       "w*0.5+42-8*sin(a)",
+       "-8*cos(a)",
+       "76",
+       "16",
+       "-a",
+       "w*0.5+42+8*sin(a)",
+       "8*cos(a)",
+       "0",
+       "-h*0.5",
+       "0",
+       "0",
+       "-w*0.27083",
+       "0",
+       "w*0.27083",
+       "0",
+       "-w*0.16667",
+       "h*0.125",
+       "w*0.16667",
+       "h*0.125",
+       "-w*0.0625",
+       "h*0.25",
+       "w*0.0625",
+       "h*0.25",
+       "0",
+       "-h*0.5",
+       "16",
+       "-h*0.5+13",
+       "20",
+       "11"
+      ],
+      "draw": [
+       "M 7 8 L 9 10 M 11 12 L 13 14 M 15 16 L 17 18 M 19 20 L 21 22"
+      ],
+      "no_fill": "0",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "25 26 27 28 4",
+        "text": "",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "PE",
+        "x": 23,
+        "y": 24,
+        "dir": "up"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 48,
+       "height": 48
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"earth\",\"letter\":\"\",\"number\":\"\",\"name\":\"Ground\",\"properties\":{},\"ports\":{\"PE\":{\"name\":\"GND\",\"kind\":\"ground\",\"side\":\"top\"}},\"picture\":\"symbol\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "earth grounding gnd"
+     },
+     "params": {
+      "width": 48,
+      "height": 48
+     }
+    },
+    {
+     "template": {
+      "id": "lekh.ansi.terminal",
+      "name": "Terminal",
+      "data": [
+       "w*0.5+42-8*sin(a)",
+       "-8*cos(a)",
+       "76",
+       "16",
+       "-a",
+       "w*0.5+42+8*sin(a)",
+       "8*cos(a)",
+       "0",
+       "-h*0.5",
+       "0",
+       "-h*0.10417",
+       "0",
+       "h*0.10417",
+       "0",
+       "h*0.5",
+       "0",
+       "-h*0.5",
+       "0",
+       "h*0.5",
+       "0",
+       "0",
+       "w*0.20833",
+       "h*0.20833",
+       "0",
+       "16",
+       "-h*0.5+13",
+       "20",
+       "11",
+       "16",
+       "h*0.5-13"
+      ],
+      "draw": [
+       "M 7 8 L 9 10 M 11 12 L 13 14",
+       "E 19 20 21 22 23"
+      ],
+      "no_fill": "0",
+      "texts": [
+       {
+        "location": "0 1 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 12,
+         "fontweight": 2,
+         "textfill": {
+          "type": 2,
+          "color": -14935010
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "5 6 2 3 4",
+        "text": "",
+        "style": {
+         "fontsize": 11,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "24 25 26 27 4",
+        "text": "",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       },
+       {
+        "location": "28 29 26 27 4",
+        "text": "",
+        "style": {
+         "fontsize": 9,
+         "textfill": {
+          "type": 2,
+          "color": -10790048
+         },
+         "textalignhorizontal": 2,
+         "textalignvertical": 1
+        },
+        "fit": "shrink"
+       }
+      ],
+      "ports": [
+       {
+        "id": "t1",
+        "x": 15,
+        "y": 16,
+        "dir": "up"
+       },
+       {
+        "id": "t2",
+        "x": 17,
+        "y": 18,
+        "dir": "down"
+       }
+      ],
+      "connect": "ports",
+      "style": {
+       "fillpaint": {
+        "type": 2,
+        "color": -1
+       },
+       "strokepaint": {
+        "type": 2,
+        "color": -14935010
+       },
+       "strokewidth": 1.5
+      },
+      "default": {
+       "width": 48,
+       "height": 48
+      },
+      "params": {
+       "equipment": {
+        "value": "{\"version\":1,\"type\":\"terminal\",\"letter\":\"TB\",\"number\":\"\",\"name\":\"Terminal\",\"properties\":{},\"ports\":{\"t1\":{\"name\":\"1\",\"kind\":\"other\",\"side\":\"top\"},\"t2\":{\"name\":\"2\",\"kind\":\"other\",\"side\":\"bottom\"}},\"picture\":\"symbol\",\"partof\":\"\"}",
+        "order": 999,
+        "editor": {
+         "type": 255
+        }
+       }
+      },
+      "aliases": "terminal block connection point"
+     },
+     "params": {
+      "width": 48,
+      "height": 48
+     }
+    }
+   ]
+  }
+ ]
+}

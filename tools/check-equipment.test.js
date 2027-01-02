@@ -57,7 +57,7 @@ test('a port id of an earlier folder may not go; a new one may come', () => {
     assert.match(r.stderr, /port_ids_changed \(p2 is gone\)/);
 });
 
-test('shape pack 1: the files are what the drawings give, and pass', () => {
+test('the shape packs: the files are what the drawings give, and pass', () => {
     for (const f of PACKS.flatMap(filesOf)) {
         assert.equal(fs.readFileSync(path.join(REPO_ROOT, 'stencils', 'v8', f.name), 'utf8'), f.text, f.name);
         assert.deepEqual(checkLibraryFile(JSON.parse(f.text)), [], f.name);
@@ -68,7 +68,7 @@ test('shape pack 1: every shape has a real size that fits its box, and a way on 
     const POINTS_PER_MM = 144 / 25.4;
     const none = [];
     let count = 0;
-    for (const f of PACKS.flatMap(filesOf)) {
+    for (const f of filesOf(PACKS[0])) {
         for (const { template, params } of JSON.parse(f.text).library[0].objects) {
             count++;
             const real = JSON.parse(template.params.real.value);
@@ -82,4 +82,115 @@ test('shape pack 1: every shape has a real size that fits its box, and a way on 
     assert.equal(count, 66);
     // A line would turn it, and then it would not point north.
     assert.deepEqual(none, ['lekh.site.north']);
+});
+
+/*
+ * Shape pack 2. What wires on boards store: the shape, its component type and the ids of its connections. Nothing
+ * here may ever be changed or taken away; a new id may be added behind the others.
+ */
+const SYMBOLS = {
+    'fuse': ['fuse', 't1 t2'],
+    'breaker': ['circuit-breaker', 't1 t2'],
+    'breaker3': ['circuit-breaker-3-pole', 't1 t2 t3 t4 t5 t6'],
+    'rcd': ['residual-current-breaker', 't1 t2 t3 t4'],
+    'disconnect3': ['disconnect-switch-3-pole', 't1 t2 t3 t4 t5 t6'],
+    'surge': ['surge-protector', 't1 PE'],
+    'contactor': ['contactor', 'A1 A2 t1 t2 t3 t4 t5 t6'],
+    'overload': ['overload-relay', 't1 t2 t3 t4 t5 t6 t95 t96'],
+    'relay': ['relay', 'A1 A2 t11 t12 t14'],
+    'coil': ['relay-coil', 'A1 A2'],
+    'timercoil': ['timer-on-delay', 'A1 A2'],
+    'contactno': ['contact-normally-open', 't13 t14'],
+    'contactnc': ['contact-normally-closed', 't21 t22'],
+    'contactco': ['contact-changeover', 't11 t12 t14'],
+    'buttonno': ['push-button-normally-open', 't13 t14'],
+    'buttonnc': ['push-button-normally-closed', 't21 t22'],
+    'estop': ['emergency-stop', 't21 t22'],
+    'selector': ['selector-switch', 't13 t14 t23 t24'],
+    'limit': ['limit-switch', 't13 t14'],
+    'switch': ['switch', 't1 t2'],
+    'lamp': ['indicator-light', 'X1 X2'],
+    'horn': ['horn', 't1 t2'],
+    'motor3': ['motor-3-phase', 'U V W PE'],
+    'motor1': ['motor-1-phase', 'L N PE'],
+    'heater': ['heater', 't1 t2'],
+    'transformer': ['transformer', 'P1 P2 S1 S2'],
+    'supply': ['power-supply', 'L N PE plus minus'],
+    'battery': ['battery', 'plus minus'],
+    'earth': ['earth', 'PE'],
+    'terminal': ['terminal', 't1 t2'],
+};
+const BOXES = {
+    'lekh.access.supply': ['power-supply', 'plus minus'],
+    'lekh.access.reader': ['card-reader', 'cable'],
+    'lekh.access.exit': ['exit-button', 'cable'],
+    'lekh.access.lock': ['magnetic-lock', 'cable'],
+    'lekh.access.contact': ['door-contact', 'cable'],
+    'lekh.access.strike': ['electric-strike', 'cable'],
+    'lekh.access.keypad': ['keypad', 'cable'],
+    'lekh.access.intercom': ['door-station', 'lan'],
+    'lekh.access.motion': ['motion-detector', 'cable'],
+    'lekh.access.siren': ['siren', 'cable'],
+    'lekh.av.screen': ['screen', 'hdmi1 hdmi2 lan'],
+    'lekh.av.projector': ['projector', 'hdmi1 hdmi2 lan'],
+    'lekh.av.speaker': ['loudspeaker', 'cable'],
+    'lekh.av.microphone': ['microphone', 'cable'],
+    'lekh.av.amplifier': ['amplifier', 'in1 in2 out1 out2'],
+    'lekh.av.player': ['media-player', 'hdmi lan'],
+    'lekh.av.switcher': ['video-switcher', 'in1 in2 in3 in4 out1 out2 lan'],
+    'lekh.av.touchpanel': ['touch-panel', 'lan'],
+    'lekh.network.switch': ['network-switch', 'p1 p2'],
+    'lekh.network.camera': ['camera', 'lan'],
+    'lekh.network.router': ['router', 'wan lan'],
+    'lekh.network.accesspoint': ['access-point', 'lan'],
+    'lekh.network.recorder': ['video-recorder', 'lan'],
+    'lekh.network.outlet': ['data-outlet', 'lan'],
+};
+
+const pack2 = () => filesOf(PACKS[1]).flatMap((f) => JSON.parse(f.text).library[0].objects).map(({ template, params }) => ({
+    template, params, value: JSON.parse(template.params.equipment.value), ids: (template.ports || []).map((p) => p.id),
+}));
+
+test('shape pack 2: the ids of the connections are the ones of this list, the same in IEC and ANSI', () => {
+    const want = { ...BOXES };
+    for (const [name, said] of Object.entries(SYMBOLS)) { want['lekh.iec.' + name] = said; want['lekh.ansi.' + name] = said; }
+    const has = pack2().filter((s) => s.value.picture !== 'panel').map((s) => [s.template.id, [s.value.type, s.ids.join(' ')]]);
+    assert.deepEqual(Object.fromEntries(has), want);
+    assert.equal(pack2().length, 98);
+});
+
+test('shape pack 2: connections stand on the grid, on the side and in the order that the value says', () => {
+    const DIRS = { left: 'left', right: 'right', top: 'up', bottom: 'down' };
+    for (const { template: t, params, value, ids } of pack2()) {
+        assert.deepEqual(Object.keys(value.ports), ids, t.id);
+        assert.ok(ids.every((id) => !/^\d+$/.test(id)), t.id); // they would not keep their order
+        const at = (i) => Function('w', 'h', 'return ' + t.data[i])(params.width, params.height);
+        for (const p of t.ports || []) {
+            const { side } = value.ports[p.id];
+            assert.equal(DIRS[side], p.dir, t.id + ' ' + p.id);
+            const [x, y] = [at(p.x), at(p.y)];
+            const along = side === 'left' || side === 'right' ? y : x;
+            assert.ok(Math.abs(along / 24 - Math.round(along / 24)) < 1e-3, t.id + ' ' + p.id + ' at ' + along);
+            const edge = side === 'left' ? x + params.width / 2 : side === 'right' ? x - params.width / 2 : side === 'top' ? y + params.height / 2 : y - params.height / 2;
+            assert.ok(Math.abs(edge) < 1e-3, t.id + ' ' + p.id + ' is not on its edge');
+        }
+    }
+});
+
+test('shape pack 2: a panel part has its real size in both values, no connections, and the type and name of its symbol', () => {
+    const MODULE = 18;
+    const symbols = pack2().filter((s) => s.template.id.startsWith('lekh.iec.'));
+    for (const { template: t, value, ids } of pack2()) {
+        if (value.picture !== 'panel') { assert.equal(t.params.real, undefined, t.id); continue; }
+        const real = JSON.parse(t.params.real.value);
+        assert.deepEqual(ids, [], t.id);
+        assert.deepEqual(value.real, { width: real.width, height: real.height }, t.id);
+        assert.equal(real.kind, value.type, t.id);
+        assert.equal(real.scale.ratio, 5, t.id);
+        const s = symbols.find((x) => x.value.type === value.type);
+        if (s) { assert.deepEqual([value.name, value.letter, value.real], [s.value.name, s.value.letter, s.value.real], t.id); }
+    }
+    const width = (id) => pack2().find((s) => s.template.id === 'lekh.panel.' + id).value.real;
+    assert.equal(width('rail').height, 35);
+    assert.deepEqual(['breaker', 'rcd', 'breaker3', 'fuses'].map((id) => width(id).width / MODULE), [1, 2, 3, 3]);
 });

@@ -17,7 +17,7 @@ const path = require('path');
 const { Drawing, INK, POINTS_PER_MM, paint, round } = require('./shape-packs/drawing');
 
 const REPO_ROOT = path.resolve(__dirname, '..');
-const PACKS = [require('./shape-packs/pack-1')];
+const PACKS = [require('./shape-packs/pack-1'), require('./shape-packs/pack-2')];
 const GROUP = 'Trades';
 
 /* The hidden value `real` (spec 02 §4): the size of the thing, in millimetres. */
@@ -37,15 +37,21 @@ function realOf(W, H, ratio, o) {
     };
 }
 
-function objectOf(lib, [id, name, W, H, o, draw]) {
-    const d = new Drawing(W, H);
+const hidden = (value) => ({ value: JSON.stringify(value), order: 999, editor: { type: 255 } });
+
+/*
+ * `pack.Drawing`: the kind of drawing its shapes are described in. A shape with `o.points` is described in
+ * points and has no real size; `d.component` is its hidden value `equipment` and `d.ports` its connections.
+ */
+function objectOf(pack, lib, [id, name, W, H, o, draw]) {
+    const d = new (pack.Drawing || Drawing)(W, H);
     draw(d);
     // The engine moves only the points of a `bound` that something drawn uses.
     const drawn = new Set(d.draw.flatMap((e) => (typeof e === 'string' ? e : e.path).match(/\d+/g)));
     for (const i of (d.bound || '').match(/\d+/g) || []) {
         if (!drawn.has(i)) { throw new Error(lib.id + '.' + id + ': bound uses a point that is not drawn: ' + i); }
     }
-    const size = (mm) => round((mm * POINTS_PER_MM) / lib.ratio, 2);
+    const size = (mm) => (o.points ? mm : round((mm * POINTS_PER_MM) / lib.ratio, 2));
     // What the picker shows as the first text.
     const sample = d.sample;
     const template = {
@@ -56,11 +62,16 @@ function objectOf(lib, [id, name, W, H, o, draw]) {
         ...(d.noFill.length > 0 ? { no_fill: d.noFill.join(' ') } : {}),
         ...(d.bound ? { bound: d.bound, primitive_for_distance: true, primitive_for_inside: true, primitive_for_intersection: true } : {}),
         ...(d.texts.length > 0 ? { texts: d.texts } : {}),
+        ...(d.ports && d.ports.length > 0 ? { ports: d.ports, connect: 'ports' } : {}),
         style: { fillpaint: paint(o.fill || '#ffffff'), strokepaint: paint(o.stroke || INK), strokewidth: 1.5 },
         default: { width: size(W), height: size(H) },
         ...(d.view || sample ? { libraryview: { ...(d.view ? { scale: true, width: d.view[0], height: d.view[1] } : {}), ...(sample ? { text: sample } : {}) } } : {}),
         ...(o.online ? { online: o.online } : {}),
-        params: { ...d.params, real: { value: JSON.stringify(realOf(W, H, lib.ratio, o)), order: 999, editor: { type: 255 } } },
+        params: {
+            ...d.params,
+            ...(d.component ? { equipment: hidden(d.component) } : {}),
+            ...(o.points ? {} : { real: hidden(realOf(W, H, lib.ratio, o)) }),
+        },
         aliases: o.words,
     };
     return { template, params: { width: size(W), height: size(H) } };
@@ -70,7 +81,7 @@ function filesOf(pack) {
     return pack.libraries.map((lib) => ({
         name: lib.file + '.json',
         text: JSON.stringify({
-            library: [{ name: lib.name, id: lib.id, category: lib.name, group: GROUP, objects: lib.shapes.map((s) => objectOf(lib, s)) }],
+            library: [{ name: lib.name, id: lib.id, category: lib.name, group: GROUP, objects: lib.shapes.map((s) => objectOf(pack, lib, s)) }],
         }, null, 1) + '\n',
     }));
 }

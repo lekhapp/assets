@@ -266,6 +266,12 @@ folder).
    `duct_parts` and `site_plan` (66 shapes, group "Trades"). A new shape also gets its words in
    `tools/stencil-keywords.json` (`build-shape-packs.js --keywords` prints them) and its name in
    `libnames.json` (byte-identical here and in `lekhjs/stencils/builtin`).
+   Pack 2 is `symbols_iec`, `symbols_ansi`, `access_control`, `audio_video`, `network_equipment` and
+   `panel_parts` (98 shapes). Its type table `TYPES` holds the component types and the ids of their
+   connections; a symbol of one type has the same ids in both standards. The number, the rating and
+   the names of the connections are texts in a fixed order, which `equipmentSlots` of lekhjs
+   (`src/model/equipment-look.ts`) repeats by the beginning of the template id: a new library of
+   components needs a line there. Parts of a panel have their real size and no connections.
 3. Two members are new. The hidden parameter `real` holds the real size in millimetres. `online`,
    which only the library reads and a placed shape does not keep, says how the shape sits on a line:
    `open`, `inline`, `on` or `pack`. The head of `tools/shape-packs/pack-1.js` says which point of
